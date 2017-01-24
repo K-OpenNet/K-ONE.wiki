@@ -1,4 +1,4 @@
-**[K-ONE Overview](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Overview)
+[**K-ONE Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Overview)
 
 [K-ONE Participants](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Participants)
 
