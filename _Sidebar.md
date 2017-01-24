@@ -6,4 +6,4 @@
 
 [K-ONE Technical Documents](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
 
-[K-ONE PlayGround](https://github.com/K-OpenNet/K-ONE/blob/master/Playground/readme.md)
+[K-ONE PlayGround](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
