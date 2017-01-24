@@ -8,16 +8,14 @@
 
 [**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
 
-[**K-ONE PlayGround**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE Cluster & Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
-* [**K-ONE Progress**](https://github.com/K-OpenNet)
+[**K-ONE GIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
-  * [**K-ONE GIST**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE SSU Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
-  * [**K-ONE SSU**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE KU Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
-  * [**K-ONE KU**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE POSTECH Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
-  * [**K-ONE POSTECH**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
-
-  * [**K-ONE KAIST**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE KAIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
