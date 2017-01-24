@@ -11,5 +11,5 @@
 [**K-ONE PlayGround**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
 ```html
-<font color='green'> test </font>
+[**K-ONE PlayGround**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 ```
