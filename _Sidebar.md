@@ -1,6 +1,6 @@
-[**K-ONE Homepage**](https://github.com/K-OpenNet/K-ONE/wiki)
+[**Home**](https://github.com/K-OpenNet/K-ONE/wiki)
 
-[**K-ONE Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Overview)
+[**K-ONE Project Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Overview)
 
 [**K-ONE Participants**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Participants)
 
@@ -8,11 +8,13 @@
 
 [**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
 
+
 [**K-ONE Cluster & Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
 * [**NFV-Cloud Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
 * [**ONOS Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+
 
 [**K-ONE GIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
