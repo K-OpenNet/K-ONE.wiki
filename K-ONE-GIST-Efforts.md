@@ -107,8 +107,8 @@
 
 |  #  | Developer | Software | Version | Target OSS Project |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| 1 | Jun-Sik Shin | [OpenStack-OvN]() | 0.4 | OpenStack Tricircle |
-| 2 | Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | 0.1 | OpenStack Vitrage |
-| 3 | Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | 0.1 | ONOS, IO Visor |
+| 1 | Jun-Sik Shin | [OpenStack-OvN]() | 0.4 | [OpenStack Tricircle](https://wiki.openstack.org/wiki/Tricircle) |
+| 2 | Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | 0.1 | [OpenStack Vitrage](https://wiki.openstack.org/wiki/Vitrage) |
+| 3 | Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | 0.1 | [ONOS](http://onosproject.org/), [IO Visor](https://www.iovisor.org/) |
 
 ***
