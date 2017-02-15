@@ -4,7 +4,7 @@
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
 
-\  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
+|  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06 ~ |
 | 2 | Jungsu Han | GIST | Ph.D. | jshan_at_nm.gist.ac.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
@@ -14,7 +14,7 @@
 
 ### Previous Members
 
-\  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
+|  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06- 16.06 |
 
@@ -24,22 +24,22 @@
 >## Output
 
 ### SCI & SCI-E Journal
-\  #  | Journal | Title | Authors | Status |
+|  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|:-----:|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
 ### International Paper
-\# | Journal  Conference | Title | Authors | Status | 
-----|----------|------------|--------|--------
-1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| Published 
-2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|Seungryong Kim, JongWon Kim | Published
-3|CFI2016|Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published
-4|CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
-5|VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|Byungrae Cha, Sun Park, JongWon Kim | Published
-6|QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
-7|ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|Jun-Sik Shin, JongWon Kim | Published
-8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| Published
-9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services| Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published
+|  #  | Journal  Conference | Title | Authors | Status |
+|:---:|:-------------------:|:-----:|:-------:|:------:|
+| 1 | OSSN  2016 |Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| Published 
+| 2 | OSSN  2016 |Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|Seungryong Kim, JongWon Kim | Published
+| 3 | CFI  2016 |Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published
+| 4 |CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
+| 5 |VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|Byungrae Cha, Sun Park, JongWon Kim | Published
+| 6 |QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
+| 7 |ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|Jun-Sik Shin, JongWon Kim | Published
+| 8 |ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| Published
+| 9 |ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services| Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published
 
 ### Domestic Paper
 \# | Journal  Conference | Title | Authors | Status | 
