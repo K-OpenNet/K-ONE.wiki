@@ -56,3 +56,12 @@
 1|멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안|신준식|예정 (~4월)
 2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|한정수, Muhammad Usman|예정 (~4월)
 3|LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안|남택호, 윤희범|예정 (~4월)
+
+
+> ## Softwares
+\# | Developer | Software | Target OSS Project |
+----|----------|------------|--------
+1| 신준식 | OpenStack-OvN() | OpenStack Tricircle
+2| 한정수, Muhammad Usman | OpenStack-MultiView() | OpenStack Vitrage
+3| 윤희범, 남택호 | IoT-Cloud-Hub() | ONOS, IO Visor
+
