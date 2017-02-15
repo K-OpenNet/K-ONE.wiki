@@ -18,7 +18,7 @@
 
 ---
 
-[**K-ONE GIST Efforts**]()
+[**K-ONE GIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-GIST-Efforts)
 
 [**K-ONE SSU Efforts**]()
 
