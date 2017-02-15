@@ -25,12 +25,12 @@
 
 ### SCI & SCI-E Journal
 |  #  | Journal | Title | Authors | Status |
-|:---:|:-------:|:-----:|:-------:|:------:|
+|:---:|:-------:|-------|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
 ### International Paper
 |  #  | Journal  Conference | Title | Authors | Status |
-|:---:|:-------------------:|:-----:|:-------:|:------:|
+|:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | OSSN2016 | Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground | Aris Risdianto 외 3인 |  Published |
 | 2 | OSSN2016 | Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground | Seungryong Kim, JongWon Kim | Published |
 | 3 | CFI2016 | Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud | Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published |
@@ -43,7 +43,7 @@
 
 ### Domestic Paper
 |  #  | Journal  Conference | Title | Authors | Status |
-|:---:|:-------------------:|:-----:|:-------:|:------:|
+|:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | SWCC2016 | 리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화 | Taekho Nam, JongWon Kim | Published |
 | 2 | 정보과학회 컴퓨팅의 실제 | 멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크 | Jun-Sik Shin, JongWon Kim | Published |
 | 3 | 한국통신학회논문지 | SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
@@ -52,7 +52,7 @@
 
 ### Technical Report
 |  #  | Title | Authors | Status |
-|:---:|:-----:|:-------:|:------:|
+|:---:|-------|:-------:|:------:|
 | 1 | Multi-Region OpenStack 상 터널링 기반 오버레이 가상네트워킹 구성 자동화를 수행하는 OvN-Manager 설계 및 개발 | Jun-Sik Shin | Completed | 
 | 2 | 다중 사이트 오픈스택 클라우드 환경에서 자원레벨 가시성을 위한 SmartX Agent 설계 및 구현 | Jungsu Han | Completed |
 | 3 | OpenStack과 Apache Mesos를 활용한 클러스터 스케줄링과 활용사례 | Namgon Lucas Kim | Completed |
