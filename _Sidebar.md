@@ -18,7 +18,7 @@
 
 ---
 
-[**K-ONE GIST Efforts**](url이 들어갈 공간입니다.)
+[**K-ONE GIST Efforts**]()
 
 [**K-ONE SSU Efforts**]()
 
