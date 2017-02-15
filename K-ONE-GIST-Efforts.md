@@ -31,22 +31,22 @@
 ### International Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
-1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 개제 (16.06.06)
-2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|김승룡, 김종원| 개제 (16.06.06)
+1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 게재 (16.06.06)
+2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|김승룡, 김종원| 게재 (16.06.06)
 3|CFI2016|Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, 신준식, 김종원| 게재 (16.06.17)
-4|CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 개제 (16.06.16)
-5|VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|차병래, 박선, 김종원| 개제 (16.07.06)
-6|QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 개제 (16.07.08)
-7|ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|신준식, 김종원| 개제 (16.10.19)
-8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| 개제 (17.01.14)
-9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services|윤희범, 김승룡, 남택호, 김종원| 개제 (17.01.14)
+4|CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 게재 (16.06.16)
+5|VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|차병래, 박선, 김종원| 게재 (16.07.06)
+6|QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 게재 (16.07.08)
+7|ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|신준식, 김종원| 게재 (16.10.19)
+8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| 게재 (17.01.14)
+9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services|윤희범, 김승룡, 남택호, 김종원| 게재 (17.01.14)
 
 ### Domestic Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
-1|SWCC2016|리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화|남택호, 김종원| 개제 (16.08.22)
-2|정보과학회 컴퓨팅의 실제|멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크|신준식, 김종원| 개제 (16.11.15)
-3|한국통신학회논문지|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|윤희범, 김승룡, 김종원| 개제 (16.11.30)
+1|SWCC2016|리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화|남택호, 김종원| 게재 (16.08.22)
+2|정보과학회 컴퓨팅의 실제|멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크|신준식, 김종원| 게재 (16.11.15)
+3|한국통신학회논문지|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|윤희범, 김승룡, 김종원| 게재 (16.11.30)
 4|KICS 동계종합학술발표회|베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축|김남곤, 김종원| 게재 (17.01.19)
 
 
