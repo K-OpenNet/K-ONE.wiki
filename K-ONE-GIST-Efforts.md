@@ -4,7 +4,7 @@
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
 
-\#    | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
+\  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06 ~ |
 | 2 | Jungsu Han | GIST | Ph.D. | jshan_at_nm.gist.ac.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
@@ -14,7 +14,7 @@
 
 ### Previous Members
 
-\#    | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
+\  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06- 16.06 |
 
@@ -24,9 +24,9 @@
 >## Output
 
 ### SCI & SCI-E Journal
-\# | Journal | Title | Authors | Status | 
-----|----------|------------|--------|--------
-1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted
+\  #  | Journal | Title | Authors | Status |
+|:---:|:-------:|:-----:|:-------:|:------:|
+| 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
 ### International Paper
 \# | Journal  Conference | Title | Authors | Status | 
