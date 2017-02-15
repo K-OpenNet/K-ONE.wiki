@@ -29,8 +29,7 @@
 1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted
 
 ### International Paper
-\# | Journal..
-/Conference | Title | Authors | Status | 
+\# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| Published 
 2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|Seungryong Kim, JongWon Kim | Published
