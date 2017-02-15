@@ -59,7 +59,7 @@
 
 ***
 
-> ## Softwares
+> ## Software
 
 \# | Developer | Software | Target OSS Project | Version |
 ----|----------|------------|--------|-----
