@@ -23,12 +23,12 @@
 
 >## Output
 
-### SCI & SCI-E Journals
+### SCI & SCI-E Journal
 \# | Journal | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, 김종원|Accepted (출판 확정)
 
-### International Papers
+### International Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 개제 (16.06.06)
@@ -41,10 +41,19 @@
 8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| 개제 (17.01.14)
 9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services|윤희범, 김승룡, 남택호, 김종원| 개제 (17.01.14)
 
-### Domestic Papers
+### Domestic Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|SWCC2016|리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화|남택호, 김종원| 개제 (16.08.22)
 2|정보과학회 컴퓨팅의 실제|멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크|신준식, 김종원| 개제 (16.11.15)
 3|한국통신학회논문지|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|윤희범, 김승룡, 김종원| 개제 (16.11.30)
 4|KICS 동계종합학술발표회|베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축|김남곤, 김종원| 게재 (17.01.19)
+
+
+### Technical Report
+\# | Title | Authors | Status | 
+----|----------|------------|--------
+1|멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안|신준식|예정 (~4월)
+2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|한정수, Muhammad Usman|신준식, 김종원|예정 (~4월)
+3|LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안
+|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|남택호, 윤희범|예정 (~4월)
