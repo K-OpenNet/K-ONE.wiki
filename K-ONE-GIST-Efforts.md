@@ -54,6 +54,6 @@
 \# | Title | Authors | Status | 
 ----|----------|------------|--------
 1|멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안|신준식|예정 (~4월)
-2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|한정수, Muhammad Usman|신준식, 김종원|예정 (~4월)
+2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|한정수, Muhammad Usman|예정 (~4월)
 3|LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안
 |SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|남택호, 윤희범|예정 (~4월)
