@@ -12,7 +12,7 @@
 | 4 | Heebum Yoon | GIST | M.S. | hbyoon_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 | 5 | Taekho Nam | GIST | M.S.| thnam_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 
-### Previous Members
+> ## Previous Members
 
 |  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
@@ -20,15 +20,14 @@
 
 ***
 
+# Output
 
->## Output
-
-### SCI & SCI-E Journal
+> ## SCI & SCI-E Journal
 |  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|-------|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
-### International Paper
+> ## International Paper
 
 ### 1차년도
 
@@ -51,7 +50,7 @@
 | 8 | ICOIN2017 | Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 4인 | Published |
 | 9 | ICOIN2017 | Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services | Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published |
 
-### Domestic Paper
+> ## Domestic Paper
 
 ### 1차년도
 
@@ -73,7 +72,8 @@
 | 4 | KICS 동계종합학술발표회 | 베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축 | Namgon Lucas Kim, JongWon Kim | Published |
 
 
-### Technical Report
+> ## Technical Report
+
 |  #  | Title | Authors | Status |
 |:---:|-------|:-------:|:------:|
 | 1 | Multi-Region OpenStack 상 터널링 기반 오버레이 가상네트워킹 구성 자동화를 수행하는 OvN-Manager 설계 및 개발 | Jun-Sik Shin | Completed | 
