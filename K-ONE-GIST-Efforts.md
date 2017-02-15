@@ -19,15 +19,12 @@
 1| Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06-16.06
 
 
-## Output
+>## Output
+
 ### SCI & SCI-E Journals
 \# | Journal | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, 김종원|Accepted (출판 확정)
-
-
-
-
 
 ### International Papers
 \# | Journal/Conference | Title | Authors | Status | 
