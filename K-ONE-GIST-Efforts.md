@@ -20,7 +20,7 @@
 
 ## Output
 ### International Papers
-\# | Journal/Conference | Title | Authors | Status | 
+\# | Event | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 개제 (16.06.06)
 2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|김승룡, 김종원| 개제 (16.06.06)
