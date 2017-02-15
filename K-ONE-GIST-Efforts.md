@@ -1,4 +1,4 @@
-## K-ONE GIST Efforts
+## Participants
 ### Current Members
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
@@ -16,3 +16,11 @@
 \# | Name      | Affilation | Course | Contact (e-Mail) | Developed S/W | Period
 ----|----------|------------|--------|---------|---------------|-------
 1| Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06-16.06
+
+
+## Output
+### International Papers
+\# | Journal/Conference | Authors | Status | 
+----|----------|------------|--------
+OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 개제 (16.06.06)
+
