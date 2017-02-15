@@ -61,7 +61,7 @@
 
 > ## Softwares
 
-\# | Developer | Software | Target Open Source Software Project |
+\# | Developer | Software | Target OSS Project |
 ----|----------|------------|--------
 1| 신준식 | [OpenStack-OvN]() | OpenStack Tricircle
 2| 한정수, Muhammad Usman | [OpenStack-MultiView]() | OpenStack Vitrage
