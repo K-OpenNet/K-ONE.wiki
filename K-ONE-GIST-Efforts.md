@@ -30,6 +30,8 @@
 |:---:|:-------:|-------|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
+***
+
 > ## International Paper
 
 ### 1차년도
@@ -37,8 +39,6 @@
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | ICCCRI2016 | Design and Verification of Software-Defined RAID for Hybrid Cloud Storage | ByungRae Cha, Sun Park, JongWon Kim | Published |
-
-***
 
 ### 2차년도
 
@@ -54,7 +54,7 @@
 | 8 | ICOIN2017 | Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 4인 | Published |
 | 9 | ICOIN2017 | Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services | Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published |
 
-   
+***
 
 > ## Domestic Paper
 
@@ -77,6 +77,8 @@
 | 3 | 한국통신학회논문지 | SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
 | 4 | KICS 동계종합학술발표회 | 베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축 | Namgon Lucas Kim, JongWon Kim | Published |
 
+***
+
 > ## Technical Report
 
 |  #  | Title | Authors | Status |
@@ -87,6 +89,8 @@
 | 4 | 멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안 | Jun-Sik Shin | Due April |
 | 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due April |
 | 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due April |
+
+***
 
 > ## Patent
 
@@ -107,3 +111,4 @@
 | 2 | Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | 0.1 | OpenStack Vitrage |
 | 3 | Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | 0.1 | ONOS, IO Visor |
 
+***
