@@ -25,8 +25,7 @@
 OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 개제 (16.06.06)
 OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|김승룡, 김종원| 개제 (16.06.06)
 CFI2016|Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, 신준식, 김종원| 게재 (16.06.17)
-CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud
-|Muhammad Usman 외 3인| 개제 (16.06.16)
+CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 개제 (16.06.16)
 VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|차병래, 박선, 김종원| 개제 (16.07.06)
 QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 개제 (16.07.08)
 ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|신준식, 김종원| 개제 (16.10.19)
