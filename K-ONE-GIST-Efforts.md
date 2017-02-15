@@ -29,13 +29,23 @@
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
 
 ### International Paper
+
+### 1차년도
+
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | OSSN2016 | Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground | Aris Risdianto 외 3인 |  Published |
+| 1 | ICCCRI2016 | Design and Verification of Software-Defined RAID for Hybrid Cloud Storage | ByungRae Cha, Sun Park, JongWon Kim | Published |
+
+
+### 2차년도
+
+|  #  | Journal  Conference | Title | Authors | Status |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| 1 | OSSN2016 | Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground | Aris Risdianto 외 3인 | Published |
 | 2 | OSSN2016 | Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground | Seungryong Kim, JongWon Kim | Published |
 | 3 | CFI2016 | Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud | Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published |
 | 4 | CFI2016 | Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 3인 | Published |
-| 5 | VENOA2016 | Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP | Byungrae Cha, Sun Park, JongWon Kim | Published |
+| 5 | VENOA2016 | Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP | ByungRae Cha, Sun Park, JongWon Kim | Published |
 | 6 | QSHINE2016 | Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 3인 | Published |
 | 7 | ICTC2016 | Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes | Jun-Sik Shin, JongWon Kim | Published
 | 8 | ICOIN2017 | Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 4인 | Published |
@@ -43,11 +53,11 @@
 
 ### Domestic Paper
 
-### 2차년도
+### 1차년도
 
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | OSIA S&TR | 소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영 | Byungrae Cha, JongWon Kim | Published |
+| 1 | OSIA S&TR | 소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영 | ByungRae Cha, JongWon Kim | Published |
 | 2 | JCCI2016 | SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증 | Jiwon Song, Sun Park, JongWon Kim | Published |
 | 3 | JCCI2016 | SmartX IoT-Cloud 서비스를 위한 DevOps 자동화 | Jeongju Bae, JungSu Han, JongWon Kim | Published |
 | 4 | JCCI2016  | SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
