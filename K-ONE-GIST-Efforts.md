@@ -16,7 +16,7 @@
 
 \#    | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| 1 | Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06 - 16.06 |
+| 1 | Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06- 16.06 |
 
 ***
 
