@@ -42,10 +42,21 @@
 | 9 | ICOIN2017 | Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services | Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published |
 
 ### Domestic Paper
+
+### 2차년도
+
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | SWCC2016 | 리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화 | Taekho Nam, JongWon Kim | Published |
-| 2차년도 |
+| 1 | OSIA S&TR | 소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영 | Byungrae Cha, JongWon Kim | Published |
+| 2 | JCCI2016 | SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증 | Jiwon Song, Sun Park, JongWon Kim | Published |
+| 3 | JCCI2016 | SmartX IoT-Cloud 서비스를 위한 DevOps 자동화 | Jeongju Bae, JungSu Han, JongWon Kim | Published |
+| 4 | JCCI2016  | SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
+| 5 | JCCI2016  | SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증 | Jungi Lee, JunSik Shin, JongWon Kim | Published |
+
+### 2차년도
+
+|  #  | Journal  Conference | Title | Authors | Status |
+|:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | SWCC2016 | 리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화 | Taekho Nam, JongWon Kim | Published |
 | 2 | 정보과학회 컴퓨팅의 실제 | 멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크 | Jun-Sik Shin, JongWon Kim | Published |
 | 3 | 한국통신학회논문지 | SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
