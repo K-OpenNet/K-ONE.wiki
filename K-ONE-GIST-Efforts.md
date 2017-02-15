@@ -98,8 +98,8 @@
 
 |  #  | Title | Authors | Status |
 |:---:|-------|:-------:|:------:|
-| 1 | 클라우드 서비스를 위한 사용자 인터페이스 | JongWon Kim, Jun-Sik Shin, Jeongju Bae | Applied | 
-| 2 | 클라우드 서비스 제공장치 및 클라우드 서비스 제공방법 | JongWon Kim, Jungsu Han | Applied | 
+| 1 | 클라우드 서비스를 위한 사용자 인터페이스 | JongWon Kim, Jun-Sik Shin, Jeongju Bae | 출원 | 
+| 2 | 클라우드 서비스 제공장치 및 클라우드 서비스 제공방법 | JongWon Kim, Jungsu Han | 출원 | 
 
 ***
 
