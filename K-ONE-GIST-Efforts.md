@@ -74,7 +74,6 @@
 | 3 | 한국통신학회논문지 | SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
 | 4 | KICS 동계종합학술발표회 | 베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축 | Namgon Lucas Kim, JongWon Kim | Published |
 
-
 > ## Technical Report
 
 |  #  | Title | Authors | Status |
@@ -85,6 +84,15 @@
 | 4 | 멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안 | Jun-Sik Shin | Due April |
 | 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due April |
 | 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam |  Due April |
+
+> ## Patent
+
+### 1차년도
+
+|  #  | Title | Authors | Status |
+|:---:|-------|:-------:|:------:|
+| 1 | 클라우드 서비스를 위한 사용자 인터페이스 | JongWon Kim, Jun-Sik Shin, Jeongju Bae | Applied | 
+| 2 | 클라우드 서비스 제공장치 및 클라우드 서비스 제공방법 | JongWon Kim, Jungsu Han | Applied | 
 
 ***
 
