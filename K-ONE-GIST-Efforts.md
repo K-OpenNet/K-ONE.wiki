@@ -23,6 +23,7 @@
 # Output
 
 > ## SCI & SCI-E Journal
+
 |  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|-------|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
