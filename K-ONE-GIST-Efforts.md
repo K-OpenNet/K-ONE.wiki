@@ -38,6 +38,7 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | ICCCRI2016 | Design and Verification of Software-Defined RAID for Hybrid Cloud Storage | ByungRae Cha, Sun Park, JongWon Kim | Published |
 
+***
 
 ### 2차년도
 
