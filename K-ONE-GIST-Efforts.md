@@ -61,9 +61,9 @@
 
 > ## Softwares
 
-\# | Developer | Software | Target OSS Project | Github |
+\# | Developer | Software | Target OSS Project | Version |
 ----|----------|------------|--------|-----
-1| Jun-Sik Shin | OpenStack-OvN | OpenStack Tricircle | [Link]()
-2| Jungsu Han, Muhammad Usman | OpenStack-MultiView | OpenStack Vitrage | [Link]()
-3| Heebum Yoon, Taekho Nam | IoT-Cloud-Hub | ONOS, IO Visor | [Link]()
+1| Jun-Sik Shin | [OpenStack-OvN]() | OpenStack Tricircle | 0.4
+2| Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | OpenStack Vitrage | 0.1
+3| Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | ONOS, IO Visor | 0.1
 
