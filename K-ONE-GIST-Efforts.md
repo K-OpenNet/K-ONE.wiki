@@ -29,7 +29,7 @@
 1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted
 
 ### International Paper
-\# | Journal  /Conference | Title | Authors | Status | 
+\# | Journal  Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
 1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| Published 
 2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|Seungryong Kim, JongWon Kim | Published
@@ -42,7 +42,7 @@
 9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services| Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published
 
 ### Domestic Paper
-\# | Journal/Conference | Title | Authors | Status | 
+\# | Journal  Conference | Title | Authors | Status | 
 ---|--------------------|-------|---------|--------|
  1 | SWCC2016 | 리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화 | Taekho Nam, JongWon Kim | Published
  2 | 정보과학회 컴퓨팅의 실제| 멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크 | Jun-Sik Shin, JongWon Kim | Published
