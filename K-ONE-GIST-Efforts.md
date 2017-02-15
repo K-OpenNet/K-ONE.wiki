@@ -4,7 +4,7 @@
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
 
-\# | Name      | Affilation | Course | Contact (e-Mail) | Developed S/W | Period
+\#  | Name      | Affilation | Course | Contact (e-Mail) | Developed S/W | Period
 ----|----------|------------|--------|---------|---------------|-------
 1| Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06-Current
 2| Jungsu Han | GIST | Ph.D. | jshan_at_nm.gist.ac.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06-Current
@@ -64,8 +64,8 @@
 
 > ## Software
 
-\# | Developer | Software | Target OSS Project | Version |
-----|----------|------------|--------|-----
+\#  | Developer |  Software  | Target OSS Project | Version |
+----|-----------|------------|--------------------|---------|
 1| Jun-Sik Shin | [OpenStack-OvN]() | OpenStack Tricircle | 0.4
 2| Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | OpenStack Vitrage | 0.1
 3| Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | ONOS, IO Visor | 0.1
