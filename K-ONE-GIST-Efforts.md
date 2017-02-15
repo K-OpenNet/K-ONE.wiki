@@ -26,36 +26,36 @@
 ### SCI & SCI-E Journal
 \# | Journal | Title | Authors | Status | 
 ----|----------|------------|--------|--------
-1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, 김종원|Accepted (출판 확정)
+1|Malaysian Journal of Computer Science|ENHANCED ONOS SDN CONTROLLERS DEPLOYMENT FOR FEDERATED MULTI-DOMAIN SDN-CLOUD WITH SD-ROUTING-EXCHANGE|Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted
 
 ### International Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
-1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| 게재 (16.06.06)
-2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|김승룡, 김종원| 게재 (16.06.06)
-3|CFI2016|Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, 신준식, 김종원| 게재 (16.06.17)
-4|CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 게재 (16.06.16)
-5|VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|차병래, 박선, 김종원| 게재 (16.07.06)
-6|QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| 게재 (16.07.08)
-7|ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|신준식, 김종원| 게재 (16.10.19)
-8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| 게재 (17.01.14)
-9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services|윤희범, 김승룡, 남택호, 김종원| 게재 (17.01.14)
+1|OSSN2016|Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground|Aris Risdianto 외 3인| Published 
+2|OSSN2016|Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground|Seungryong Kim, JongWon Kim | Published
+3|CFI2016|Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud|Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published
+4|CFI2016|Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
+5|VENOA2016|Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP|Byungrae Cha, Sun Park, JongWon Kim | Published
+6|QSHINE2016|Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 3인| Published
+7|ICTC2016|Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes|Jun-Sik Shin, JongWon Kim | Published
+8|ICOIN2017|Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud|Muhammad Usman 외 4인| Published
+9|ICOIN2017|Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services| Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published
 
 ### Domestic Paper
 \# | Journal/Conference | Title | Authors | Status | 
 ----|----------|------------|--------|--------
-1|SWCC2016|리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화|남택호, 김종원| 게재 (16.08.22)
-2|정보과학회 컴퓨팅의 실제|멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크|신준식, 김종원| 게재 (16.11.15)
-3|한국통신학회논문지|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정|윤희범, 김승룡, 김종원| 게재 (16.11.30)
-4|KICS 동계종합학술발표회|베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축|김남곤, 김종원| 게재 (17.01.19)
+1|SWCC2016|리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화| Taekho Nam, JongWon Kim | Published
+2|정보과학회 컴퓨팅의 실제|멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크|Jun-Sik Shin, JongWon Kim | Published
+3|한국통신학회논문지|SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정| Heebum Yoon, Seungryong Kim, JongWon Kim | Published
+4|KICS 동계종합학술발표회|베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축| Namgon Lucas Kim, JongWon Kim | Published
 
 
 ### Technical Report
 \# | Title | Authors | Status | 
 ----|----------|------------|--------
-1|멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안|신준식|예정 (~4월)
-2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|한정수, Muhammad Usman|예정 (~4월)
-3|LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안|남택호, 윤희범|예정 (~4월)
+1|멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안| Jun-Sik Shin|예정 (~4월)
+2|Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud|Jungsu Han, Muhammad Usman|예정 (~4월)
+3|LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안|Heebum Yoon, Taekho Nam |예정 (~4월)
 
 ***
 
@@ -63,7 +63,7 @@
 
 \# | Developer | Software | Target OSS Project | Github |
 ----|----------|------------|--------|-----
-1| 신준식 | OpenStack-OvN | OpenStack Tricircle | [Link]()
-2| 한정수, Muhammad Usman | OpenStack-MultiView | OpenStack Vitrage | [Link]()
-3| 윤희범, 남택호 | IoT-Cloud-Hub | ONOS, IO Visor | [Link]()
+1| Jun-Sik Shin | OpenStack-OvN | OpenStack Tricircle | [Link]()
+2| Jungsu Han, Muhammad Usman | OpenStack-MultiView | OpenStack Vitrage | [Link]()
+3| Heebum Yoon, Taekho Nam | IoT-Cloud-Hub | ONOS, IO Visor | [Link]()
 
