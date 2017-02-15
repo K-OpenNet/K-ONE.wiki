@@ -1,4 +1,4 @@
-## Participants
+> ## Participants
 ### Current Members
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
