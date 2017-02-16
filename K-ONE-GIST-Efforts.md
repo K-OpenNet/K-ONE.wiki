@@ -42,7 +42,6 @@
 | 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due Apr. |
 
 ***
-***
 
 > ### SCI & SCI-E Journal
 
@@ -51,8 +50,6 @@
 |  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|-------|:-------:|:------:|
 | 1 | Malaysian Journal of Computer Science | Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange | Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim | Accepted |
-
-***
 
 > ### International Paper
 
@@ -75,8 +72,6 @@
 | 7 | ICTC2016 | Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes | Jun-Sik Shin, JongWon Kim | Published
 | 8 | ICOIN2017 | Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 4인 | Published |
 | 9 | ICOIN2017 | Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services | Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published |
-
-***
 
 > ### Domestic Paper
 
