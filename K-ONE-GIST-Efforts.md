@@ -32,7 +32,7 @@
 
 ***
 
-> ## Technical Report
+> ### Technical Report
 
 |  #  | Title | Authors | Status |
 |:---:|-------|:-------:|:------:|
@@ -45,11 +45,9 @@
 
 ***
 
+> ### SCI & SCI-E Journal
 
-
-> ## SCI & SCI-E Journal
-
-### 2차년도
+2차년도
 
 |  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|-------|:-------:|:------:|
