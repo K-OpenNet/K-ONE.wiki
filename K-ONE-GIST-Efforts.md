@@ -35,8 +35,8 @@
 |  #  | Title | Authors | Status |
 |:---:|-------|:-------:|:------:|
 | 1 | [Multi-Region OpenStack 상 터널링 기반 오버레이 가상네트워킹 구성 자동화를 수행하는 OvN-Manager 설계 및 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2301_OpenStack-OvN_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B5%AC%ED%98%84_GIST_%EC%8B%A0%EC%A4%80%EC%8B%9D-v01.pdf) | Jun-Sik Shin | Completed | 
-| 2 | 다중 사이트 오픈스택 클라우드 환경에서 자원레벨 가시성을 위한 SmartX Agent 설계 및 구현 | Jungsu Han | Completed |
-| 3 | OpenStack과 Apache Mesos를 활용한 클러스터 스케줄링과 활용사례 | Namgon Lucas Kim | Completed |
+| 2 | [다중 사이트 오픈스택 클라우드 환경에서 자원레벨 가시성을 위한 SmartX Agent 설계 및 구현](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2302_%EC%9E%90%EC%9B%90_%EB%A0%88%EB%B2%A8_%EA%B0%80%EC%8B%9C%EC%84%B1%EC%9D%84_%EC%9C%84%ED%95%9C_SmartX_Agent_Visibility_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B2%80%EC%A6%9D_GIST_%ED%95%9C%EC%A0%95%EC%88%98-v01.pdf) | Jungsu Han | Completed |
+| 3 | [OpenStack과 Apache Mesos를 활용한 클러스터 스케줄링과 활용사례](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2303_OpenStack%EA%B3%BC_Apache_Mesos%EB%A5%BC_%ED%99%9C%EC%9A%A9%ED%95%9C_%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0_%EB%A6%AC%EC%86%8C%EC%8A%A4_%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%EA%B3%BC_%ED%99%9C%EC%9A%A9%EC%82%AC%EB%A1%80_GIST_%EA%B9%80%EB%82%A8%EA%B3%A4-v0.2_(draft).pdf) | Namgon Lucas Kim | Completed |
 | 4 | 멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안 | Jun-Sik Shin | Due Apr. |
 | 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due Apr. |
 | 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due Apr. |
