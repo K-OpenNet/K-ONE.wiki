@@ -1,6 +1,6 @@
-# Participants
+## Participants
 
-> ## Current Member
+> ### Current Member
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
 
@@ -12,7 +12,7 @@
 | 4 | Heebum Yoon | GIST | M.S. | hbyoon_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 | 5 | Taekho Nam | GIST | M.S.| thnam_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 
-> ## Previous Member
+> ### Previous Member
 
 |  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
@@ -20,7 +20,9 @@
 
 ***
 
-> ## Software
+## Output
+
+> ### Software
 
 |  #  | Developer | Software | Version | Target OSS Project |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
@@ -43,7 +45,7 @@
 
 ***
 
-# Output
+
 
 > ## SCI & SCI-E Journal
 
