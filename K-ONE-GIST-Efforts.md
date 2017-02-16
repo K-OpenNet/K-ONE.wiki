@@ -30,8 +30,6 @@
 | 2 | Jungsu Han, Muhammad Usman | [OpenStack-MultiView]() | 0.1 | [OpenStack Vitrage](https://wiki.openstack.org/wiki/Vitrage) |
 | 3 | Heebum Yoon, Taekho Nam | [IoT-Cloud-Hub]() | 0.1 | [ONOS](http://onosproject.org/), [IO Visor](https://www.iovisor.org/) |
 
-***
-
 > ### Technical Report
 
 |  #  | Title | Authors | Status |
@@ -43,6 +41,7 @@
 | 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due Apr. |
 | 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due Apr. |
 
+***
 ***
 
 > ### SCI & SCI-E Journal
