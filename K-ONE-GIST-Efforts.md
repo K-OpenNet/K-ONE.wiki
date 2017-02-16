@@ -7,7 +7,7 @@
 |  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06 ~ |
-| 2 | Jungsu Han | GIST | Ph.D. | jshan_at_nm.gist.ac.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
+| 2 | Jungsu Han | GIST | Ph.D. | jshan_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
 | 3 | Usman Muhammad | GIST | Ph.D. (Int.) | usman_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 16.06 ~ |
 | 4 | Heebum Yoon | GIST | M.S. | hbyoon_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 | 5 | Taekho Nam | GIST | M.S.| thnam_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
