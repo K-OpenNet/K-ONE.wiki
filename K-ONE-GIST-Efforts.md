@@ -39,9 +39,9 @@
 | 1 | Multi-Region OpenStack 상 터널링 기반 오버레이 가상네트워킹 구성 자동화를 수행하는 OvN-Manager 설계 및 개발 | Jun-Sik Shin | Completed | 
 | 2 | 다중 사이트 오픈스택 클라우드 환경에서 자원레벨 가시성을 위한 SmartX Agent 설계 및 구현 | Jungsu Han | Completed |
 | 3 | OpenStack과 Apache Mesos를 활용한 클러스터 스케줄링과 활용사례 | Namgon Lucas Kim | Completed |
-| 4 | 멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안 | Jun-Sik Shin | Due April |
-| 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due April |
-| 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due April |
+| 4 | 멀티사이트 클라우드 실증환경에 대응하는 K-Cluster 중심의 K-ONE Playground 설계 및 활용방안 | Jun-Sik Shin | Due Apr. |
+| 5 | Design of SmartX Multiview Visibility Software for SDN-enabled Multi-site Cloud | Jungsu Han, Muhammad Usman| Due Apr. |
+| 6 | LoRa, Wifi를 포함하는 이기종 통신 인터페이스에 대응 가능한 K-Cluster 기반의 IoT-Cloud Hub 설계 및 활용방안 | Heebum Yoon, Taekho Nam | Due Apr. |
 
 ***
 
