@@ -47,7 +47,7 @@
 
 > ### SCI & SCI-E Journal
 
-2차년도
+ 2차년도
 
 |  #  | Journal | Title | Authors | Status |
 |:---:|:-------:|-------|:-------:|:------:|
@@ -55,15 +55,15 @@
 
 ***
 
-> ## International Paper
+> ### International Paper
 
-### 1차년도
+ 1차년도
 
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | 1 | ICCCRI2016 | Design and Verification of Software-Defined RAID for Hybrid Cloud Storage | ByungRae Cha, Sun Park, JongWon Kim | Published |
 
-### 2차년도
+ 2차년도
 
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
@@ -79,9 +79,9 @@
 
 ***
 
-> ## Domestic Paper
+> ### Domestic Paper
 
-### 1차년도
+ 1차년도
 
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
@@ -91,7 +91,7 @@
 | 4 | JCCI2016  | SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
 | 5 | JCCI2016  | SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증 | Jungi Lee, JunSik Shin, JongWon Kim | Published |
 
-### 2차년도
+ 2차년도
 
 |  #  | Journal  Conference | Title | Authors | Status |
 |:---:|:-------------------:|-------|:-------:|:------:|
@@ -102,9 +102,9 @@
 
 ***
 
-> ## Patent
+> ### Patent
 
-### 1차년도
+ 1차년도
 
 |  #  | Title | Authors | Status |
 |:---:|-------|:-------:|:------:|
