@@ -6,7 +6,7 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| 1 | Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06 ~ |
+| <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jsshin_at_smartx.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>15.06 ~</sub> |
 | 2 | Jungsu Han | GIST | Ph.D. | jshan_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
 | 3 | Usman Muhammad | GIST | Ph.D. (Int.) | usman_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 16.06 ~ |
 | 4 | Heebum Yoon | GIST | M.S. | hbyoon_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
