@@ -55,44 +55,44 @@
 
  1차년도
 
-|  #  | Journal  Conference | Title | Authors | Status |
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | ICCCRI2016 | Design and Verification of Software-Defined RAID for Hybrid Cloud Storage | ByungRae Cha, Sun Park, JongWon Kim | Published |
+| <sub>1</sub> | <sub>ICCCRI2016</sub> | <sub>Design and Verification of Software-Defined RAID for Hybrid Cloud Storage</sub> | <sub>ByungRae Cha, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
 
  2차년도
 
-|  #  | Journal  Conference | Title | Authors | Status |
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | OSSN2016 | Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground | Aris Risdianto 외 3인 | Published |
-| 2 | OSSN2016 | Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground | Seungryong Kim, JongWon Kim | Published |
-| 3 | CFI2016 | Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud | Aris Risdianto, Jun-Sik Shin, JongWon Kim | Published |
-| 4 | CFI2016 | Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 3인 | Published |
-| 5 | VENOA2016 | Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP | ByungRae Cha, Sun Park, JongWon Kim | Published |
-| 6 | QSHINE2016 | Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 3인 | Published |
-| 7 | ICTC2016 | Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes | Jun-Sik Shin, JongWon Kim | Published
-| 8 | ICOIN2017 | Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud | Muhammad Usman 외 4인 | Published |
-| 9 | ICOIN2017 | Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services | Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim | Published |
+| <sub>1</sub> | <sub>OSSN2016</sub> | <sub>Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground</sub> | <sub>Aris Risdianto 외 3인</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>OSSN2016</sub> | <sub>Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground</sub> | <sub>Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>CFI2016</sub> | <sub>Deployment and Evaluation of Software-Defined Inter-Connections for Multi-domain Federated SDN-Cloud</sub> | <sub>Aris Risdianto, Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>CFI2016</sub> | <sub>Inter-Correlation of Resource-/Flow-level Visibility for OF@TEIN SDN-enabled Multi-site Cloud</sub> | <sub>Muhammad Usman 외 3인</sub> | <sub>Published</sub> |
+| <sub>5</sub> | <sub>VENOA2016</sub> | <sub>Experimental Verification of Docker-based Distributed Cloud Applications for Secured Mobile VoIP</sub> | <sub>ByungRae Cha, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>6</sub> | <sub>QSHINE2016</sub> | <sub>Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud</sub> | <sub>Muhammad Usman 외 3인</sub> | <sub>Published</sub> |
+| <sub>7</sub> | <sub>ICTC2016</sub> | <sub>Template-based Automation with Distributed Secure Provisioning Installer for Remote Cloud Boxes</sub> | <sub>Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub>
+| <sub>8</sub> | <sub>ICOIN2017</sub> | <sub>Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud</sub> | <sub>Muhammad Usman 외 4인</sub> | <sub>Published</sub> |
+| <sub>9</sub> | <sub>ICOIN2017</sub> | <sub>Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services</sub> | <sub>Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
  1차년도
 
-|  #  | Journal  Conference | Title | Authors | Status |
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | OSIA S&TR | 소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영 | ByungRae Cha, JongWon Kim | Published |
-| 2 | JCCI2016 | SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증 | Jiwon Song, Sun Park, JongWon Kim | Published |
-| 3 | JCCI2016 | SmartX IoT-Cloud 서비스를 위한 DevOps 자동화 | Jeongju Bae, JungSu Han, JongWon Kim | Published |
-| 4 | JCCI2016  | SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
-| 5 | JCCI2016  | SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증 | Jungi Lee, JunSik Shin, JongWon Kim | Published |
+| <sub>1</sub> | <sub>OSIA S&TR</sub> | <sub>소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영</sub> | <sub>ByungRae Cha, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>JCCI2016</sub> | <sub>SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증</sub> | <sub>Jiwon Song, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>JCCI2016</sub> | <sub>SmartX IoT-Cloud 서비스를 위한 DevOps 자동화</sub> | <sub>Jeongju Bae, JungSu Han, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>JCCI2016</sub>  | <sub>SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정</sub> | <sub>Heebum Yoon, Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>5</sub> | <sub>JCCI2016</sub>  | <sub>SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증</sub> | <sub>Jungi Lee, JunSik Shin, JongWon Kim</sub> | <sub>Published</sub> |
 
  2차년도
 
-|  #  | Journal  Conference | Title | Authors | Status |
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| 1 | SWCC2016 | 리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화 | Taekho Nam, JongWon Kim | Published |
-| 2 | 정보과학회 컴퓨팅의 실제 | 멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크 | Jun-Sik Shin, JongWon Kim | Published |
-| 3 | 한국통신학회논문지 | SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정 | Heebum Yoon, Seungryong Kim, JongWon Kim | Published |
-| 4 | KICS 동계종합학술발표회 | 베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축 | Namgon Lucas Kim, JongWon Kim | Published |
+| <sub>1</sub> | <sub>SWCC2016</sub> | <sub>리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화</sub> | <sub>Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>정보과학회 컴퓨팅의 실제</sub> | <sub>멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크</sub> | <sub>Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>한국통신학회논문지</sub> | <sub>SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정</sub> | <sub>Heebum Yoon, Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>KICS 동계종합학술발표회</sub> | <sub>베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축</sub> | <sub>Namgon Lucas Kim, JongWon Kim</sub> | <sub>Published</sub> |
 
 ***
 
@@ -100,9 +100,9 @@
 
  1차년도
 
-|  #  | Title | Authors | Status |
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| 1 | 클라우드 서비스를 위한 사용자 인터페이스 | JongWon Kim, Jun-Sik Shin, Jeongju Bae | 출원 | 
-| 2 | 클라우드 서비스 제공장치 및 클라우드 서비스 제공방법 | JongWon Kim, Jungsu Han | 출원 | 
+| <sub>1</sub> | <sub>클라우드 서비스를 위한 사용자 인터페이스</sub> | <sub>JongWon Kim, Jun-Sik Shin, Jeongju Bae</sub> | <sub>출원</sub> | 
+| <sub>2</sub> | <sub>클라우드 서비스 제공장치 및 클라우드 서비스 제공방법</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>출원</sub> | 
 
 ***
