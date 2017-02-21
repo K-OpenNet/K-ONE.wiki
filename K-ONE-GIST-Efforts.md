@@ -4,7 +4,7 @@
 
 ![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
 
-<sub>|  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |</sub>
+|  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | 1 | Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 15.06 ~ |
 | 2 | Jungsu Han | GIST | Ph.D. | jshan_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06 ~ |
