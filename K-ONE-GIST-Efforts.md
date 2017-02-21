@@ -14,9 +14,9 @@
 
 > ### Previous Member
 
-|  #  | Name | Affilation | Course | Contact (e-Mail) | Developed S/W | Period |
+|  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| 1 | Namgon Lucas Kim | GIST | Ph.D. | namgon_at_smartx.kr | [OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos) | 15.06- 16.06 |
+| <sub>1</sub> | <sub>Namgon Lucas Kim</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>namgon_at_smartx.kr</sub> | <sub>[OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>15.06- 16.06</sub> |
 
 ***
 
@@ -24,11 +24,11 @@
 
 > ### Software
 
-|  #  | Developer | Software | Version | Target OSS Project |
+|  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| 1 | Jun-Sik Shin | [OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN) | 0.4 | [OpenStack Tricircle](https://wiki.openstack.org/wiki/Tricircle) |
-| 2 | Jungsu Han, Muhammad Usman | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 0.1 | [OpenStack Vitrage](https://wiki.openstack.org/wiki/Vitrage) |
-| 3 | Heebum Yoon, Taekho Nam | IoT-Cloud-Hub | 0.1 | [ONOS](http://onosproject.org/), [IO Visor](https://www.iovisor.org/) |
+| <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>0.4</sub> | <sub>[OpenStack Tricircle](https://wiki.openstack.org/wiki/Tricircle)</sub> |
+| <sub>2</sub> | <sub>Jungsu Han, Muhammad Usman</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>0.1</sub> | <sub>[OpenStack Vitrage](https://wiki.openstack.org/wiki/Vitrage)</sub> |
+| <sub>3</sub> | <sub>Heebum Yoon, Taekho Nam</sub> | <sub>IoT-Cloud-Hub</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/), [IO Visor](https://www.iovisor.org/)</sub> |
 
 > ### Technical Report
 
