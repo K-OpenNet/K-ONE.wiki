@@ -8,7 +8,7 @@
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jsshin_at_smartx.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>15.06 ~</sub> |
 | <sub>2</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jshan_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~</sub> |
-| 3 | Usman Muhammad | GIST | Ph.D. (Int.) | usman_at_smartx.kr | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 16.06 ~ |
+| <sub>3</sub> | <sub>Usman Muhammad</sub> | <sub>GIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>usman_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>16.06 ~</sub> |
 | 4 | Heebum Yoon | GIST | M.S. | hbyoon_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 | 5 | Taekho Nam | GIST | M.S.| thnam_at_smartx.kr | [IoT-Cloud Hub]() | 16.06 ~ |
 
