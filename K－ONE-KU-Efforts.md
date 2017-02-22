@@ -33,7 +33,7 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>[OPNFV/OpenDaylight SFC에서 Load/Path-Aware 서비스 기능 스케줄러 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2307_OPNFV%2C_OpenDaylight_SFC%EC%97%90%EC%84%9C_LoadPath-Aware_%EC%84%9C%EB%B9%84%EC%8A%A4_%EA%B8%B0%EB%8A%A5_%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC_%EA%B0%9C%EB%B0%9C_KU-v0.2.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Completed</sub> | 
-| <sub>2</sub> | <sub>VNFFF Construction Algorithm in Tacker</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Due Apr.</sub> |
+| <sub>2</sub> | <sub>VNFFG Construction Algorithm in Tacker</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Due Apr.</sub> |
 
 
 ***
