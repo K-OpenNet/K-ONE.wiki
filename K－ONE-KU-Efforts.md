@@ -15,7 +15,7 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Gwangwoo Park</sub> | <sub>KU</sub> | <sub>Ph.D.</sub> | <sub> kwoo17_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06- 16.02</sub> |
+| <sub>1</sub> | <sub>Gwangwoo Park</sub> | <sub>KU</sub> | <sub>Ph.D.</sub> | <sub> kwoo17_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06-16.02</sub> |
 
 ***
 
