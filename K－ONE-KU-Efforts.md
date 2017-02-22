@@ -115,8 +115,8 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>Resource Management in Service Chaining (draft-irtf-nfv-resource-management-service-chain-02)</sub> | <sub>S. Lee, S. Pack, M. Shin, E. Paik, and R. Browne</sub> | <sub>기고문 채택</sub> | 
-| <sub>1</sub> | <sub>Resource Management in Service Chaining (draft-irtf-nfv-resource-management-service-chain-03)</sub> | <sub>S. Lee, S. Pack, M. Shin, E. Paik, and R. Browne</sub> | <sub>기고문 채택</sub> | 
-| <sub>2</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-01)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
+| <sub>2</sub> | <sub>Resource Management in Service Chaining (draft-irtf-nfv-resource-management-service-chain-03)</sub> | <sub>S. Lee, S. Pack, M. Shin, E. Paik, and R. Browne</sub> | <sub>기고문 채택</sub> | 
+| <sub>3</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-01)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
 
  2차년도
 
