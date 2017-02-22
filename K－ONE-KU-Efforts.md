@@ -124,3 +124,5 @@
 | <sub>1</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-02)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
 | <sub>2</sub> | <sub>네트워크 기능 가상화 (NFV): SDN 사용 (TTAR-01.0009)</sub> | <sub>백상헌, 이승익, 신명기</sub> | <sub>기고문 채택</sub> | 
 
+***
+
