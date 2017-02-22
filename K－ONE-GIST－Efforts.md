@@ -20,7 +20,7 @@
 
 ***
 
-## Output
+## Effort Outcome
 
 > ### Software
 
