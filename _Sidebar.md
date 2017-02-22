@@ -18,12 +18,12 @@
 
 ---
 
-[**K-ONE GIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-GIST-Efforts)
+[**K-ONE GIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-GIST-Efforts)
 
-[**K-ONE SSU Efforts**]()
+[**K-ONE SSU Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-SSU-Efforts)
 
-[**K-ONE KU Efforts**]()
+[**K-ONE KU Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-KU-Efforts)
 
-[**K-ONE POSTECH Efforts**]()
+[**K-ONE POSTECH Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-POSTECH-Efforts)
 
-[**K-ONE KAIST Efforts**]()
+[**K-ONE KAIST Efforts**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-KAIST-Efforts)
