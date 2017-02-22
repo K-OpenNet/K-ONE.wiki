@@ -127,3 +127,19 @@
 
 ***
 
+> ### Software
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>다중 소프트웨어 정의 네트워크 (SDN) 컨트롤러 환경에서 마스터 컨트롤러 할당 기법 성능 분석 시뮬레이터</sub> | <sub>서동은, 백상헌 </sub> | <sub>등록</sub> | 
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> 모바일 엣지 컴퓨팅 환경에서 가상머신 배치 기법 성능 분석 시뮬레이터 </sub> | <sub>이재욱, 백상헌</sub> | <sub>등록예정</sub> | 
+
+***
+
