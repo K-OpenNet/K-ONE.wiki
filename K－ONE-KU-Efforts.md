@@ -50,13 +50,13 @@
 
  1차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>INFOCOM2016</sub> | <sub>Optimal Master Controller Assignment for Minimizing Flow Setup Latency in SDN</sub> | <sub>Dongeun Suh, Jaewook Lee, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
 
  2차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>NETSOFT2016</sub> | <sub>Optimal Network Resource Utilization in Service Function Chaining</sub> | <sub>Insun Jang, Sukjin Choo, Myeongsu Kim, Sangheon Pack, and MyungKi Shin</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>OSSN2016</sub> | <sub>On Performance of OpenDaylight Clustering</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Taehong Kim, and Jiyoung Kwak</sub> | <sub>Published</sub> |
@@ -69,7 +69,7 @@
 
  1차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>OPNFV에서의 결함관리 프로젝트 동향</sub> | <sub>이재욱, 고한얼, 서동은, 백상헌</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>JCCI 2016</sub> | <sub>OpenDaylight SFC의 서비스 기능 경로 선택 기법 분석</sub> | <sub>백호성, 서동은, 이재욱, 백상헌</sub> | <sub>Published</sub> |
@@ -79,7 +79,7 @@
 
  2차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>한국통신학회 하계종합학술발표회</sub> | <sub>프로그램 가능한 데이터 평면을 위한 연구 동향</sub> | <sub>한솔, 백호성, 장석원, 백상헌</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>한국통신학회 하계종합학술발표회</sub> | <sub>SDN 제어평면 동적 클러스터링 이슈 분석</sub> | <sub>장석원, 서동은, 백상헌</sub> | <sub>Published</sub> |
@@ -127,7 +127,7 @@
 
 ***
 
-> ### Software
+> ### Software copyright registration
 
  1차년도
 
