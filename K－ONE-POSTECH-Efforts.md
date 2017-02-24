@@ -81,6 +81,7 @@
 | <sub>2</sub> | <sub>소규모 지역에 밀집된 와이파이 액세스 지점들의 중앙 컨트롤러 기반 주 채널 선택 방법 및 이를 위한 장치 </sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>출원</sub> | 
 
  2차년도
+
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>통신 네트워크에서 통신 노드의 채널 선택 방법</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>출원</sub> | 
