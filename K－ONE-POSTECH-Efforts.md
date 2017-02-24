@@ -36,7 +36,7 @@
 |:---:|:-------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>WLANMan: A Cloud-based Wireless LAN Management System in ONOS Controllers</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Accepted</sub> |
 | <sub>2</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>Graph Abstraction Based Virtual Network Management Framework For SDN</sub> | <sub>Yoonseon Han, Jonghwan Hyun, James Won-Ki Hong</sub> | <sub>Accepted</sub> |
-| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <subA Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Accepted</sub> |
+| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>A Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Accepted</sub> |
 
  2차년도
 
