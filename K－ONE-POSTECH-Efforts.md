@@ -20,6 +20,9 @@
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
+| <sub>1</sub> | <sub>Jian Li</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>2</sub> | <sub>Jian Li</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 
 > ### Technical Report
 
