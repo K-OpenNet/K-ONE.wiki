@@ -20,31 +20,19 @@
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Jian Li</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>2</sub> | <sub>Jian Li</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>2</sub> | <sub>Yoonseon Han</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 | <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 
 > ### Technical Report
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>ONOS 상 LISP Provider 설계 및 구현</sub> | <sub>Seungho Ryu</sub> | <sub>Completed</sub> | 
+| <sub>2</sub> | <sub>ONOS 컨트롤러의 OpenFlow 모니터링 시스템 설계 및 구현</sub> | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
+| <sub>3</sub> | <sub>ONOS 상 LISP Controller 설계 및 구현</sub> | <sub>Yoonseon Han</sub> | <sub>Completed</sub> | 
 
 ***
-
-> ### SCI & SCI-E Journal
-
- 1차년도
-
-|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
-|:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>WLANMan: A Cloud-based Wireless LAN Management System in ONOS Controllers</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Accepted</sub> |
-| <sub>2</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>Graph Abstraction Based Virtual Network Management Framework For SDN</sub> | <sub>Yoonseon Han, Jonghwan Hyun, James Won-Ki Hong</sub> | <sub>Accepted</sub> |
-| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>A Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Accepted</sub> |
-
- 2차년도
-
-|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
-|:---:|:-------:|-------|:-------:|:------:|
 
 > ### International Paper
 
@@ -52,6 +40,9 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>WLANMan: A Cloud-based Wireless LAN Management System in ONOS Controllers</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Accepted</sub> |
+| <sub>2</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>Graph Abstraction Based Virtual Network Management Framework For SDN</sub> | <sub>Yoonseon Han, Jonghwan Hyun, James Won-Ki Hong</sub> | <sub>Accepted</sub> |
+| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>A Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Accepted</sub> |
 
  2차년도
 
