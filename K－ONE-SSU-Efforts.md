@@ -1,7 +1,8 @@
 K－ONE SSU Efforts
 
 ## Participants
-![](https://github.com/K-OpenNet/K-ONE/blob/master/images/SSU_Participants.png )
+![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png )
+
 > ### Current Member
 
 
