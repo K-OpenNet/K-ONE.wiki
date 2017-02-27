@@ -14,7 +14,7 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Seungho Ryu</sub> | <sub>POSTECH</sub> | <sub></sub> | <sub>seon054@postech.ac.kr</sub>  | <sub></sub> | <sub>15.06 ~ 16.06</sub> |
+| <sub>1</sub> | <sub>Seungho Ryu</sub> | <sub>POSTECH</sub> | <sub></sub> | <sub>seunghoryu@postech.ac.kr</sub>  | <sub></sub> | <sub>15.06 ~ 16.06</sub> |
 
 ***
 
