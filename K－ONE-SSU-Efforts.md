@@ -124,13 +124,13 @@ K－ONE SSU Efforts
 
  1차년도
 
- |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> High Availability mechanism for Service Function Chains draft-xuan-sfc-chain-high-availability-01</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>기고</sub> | 
 
 
  2차년도
- |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> draft-xuan-sfc-policy-sfp-adjustment-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
 | <sub>1</sub> | <sub> draft-xuan-dmm-multicast-mobility-slicing-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
