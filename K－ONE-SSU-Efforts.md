@@ -10,7 +10,7 @@ K－ONE SSU Efforts
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Hyun-sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub></sub> | <sub>15.06 ~</sub> |
 | <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
-| <sub>3</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
+| <sub>3</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
 | <sub>4</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
 
 
