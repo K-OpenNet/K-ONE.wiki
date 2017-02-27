@@ -10,9 +10,8 @@ K－ONE SSU Efforts
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub></sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~ 16.05</sub> |
-| <sub>3</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
-| <sub>4</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
+| <sub>2</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
+| <sub>3</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~</sub> |
 
 
 
@@ -21,6 +20,7 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
+| <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub></sub> | <sub>15.06 ~ 16.05</sub> |
 
 ***
 
