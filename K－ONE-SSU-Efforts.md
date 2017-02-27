@@ -117,3 +117,22 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub>PEER CORRESPONDING TO THE DOMAIN IN MULTI-DOMAIN ENVIRONMENT</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>출원</sub> | 
 | <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> | 
 
+
+
+> ### 표준화
+
+ 1차년도
+
+ |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> High Availability mechanism for Service Function Chains draft-xuan-sfc-chain-high-availability-01</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>기고</sub> | 
+
+
+ 2차년도
+ |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> draft-xuan-sfc-policy-sfp-adjustment-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
+| <sub>1</sub> | <sub> draft-xuan-dmm-multicast-mobility-slicing-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
+| <sub>1</sub> | <sub> draft-xuan-nfvrg-ha-sfc-01</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
+| <sub>1</sub> | <sub> draft-vu-sfc-md-scheme-interoperation-00</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>기고</sub> | 
+| <sub>1</sub> | <sub> draft-ietf-sfc-hierarchical-02</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>채택</sub> | 
