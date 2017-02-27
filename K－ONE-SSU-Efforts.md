@@ -1,1 +1,116 @@
 K－ONE SSU Efforts
+
+## Participants
+
+> ### Current Member
+
+![](https://github.com/K-OpenNet/K-ONE/blob/master/images/GIST_Participants.png)
+
+|  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
+|:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
+| <sub>1</sub> | <sub>Hyun-sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>15.06 ~</sub> |
+| <sub>2</sub> | <sub>Do-Truong Xuan</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~</sub> |
+| <sub>3</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>kms313@ssu.ac.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~</sub> |
+| <sub>4</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub>[IoT-Cloud Hub]()</sub> | <sub>15.06 ~</sub> |
+
+
+> ### Previous Member
+
+|  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
+|:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
+
+***
+
+## Effort Outcome
+
+> ### Software
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
+|:---:|:---------:|:--------:|:-------:|:------------------:|
+| <sub>1</sub> | <sub>Vu-Anh Vu</sub> | <sub>계층적 서비스를 기능 체인 컨트롤러를 위한 포워딩 및 분류 관리 모듈</sub> | <sub></sub> | <sub></sub> |
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
+|:---:|:---------:|:--------:|:-------:|:------------------:|
+| <sub>1</sub> | <sub>Hyun-sik Yang</sub> | <sub>VNF 상태 관리를 위한 모니터링 드라이버 </sub> | <sub></sub> | <sub>3월등록시작</sub> |
+
+> ### Technical Report
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>ETSI 문서에 따른 VNF Manager 구성 기능 현황 분석</sub> | <sub>Hyun-sik Yang</sub> | <sub>Completed</sub> | 
+| <sub>2</sub> | <sub>OPNFV에서의 Fault Management 관련 프로젝트 현황</sub> | <sub>Min-Sik Kim</sub> | <sub>Completed</sub> |
+| <sub>3</sub> | <sub>Clustering service for VNF manager and orchestrator</sub> | <sub>Do-Truong Xuan</sub> | <sub>Completed</sub> |
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>예정(~5월)</sub> | 
+
+
+***
+
+> ### SCI & SCI-E Journal
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Sensors (MDPI)</sub> | <sub>An Efficient Interactive Model for On-Demand Sensing-As-A-Servicesof Sensor-Cloud</sub> | <sub>Thanh-Dinh, Young-Han Kim</sub> | <sub>Published</sub> |
+
+> ### International Paper
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Wireless Personal Communications</sub> | <sub>SDN and Virtualization-Based LTE Mobile Network</sub> | <sub>Van-Giang Nguyen, Truong-Xuan Do, Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>ICCCRI</sub> | <sub>Alarm-based Monitoring for High Availability in Service Function Chain</sub> | <sub>Hyun-Sik Yang,Min-Sik Kim, Van-Tung Doan, Young-Han Kim</sub> | <sub>Published</sub> |
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Netsoft 2016</sub> | <sub>An Implementation of Hierarchical Service Function Chaining using OpenDaylight Platform</sub> | <sub>Vu-anh Vu, Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>ICTC 2016</sub> | <sub>TOSCA-based Clustering Service for Network Function Virtualization</sub> | <sub>Min-Sik Kim,Truong-Xuan Do,Young-Han Kim</sub> | <sub>Published</sub> |
+
+> ### Domestic Paper
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>JCCI 2016</sub> | <sub>오픈스택환경에서의 OVN기반 SFC 적용기법</sub> | <sub>Min-Sik Kim, Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>JCCI 2016</sub> | <sub>고가용성을 위한 상태정보 기반 이전기법</sub> | <sub>Hyun-Sik Yang, Young-Han Kim</sub> | <sub>Published</sub> |
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>2016 하계 학술대회</sub> | <sub>OPNFV 환경에서의 자동화된 클러스터링 서비스 매니저</sub> | <sub>Min-Sik Kim, Truong-Xuan Do, Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>2017 동계학술대회</sub> | <sub>An effective approach to enhance resource utilization in multi-layered network slicing</sub> | <sub>Van-Tung Doan, Min-Sik Kim, Young-Han Kim</sub> | <sub>Published</sub> |
+
+***
+
+> ### Patent
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Vu-Anh Vu, Hyun-Sik Yang, Young-Han Kim</sub> | <sub>출원</sub> | 
+| <sub>2</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>Van-Tung Doan, Truong-Xuan Do, Young-Han Kim</sub> | <sub>출원</sub> | 
+
+ 2차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>PEER CORRESPONDING TO THE DOMAIN IN MULTI-DOMAIN ENVIRONMENT</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>출원</sub> | 
+| <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> | 
+
