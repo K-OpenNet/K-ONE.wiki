@@ -118,6 +118,7 @@ K－ONE SSU Efforts
 | <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> | 
 
 
+***
 
 > ### 표준화
 
@@ -136,3 +137,5 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub> draft-xuan-nfvrg-ha-sfc-01</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
 | <sub>1</sub> | <sub> draft-vu-sfc-md-scheme-interoperation-00</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>기고</sub> | 
 | <sub>1</sub> | <sub> draft-ietf-sfc-hierarchical-02</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>채택</sub> | 
+
+***
