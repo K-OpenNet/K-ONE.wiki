@@ -34,7 +34,7 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>ONOS 상 LISP Provider 설계 및 구현</sub> | <sub>Seungho Ryu</sub> | <sub>Completed</sub> | 
-| <sub>2</sub> | <sub>ONOS 컨트롤러의 OpenFlow 모니터링 시스템 설계 및 구현</sub>(https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2311_ONOS_%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC%EC%9D%98_OpenFlow_%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B5%AC%ED%98%84_POSTECH_%EA%B9%80%EC%9A%B0%EC%A4%91.pdf) | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
+| <sub>2</sub> | <sub>[ONOS 컨트롤러의 OpenFlow 모니터링 시스템 설계 및 구현](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2311_ONOS_%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC%EC%9D%98_OpenFlow_%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B5%AC%ED%98%84_POSTECH_%EA%B9%80%EC%9A%B0%EC%A4%91.pdf)</sub> | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
 | <sub>3</sub> | <sub>ONOS 상 LISP Controller 설계 및 구현</sub> | <sub>Yoonseon Han</sub> | <sub>Due Apr.</sub> | 
 | <sub>4</sub> | <sub>ONOS 상 LISP SBI 지원 및 Netconf를 통한 관리 방법의 설계 및 구현 </sub> | <sub>Yoonseon Han, Junemuk Choi</sub> | <sub>Due Apr.</sub> | 
 | <sub>5</sub> | <sub>ONOS상 Mastership 관리 방법의 설계 및 구현 (가제)</sub> | <sub>Woojoong Kim</sub> | <sub>Due Apr.</sub> | 
