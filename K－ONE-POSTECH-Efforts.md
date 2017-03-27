@@ -6,7 +6,7 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>seon054@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub><sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>15.06 ~</sub> |
+| <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>seon054@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane),[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>15.06 ~</sub> |
 | <sub>2</sub> | <sub>Woojoong Kim</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>woojoong@postech.ac.kr</sub>  | <sub>[ONOS-MasMan](https://github.com/K-OpenNet/ONOS-MasMan)</sub> | <sub>15.06 ~</sub> |
 | <sub>3</sub> | <sub>Junemuk Choi</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>juk909090@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>16.06 ~</sub> |
 
