@@ -26,7 +26,7 @@
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>0.8</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 | <sub>2</sub> | <sub>Yoonseon Han, Junemuk Choi</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>0.7</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>.</sub> | <sub>0.7</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>[ONOS-MasMan](https://github.com/K-OpenNet/ONOS-MasMan)</sub> | <sub>0.7</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 | <sub>4</sub> | <sub>Woojoong Kim</sub> | <sub>SDN상 휴리스틱 기반의 스위치-컨트롤러 배치 소프트웨어</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 
 > ### Technical Report
