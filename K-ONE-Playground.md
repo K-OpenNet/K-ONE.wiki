@@ -1,4 +1,3 @@
-## K-ONE Playground
 ### K-Cluster 중심의 K-ONE 공용개발환경
 ![alt tag](https://github.com/K-OpenNet/K-ONE/blob/master/images/K-Cluster-centric_K-ONE_Playground.png)
 
