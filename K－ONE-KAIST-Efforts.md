@@ -75,8 +75,8 @@
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub> 소프트웨어 정의 네트워크 기반 대규모 시스템을 위한 분산 기계 학습 프레임워크 </sub> | <sub>Seungwon Shin, Seunghyeon Lee, Jinwoo Kim</sub> | <sub>해외출원예정</sub> | 
-| <sub>2</sub> | <sub>미정  </sub> | <sub>Seungwon Shin, Chanhee Lee</sub> | <sub>출원</sub> | 
+| <sub>1</sub> | <sub> METHOD, APPARATUS AND COMPUTER PROGRAM FOR ANALYZING PERFORMANCE OF NETWORK APPLICATION IN SOFTWARE DEFINED NETWORKING ENVIRONMENT </sub> | <sub>Seungwon Shin, Heedo Kang, Seungsoo Lee, Changhoon Yoon</sub> | <sub>해외출원</sub> | 
+| <sub>2</sub> | <sub>소프트웨어 정의 네트워킹에서의 악성 프로그램 탐지 시스템</sub> | <sub>Seungwon Shin, Chanhee Lee, Changhoon Yoon, Sangil Cha</sub> | <sub>출원</sub> | 
 
 ***
 
