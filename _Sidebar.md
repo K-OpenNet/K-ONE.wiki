@@ -12,7 +12,7 @@
 
 ---
 
-[**K-ONE Cluster & Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 <!--
 * [**NFV-Cloud Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
