@@ -6,7 +6,6 @@
 
 <sub>K-ONE 공용개발환경은 SDN/NFV/Cloud에 초점이 맞춰진 오픈소스 네트워킹 소프트웨어 개발을 위한 글로벌 개발자 생태계로써 의의가 있습니다. 오픈소스 개발자는 K-ONE 공용개발환경을 통해 Compute/Storage/Networking으로 구성된 융합형 박스 자원을 동적으로 재구성하여 활용할 수 있습니다. 이는 오픈소스 개발자가 SDN/NFV/Cloud 통합으로 구성되는 미래형 소프트웨어-정의 인프라(SDI)를 실증적으로 개발할 수 있는 환경을 제공합니다.</sub>
 
-## K-Cluster
 ### K-Cluster의 컨셉 디자인
 ![alt tag](https://github.com/K-OpenNet/K-ONE/blob/master/images/K-Cluster_Concept_Design-v0.3.png)
 
