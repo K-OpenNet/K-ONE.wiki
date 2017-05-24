@@ -14,13 +14,13 @@
 
 <sub>K-Cluster의 정의 및 요구사항에 기반하여 K-Cluster를 위의 그림과 같은 구성으로 설계합니다. K-Cluster를 구성하고 있는 K-Tower, K-Cube, K-Fabric, 그리고 사물인터넷 연계를 위한 IoT-Cloud Hub 항목에 대해서는 아래와 같이 설명할 수 있습니다.</sub>
 
-* <sub>K-Tower: K-Cluster 전체를 DevOps 관점에서 자동 관리 및 운영하기 위해 박스의 관제(Monitor & Control)를 전담하며, 동시에 K-Cluster의 대표 인터페이스 역할을 수행</sub>
+* <sub>**K-Tower:** K-Cluster 전체를 DevOps 관점에서 자동 관리 및 운영하기 위해 박스의 관제(Monitor & Control)를 전담하며, 동시에 K-Cluster의 대표 인터페이스 역할을 수행</sub>
 
-* <sub>K-Cube: 동종의 K-Small 박스들로 구성된 Compute/Storage/Networking 자원 클러스터로 SDN/NFV/Cloud를 위한 자원을 제공하는 역할을 수행</sub>
+* <sub>**K-Cube:** 동종의 K-Small 박스들로 구성된 Compute/Storage/Networking 자원 클러스터로 SDN/NFV/Cloud를 위한 자원을 제공하는 역할을 수행</sub>
 
-* <sub>K-Fabric: 오픈소스 네트워킹 박스인 K-Switch들로 구성되며, K-Cluster 중앙에 위치하여 구성 요소 사이의 빠르고 유연하며 안정된 연결성을 제공하는 역할을 수행</sub>
+* <sub>**K-Fabric:** 오픈소스 네트워킹 박스인 K-Switch들로 구성되며, K-Cluster 중앙에 위치하여 구성 요소 사이의 빠르고 유연하며 안정된 연결성을 제공하는 역할을 수행</sub>
 
-* <sub>IoT-Cloud Hub: 사물인터넷과 K-Cluster와의 연계하기 위한 교두보 역할을 수행</sub>
+* <sub>**IoT-Cloud Hub:** 사물인터넷과 K-Cluster와의 연계하기 위한 교두보 역할을 수행</sub>
 
 ### K-ONE 공용개발환경 구성현황도
 ![alt tag](https://github.com/K-OpenNet/K-ONE/blob/master/images/%5B170104%5DK-ONE_Playground_Current_Configuration.png)
