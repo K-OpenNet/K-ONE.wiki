@@ -7,8 +7,8 @@
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>kangheedo_at_kaist.ac.kr</sub>  | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Jinwoo Kim</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>jinwoookim_at_kaist.ac.kr</sub> | <sub>[ONOS-ApSM](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>15.06 ~</sub> |
-| <sub>3</sub> | <sub>Seunghyeon Lee</sub> | <sub>KAIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>coksm1963_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>15.06 ~</sub> |
+| <sub>2</sub> | <sub>Chanhee Lee</sub> | <sub>KAIST</sub> | <sub>Researcher</sub> | <sub>mitzvah_at_kaist.ac.kr</sub> | <sub>[ONOS-ApSM](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>16.10 ~</sub> |
+| <sub>3</sub> | <sub>Seunghyeon Lee</sub> | <sub>KAIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>coksm1963_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>15.06 ~</sub> 
 
 
 ***
@@ -30,7 +30,8 @@
 | <sub>1</sub> | <sub>[ONOS 컨트롤러 보안을 위한 Security-Mode ONOS 설계 및 구현](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2308-ONOS-ONOS_%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC_%EB%B3%B4%EC%95%88%EC%9D%84_%EC%9C%84%ED%95%9C_Security-Mode_ONOS_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B5%AC%ED%98%84_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84-v1.0.pdf)</sub> | <sub>Heedo Kang</sub> | <sub>Completed</sub> | 
 | <sub>2</sub> | <sub>[Security-Mode ONOS 기반 자동 퍼미션 추출](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2310_ONOS-Security-Mode_ONOS_%EA%B8%B0%EB%B0%98_%EC%9E%90%EB%8F%99_%ED%8D%BC%EB%AF%B8%EC%85%98_%EC%B6%94%EC%B6%9C_KAIST_%EA%B9%80%EC%A7%84%EC%9A%B0-v1.0.pdf)</sub> | <sub>Jinwoo Kim</sub> | <sub>Completed</sub> |
 | <sub>3</sub> | <sub>[가상 네트워크의 접근제어를 위한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2309_ONOS-%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC_%EC%A0%9C%EC%96%B4%EB%A5%BC_%EC%9C%84%ED%95%9C_Security-Mode_ONOS_KAIST_%EC%9D%B4%EC%8A%B9%ED%98%84-v1.0.pdf)</sub> | <sub>Seunghyeon Lee</sub> | <sub>Completed</sub> |
-| <sub>4</sub> | <sub>Security-Mode ONOS</sub> | <sub>Heedo Kang, Jinwoo Kim, Seunghyeon Lee</sub> | <sub>Due Apr.</sub> |
+| <sub>4</sub> | <sub>[Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2321_ONOS-Security-Mode_ONOS.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
+
 
 
 ***
@@ -75,7 +76,7 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> 소프트웨어 정의 네트워크 기반 대규모 시스템을 위한 분산 기계 학습 프레임워크 </sub> | <sub>Seungwon Shin, Seunghyeon Lee, Jinwoo Kim</sub> | <sub>해외출원예정</sub> | 
-| <sub>2</sub> | <sub>미정  </sub> | <sub>Seungwon Shin, Chanhee Lee</sub> | <sub>출원예정</sub> | 
+| <sub>2</sub> | <sub>미정  </sub> | <sub>Seungwon Shin, Chanhee Lee</sub> | <sub>출원</sub> | 
 
 ***
 
@@ -91,6 +92,6 @@
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub> 보안모드오노스에서 애플리케이션이 필요한 퍼미션을 자동으로 분석하는 툴 </sub> | <sub>Heedo Kang, Seungwon Shin</sub> | <sub>등록예정</sub> | 
+| <sub>1</sub> | <sub> 보안모드오노스에서 애플리케이션이 필요한 퍼미션을 자동으로 분석하는 툴 </sub> | <sub>Heedo Kang, Seungwon Shin</sub> | <sub>등록</sub> | 
 
 ***
