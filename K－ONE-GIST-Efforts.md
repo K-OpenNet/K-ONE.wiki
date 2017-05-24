@@ -107,5 +107,7 @@
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>클라우드 서비스를 위한 사용자 인터페이스</sub> | <sub>JongWon Kim, Jun-Sik Shin, Jeongju Bae</sub> | <sub>출원</sub> | 
 | <sub>2</sub> | <sub>클라우드 서비스 제공장치 및 클라우드 서비스 제공방법</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>출원</sub> | 
+| <sub>3</sub> | <sub>멀티 박스 클러스터 환경에 대한 3차원 시각화 방법</sub> | <sub>JongWon Kim, Taekho Nam</sub> | <sub>출원
+진행</sub> | 
 
 ***
