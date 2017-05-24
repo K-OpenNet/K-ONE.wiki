@@ -4,7 +4,7 @@
 
 [**K-ONE Participants**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Participants)
 
-[**K-ONE Software**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Software-Solutions)
+[**K-ONE Software Solutions**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Software-Solutions)
 
 [**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
 
