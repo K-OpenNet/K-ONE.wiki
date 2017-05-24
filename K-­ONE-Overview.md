@@ -1,4 +1,3 @@
-# K-ONE Collaboration Project
 K-ONE 협업 프로젝트는 SDN/NFV/Cloud 통합 차세대 네트워킹 오픈소스 소프트웨어 개발을 위한 프로젝트입니다.
 
 K-ONE Collaboration Project is the project for developing next-generation networking opensource software. In this project, we aim on integrating of SDN/NFV/Cloud.  
