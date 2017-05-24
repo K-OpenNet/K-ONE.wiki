@@ -8,7 +8,7 @@
 
 [**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
 
-[**K-ONE Demonstration**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE/Demonstration)
+[**K-ONE Demonstration**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Demonstration)
 
 ---
 
