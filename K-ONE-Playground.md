@@ -20,7 +20,7 @@
 
 * <sub>**K-Fabric:** 오픈소스 네트워킹 박스인 K-Switch들로 구성되며, K-Cluster 중앙에 위치하여 구성 요소 사이의 빠르고 유연하며 안정된 연결성을 제공하는 역할을 수행</sub>
 
-* <sub>**IoT-Cloud Hub:** 사물인터넷과 K-Cluster와의 연계하기 위한 교두보 역할을 수행</sub>
+* <sub>**IoT-Cloud Hub**: K-Cluster를 사물인터넷과 연계하여 개발 및 실증할 필요가 있을 때, K-Cluster와 IoT Things 사이의 연결성을 제공하는 교두보 역할을 수행</sub>
 
 ### K-ONE 공용개발환경 구성현황도
 ![alt tag](https://github.com/K-OpenNet/K-ONE/blob/master/images/%5B170104%5DK-ONE_Playground_Current_Configuration.png)
