@@ -93,6 +93,9 @@
 | <sub>2</sub> | <sub>정보과학회 컴퓨팅의 실제</sub> | <sub>멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크</sub> | <sub>Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>한국통신학회논문지</sub> | <sub>SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정</sub> | <sub>Heebum Yoon, Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
 | <sub>4</sub> | <sub>KICS 동계종합학술발표회</sub> | <sub>베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축</sub> | <sub>Namgon Lucas Kim, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>5</sub> | <sub>JCCI2017</sub> | <sub>K-Cluster에 기반한 SDN/NFV/Cloud 통합을 위한 공용개발환경</sub> | <sub>Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>6</sub> | <sub>JCCI2017</sub> | <sub>네트워크 인터페이스에 선별적으로 적용하는 IO Visor 기반의 SmartX Box 패킷 트레이싱</sub> | <sub>Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
+
 
 ***
 
