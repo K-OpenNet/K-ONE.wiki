@@ -49,7 +49,7 @@
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>Malaysian Journal of Computer Science</sub> | <sub>Enhanced ONOS SDN Controllers Deployment for Federated Multi-Domain SDN-Cloud with SD-Routing-Exchange</sub> | <sub>Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim</sub> | <sub>Accepted</sub> |
+| <sub>1</sub> | <sub>Malaysian Journal of Computer Science</sub> | <sub>Enhanced ONOS SDN Controllers Deployment for Federated Multi-domain SDN-Cloud with SD-Routing-Exchange</sub> | <sub>Aris Risdianto, Pang-Wei Tsai, Teck Chaw Ling, Chu-Sing Yang, JongWon Kim</sub> | <sub>Accepted</sub> |
 
 > ### International Paper
 
