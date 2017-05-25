@@ -1,5 +1,3 @@
-[**Home**](https://github.com/K-OpenNet/K-ONE/wiki)
-
 [**K-ONE Project Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8D%C2%ADONE-Project-Overview)
 
 [**K-ONE Participants**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Participants)
