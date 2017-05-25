@@ -1,18 +1,18 @@
 [**Home**](https://github.com/K-OpenNet/K-ONE/wiki)
 
-[**K-ONE Project Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K-%C2%ADONE-Project-Overview)
+[**K-ONE Project Overview**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8D%C2%ADONE-Project-Overview)
 
-[**K-ONE Participants**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Participants)
+[**K-ONE Participants**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Participants)
 
-[**K-ONE Software Solutions**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Software-Solutions)
+[**K-ONE Software Solutions**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Software-Solutions)
 
-[**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Technical-Documents)
+[**K-ONE Technical Documents**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Technical-Documents)
 
-[**K-ONE Demonstration**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Demonstration)
+[**K-ONE Demonstration**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Demonstration)
 
 ---
 
-[**K-ONE Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
+[**K-ONE Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K%EF%BC%8DONE-Playground)
 <!--
 * [**NFV-Cloud Playground**](https://github.com/K-OpenNet/K-ONE/wiki/K-ONE-Playground)
 
