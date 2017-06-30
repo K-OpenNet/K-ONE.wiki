@@ -64,6 +64,11 @@
 | <sub>4</sub> | <sub>ICUFN2016</sub> | <sub>Optimal Placement of Service Function Chaining</sub> | <sub>Haneul Ko, Dongeun Suh, Hosung Baek, Sangheon Pack, and Jiyoung Kwak</sub> | <sub>Published</sub> |
 | <sub>5</sub> | <sub>ICOIN2017</sub> | <sub>Distributed Service Function Failover Mechanism in Service Function Chaining</sub> | <sub>Dongeun Suh, Hosung Baek, Seokwon Jang, Sol Han, and Sangheon Pack</sub> | <sub>Published</sub> |
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub>Insun Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
@@ -105,6 +110,11 @@
 | <sub>2</sub> | <sub>서비스 기능 체인의 고가용성을 위한 분산적인 서비스 기능 장애 복 구를 위한 방법 및 시스템</sub> | <sub>백상헌, 서동은, 백호성</sub> | <sub>출원</sub> | 
 | <sub>3</sub> | <sub>BFD 프로토콜 기반의 결함 분류 장치 및 방법</sub> | <sub>백상헌, 백호성</sub> | <sub>출원</sub> | 
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>METHOD FOR ASSIGNING MASTER CONTROLLER IN SOFTWARE DEFINED NETWORK</sub> | <sub>Sangheon Pack, Dongeun Suh </sub> | <sub>출원 (미국, No. 15/632,525)</sub> | 
 
 ***
 
