@@ -68,7 +68,7 @@
 
 |  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub>Insun Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub> Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
