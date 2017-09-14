@@ -40,11 +40,17 @@
 
 > ### SCI & SCI-E Journal
 
+ To appear 
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Future Generation Computer Systems (FGCS)</sub> | <sub>CG-E2S2: Consistency-Guaranteed and Energy Efficient Sleep Scheduling Algorithm with Data Aggregation for IoT</sub> | <sub>Haneul Ko, Jaewook Lee, and Sangheon Pack</sub> | <sub>Accepted</sub> |
+
  2차년도
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE Communications Magazine</sub> | <sub>Towards Highly Available and Scalable Software Defined Networks for Service Provider</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Myung-Sup Kim, Taehong Kim, Chang-Gyu Lim</sub> | <sub>Accepted</sub> |
+| <sub>1</sub> | <sub>IEEE Communications Magazine</sub> | <sub>Towards Highly Available and Scalable Software Defined Networks for Service Provider</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Myung-Sup Kim, Taehong Kim, Chang-Gyu Lim</sub> | <sub>Publised</sub> |
 
 > ### International Paper
 
