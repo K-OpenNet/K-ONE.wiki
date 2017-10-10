@@ -124,7 +124,7 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>3</sub> | <sub>2017 허계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스 모니터링 툴과의 연동 구조 설계</sub> | <sub>Min-Wook Kim,Van-Tung Doan,Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>2017 하계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스 모니터링 툴과의 연동 구조 설계</sub> | <sub>Min-Wook Kim,Van-Tung Doan,Young-Han Kim</sub> | <sub>Published</sub> |
 
 ***
 
