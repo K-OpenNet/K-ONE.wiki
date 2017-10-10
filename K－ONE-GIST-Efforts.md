@@ -16,8 +16,8 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Namgon Lucas Kim</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>namgon_at_smartx.kr</sub> | <sub>[OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>15.06- 16.06</sub> |
-| <sub>2</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jshan_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~ 17.06</sub> |
+| <sub>1</sub> | <sub>Namgon Lucas Kim</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>namgon_at_smartx.kr</sub> | <sub>[OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>15.06 - 16.06</sub> |
+| <sub>2</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jshan_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 - 17.06</sub> |
 
 ***
 
