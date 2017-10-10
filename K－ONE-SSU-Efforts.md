@@ -10,17 +10,17 @@ K－ONE SSU Efforts
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub>OPNFV-portscanning</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub>OPNFV-StateMon</sub> | <sub>15.06 ~</sub> |
-| <sub>3</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Alarm </sub> | <sub>15.06 ~</sub> |
-
+| <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub>OPFV-Cluster</sub> | <sub>17.06 ~</sub> |
+| <sub>3</sub> | <sub>Min-Wook Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>delightwook@dcn.ssu.ac.kr</sub> | <sub>OPFV-HA</sub> | <sub>17.03 ~</sub> |
 
 
 
 > ### Previous Member
-
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Cluster</sub> | <sub>15.06 ~ 16.05</sub> |
+| <sub>1</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub>OPNFV-StateMon</sub> | <sub>15.06 ~17.03</sub> |
+| <sub>2</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Alarm </sub> | <sub>15.06 ~17.06</sub> |
+
 
 ***
 
@@ -40,6 +40,12 @@ K－ONE SSU Efforts
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Hyun-sik Yang</sub> | <sub>VNF 상태 관리를 위한 모니터링 드라이버 </sub> | <sub></sub> | <sub>3월등록시작</sub> |
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
+|:---:|:---------:|:--------:|:-------:|:------------------:|
+| <sub>1</sub> | <sub>Min-Wook Kim</sub> | <sub>VNF 내 어플리케이션 모니터링을 위한 자빅스 플러그인 </sub> | <sub></sub> | <sub>9월등록시작</sub> |
+
 > ### Technical Report
 
  1차년도
@@ -56,6 +62,10 @@ K－ONE SSU Efforts
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>예정(~5월)</sub> | 
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
 
 ***
 
@@ -66,6 +76,11 @@ K－ONE SSU Efforts
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>Sensors (MDPI)</sub> | <sub>An Efficient Interactive Model for On-Demand Sensing-As-A-Servicesof Sensor-Cloud</sub> | <sub>Thanh-Dinh, Young-Han Kim</sub> | <sub>Published</sub> |
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
 
 > ### International Paper
 
@@ -83,6 +98,12 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub>Netsoft 2016</sub> | <sub>An Implementation of Hierarchical Service Function Chaining using OpenDaylight Platform</sub> | <sub>Vu-anh Vu, Young-Han Kim</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>ICTC 2016</sub> | <sub>TOSCA-based Clustering Service for Network Function Virtualization</sub> | <sub>Min-Sik Kim,Truong-Xuan Do,Young-Han Kim</sub> | <sub>Published</sub> |
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>IEEE ICC 2017</sub> | <sub>An Efficient Sensor-cloud Interactive Model for On-demand Latency Requirement Guarantee</sub> | <sub>Thanh-Dinh, Young-Han Kim</sub> | <sub>Published</sub> |
+
 > ### Domestic Paper
 
  1차년도
@@ -98,6 +119,12 @@ K－ONE SSU Efforts
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>2016 하계 학술대회</sub> | <sub>OPNFV 환경에서의 자동화된 클러스터링 서비스 매니저</sub> | <sub>Min-Sik Kim, Truong-Xuan Do, Young-Han Kim</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>2017 동계학술대회</sub> | <sub>An effective approach to enhance resource utilization in multi-layered network slicing</sub> | <sub>Van-Tung Doan, Min-Sik Kim, Young-Han Kim</sub> | <sub>Published</sub> |
+
+ 3차년도
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>3</sub> | <sub>2017 허계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스
+모니터링 툴과의 연동 구조 설계</sub> | <sub>Min-Wook Kim,Van-Tung Doan,Young-Han Kim</sub> | <sub>Published</sub> |
 
 ***
 
@@ -117,6 +144,13 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub>PEER CORRESPONDING TO THE DOMAIN IN MULTI-DOMAIN ENVIRONMENT</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>출원</sub> | 
 | <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> | 
 
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>서비스 기능 체이닝을 이용하는 네트워크 패킷 처리 장치 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>등록</sub> | 
+| <sub>1</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>등록</sub> | 
 
 ***
 
@@ -138,5 +172,11 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub> draft-xuan-nfvrg-ha-sfc-01</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
 | <sub>1</sub> | <sub> draft-vu-sfc-md-scheme-interoperation-00</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>기고</sub> | 
 | <sub>1</sub> | <sub> draft-ietf-sfc-hierarchical-02</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>채택</sub> | 
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+
 
 ***
