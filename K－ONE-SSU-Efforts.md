@@ -121,6 +121,7 @@ K－ONE SSU Efforts
 | <sub>2</sub> | <sub>2017 동계학술대회</sub> | <sub>An effective approach to enhance resource utilization in multi-layered network slicing</sub> | <sub>Van-Tung Doan, Min-Sik Kim, Young-Han Kim</sub> | <sub>Published</sub> |
 
  3차년도
+
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>3</sub> | <sub>2017 허계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스
