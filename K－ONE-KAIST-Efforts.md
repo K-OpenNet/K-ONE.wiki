@@ -60,6 +60,11 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>한국정보보호학회 동계학술대회 2016</sub> | <sub>소프트웨어 정의 네트워크 기반 분산서비스공격 (DDoS) 탐지 및 대응</sub> | <sub>Seunghyeon Lee, Seungwon Shin</sub> | <sub>Published</sub> |
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>TBA</sub> | <sub></sub> | <sub></sub> | <sub></sub> |
 ***
 
 > ### Patent
@@ -83,7 +88,7 @@
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>소프트웨어정의 네트워킹을 위한 자동 퍼미션 생성 및 검증 프레임워크</sub> | <sub>Seungwon Shin, Heedo Kang</sub> | <sub>출원</sub> | 
+| <sub>1</sub> | <sub>소프트웨어 정의 네트워크에서 퍼미션 모델링 방법, 시스템 및 컴퓨터 프로그램</sub> | <sub>Seungwon Shin, Heedo Kang</sub> | <sub>출원</sub> | 
 | <sub>2</sub> | <sub> APPARATUS, METHOD, AND COMPUTER PROGRAM FOR DETECTING MALWARE IN SOFTWARE DEFINED NETWORK </sub> | <sub>Seungwon Shin, Chanhee Lee, Changhoon Yoon, Sangil Cha</sub> | <sub>해외출원</sub> | 
 
 ***
