@@ -78,6 +78,13 @@
 | <sub>1</sub> | <sub> METHOD, APPARATUS AND COMPUTER PROGRAM FOR ANALYZING PERFORMANCE OF NETWORK APPLICATION IN SOFTWARE DEFINED NETWORKING ENVIRONMENT </sub> | <sub>Seungwon Shin, Heedo Kang, Seungsoo Lee, Changhoon Yoon</sub> | <sub>해외출원</sub> | 
 | <sub>2</sub> | <sub>소프트웨어 정의 네트워킹에서의 악성 프로그램 탐지 시스템</sub> | <sub>Seungwon Shin, Chanhee Lee, Changhoon Yoon, Sangil Cha</sub> | <sub>출원</sub> | 
 
+
+ 3차년도
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>소프트웨어정의 네트워킹을 위한 자동 퍼미션 생성 및 검증 프레임워크</sub> | <sub>Seungwon Shin, Heedo Kang</sub> | <sub>출원</sub> | 
+| <sub>2</sub> | <sub> APPARATUS, METHOD, AND COMPUTER PROGRAM FOR DETECTING MALWARE IN SOFTWARE DEFINED NETWORK </sub> | <sub>Seungwon Shin, Chanhee Lee, Changhoon Yoon, Sangil Cha</sub> | <sub>해외출원</sub> | 
+
 ***
 
 > ### Software
@@ -94,4 +101,9 @@
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> 보안모드오노스에서 애플리케이션이 필요한 퍼미션을 자동으로 분석하는 툴 </sub> | <sub>Heedo Kang, Seungwon Shin</sub> | <sub>등록</sub> | 
 
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> TBA </sub> | <sub></sub> | <sub></sub> | 
 ***
