@@ -38,7 +38,7 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Hyun-sik Yang</sub> | <sub>VNF 상태 관리를 위한 모니터링 드라이버 </sub> | <sub></sub> | <sub>3월등록시작</sub> |
+| <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>VNF 상태 관리를 위한 모니터링 드라이버 </sub> | <sub></sub> | <sub>3월등록시작</sub> |
 
  3차년도
 
@@ -52,15 +52,15 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>ETSI 문서에 따른 VNF Manager 구성 기능 현황 분석</sub> | <sub>Hyun-sik Yang</sub> | <sub>Completed</sub> | 
+| <sub>1</sub> | <sub>ETSI 문서에 따른 VNF Manager 구성 기능 현황 분석</sub> | <sub>Hyun-Sik Yang</sub> | <sub>Completed</sub> |
 | <sub>2</sub> | <sub>OPNFV에서의 Fault Management 관련 프로젝트 현황</sub> | <sub>Min-Sik Kim</sub> | <sub>Completed</sub> |
-| <sub>3</sub> | <sub>Clustering service for VNF manager and orchestrator</sub> | <sub>Do-Truong Xuan</sub> | <sub>Completed</sub> |
+| <sub>3</sub> | <sub>Clustering service for VNF manager and orchestrator</sub> | <sub>Truong-Xuan Do</sub> | <sub>Completed</sub> |
 
  2차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>예정(~5월)</sub> | 
+| <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-Sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>예정(~5월)</sub> |
 
  3차년도
 
@@ -89,21 +89,22 @@ K－ONE SSU Efforts
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>Wireless Personal Communications</sub> | <sub>SDN and Virtualization-Based LTE Mobile Network</sub> | <sub>Van-Giang Nguyen, Truong-Xuan Do, Young-Han Kim</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>ICCCRI</sub> | <sub>Alarm-based Monitoring for High Availability in Service Function Chain</sub> | <sub>Hyun-Sik Yang,Min-Sik Kim, Van-Tung Doan, Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>ICCCRI</sub> | <sub>Alarm-based Monitoring for High Availability in Service Function Chain</sub> | <sub>Hyun-Sik Yang, Min-Sik Kim, Van-Tung Doan, Young-Han Kim</sub> | <sub>Published</sub> |
 
  2차년도
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>Netsoft 2016</sub> | <sub>An Implementation of Hierarchical Service Function Chaining using OpenDaylight Platform</sub> | <sub>Vu-anh Vu, Young-Han Kim</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>ICTC 2016</sub> | <sub>TOSCA-based Clustering Service for Network Function Virtualization</sub> | <sub>Min-Sik Kim,Truong-Xuan Do,Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>ICTC 2016</sub> | <sub>TOSCA-based Clustering Service for Network Function Virtualization</sub> | <sub>Min-Sik Kim, Truong-Xuan Do,Young-Han Kim</sub> | <sub>Published</sub> |
 
  3차년도
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>IEEE ICC 2017</sub> | <sub>An Efficient Sensor-cloud Interactive Model for On-demand Latency Requirement Guarantee</sub> | <sub>Thanh-Dinh, Young-Han Kim</sub> | <sub>Published</sub> |
-
+|<sub>2</sub>   | <sub>ICTC 2017</sub>  | <sub>Policy-based Clustering Service for Network Function Virtualization over Multi-site Clouds </sub> |<sub>Bao-Long Kim, Truong-Xuan Do, Young-Han Kim</sub> | <sub>Published</sub>|
+|<sub>3</sub>   |  <sub>ICTC 2017</sub> | <sub>Implementation of VNFC Monitoring Driver  in the NFV Architecture</sub>  | <sub>Hyun-Sik Yang, Briytone Mutichiro, Young-Han Kim</sub>  | <sub>Published</sub>  |
 > ### Domestic Paper
 
  1차년도
@@ -124,7 +125,7 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>3</sub> | <sub>2017 하계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스 모니터링 툴과의 연동 구조 설계</sub> | <sub>Min-Wook Kim,Van-Tung Doan,Young-Han Kim</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>2017 하계학술대회</sub> | <sub>오픈스택 NFV 환경에서 VNF 서비스 모니터링을 위한 다양한 오픈소스 모니터링 툴과의 연동 구조 설계</sub> | <sub>Min-Wook Kim, Van-Tung Doan, Young-Han Kim</sub> | <sub>Published</sub> |
 
 ***
 
@@ -134,23 +135,23 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Vu-Anh Vu, Hyun-Sik Yang, Young-Han Kim</sub> | <sub>출원</sub> | 
-| <sub>2</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>Van-Tung Doan, Truong-Xuan Do, Young-Han Kim</sub> | <sub>출원</sub> | 
+| <sub>1</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Vu-Anh Vu, Hyun-Sik Yang, Young-Han Kim</sub> | <sub>출원</sub> |
+| <sub>2</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>Van-Tung Doan, Truong-Xuan Do, Young-Han Kim</sub> | <sub>출원</sub> |
 
  2차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>PEER CORRESPONDING TO THE DOMAIN IN MULTI-DOMAIN ENVIRONMENT</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>출원</sub> | 
-| <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> | 
+| <sub>1</sub> | <sub>PEER CORRESPONDING TO THE DOMAIN IN MULTI-DOMAIN ENVIRONMENT</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>출원</sub> |
+| <sub>2</sub> | <sub>APPARATUS FOR PROCESSING NETWORK PACKET USING SERVICE FUNCTION CHAINING AND METHOD FOR CONTROLLING THE SAME</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>출원</sub> |
 
 
  3차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>서비스 기능 체이닝을 이용하는 네트워크 패킷 처리 장치 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>등록</sub> | 
-| <sub>1</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>등록</sub> | 
+| <sub>1</sub> | <sub>서비스 기능 체이닝을 이용하는 네트워크 패킷 처리 장치 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Van-Tung Doan, Truong-Xuan Do</sub> | <sub>등록</sub> |
+| <sub>2</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>등록</sub> |
 
 ***
 
@@ -160,23 +161,24 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub> High Availability mechanism for Service Function Chains draft-xuan-sfc-chain-high-availability-01</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>기고</sub> | 
+| <sub>1</sub> | <sub> High Availability mechanism for Service Function Chains draft-xuan-sfc-chain-high-availability-01</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>기고</sub> |
 
 
  2차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub> draft-xuan-sfc-policy-sfp-adjustment-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
-| <sub>1</sub> | <sub> draft-xuan-dmm-multicast-mobility-slicing-00</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
-| <sub>1</sub> | <sub> draft-xuan-nfvrg-ha-sfc-01</sub> | <sub>Truong-Xuan Do, 김영한</sub> | <sub>기고</sub> | 
-| <sub>1</sub> | <sub> draft-vu-sfc-md-scheme-interoperation-00</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>기고</sub> | 
-| <sub>1</sub> | <sub> draft-ietf-sfc-hierarchical-02</sub> | <sub>Vu anh Vu, 김영한</sub> | <sub>채택</sub> | 
+| <sub>1</sub> | <sub> draft-xuan-sfc-policy-sfp-adjustment-00</sub> | <sub>Truong-Xuan Do, Young-Han Kim</sub> | <sub>기고</sub> |
+| <sub>2</sub> | <sub> draft-xuan-dmm-multicast-mobility-slicing-00</sub> | <sub>Truong-Xuan Do, Young-Han Kim</sub> | <sub>기고</sub> |
+| <sub>3</sub> | <sub> draft-xuan-nfvrg-ha-sfc-01</sub> | <sub>Truong-Xuan Do, Young-Han Kim</sub> | <sub>기고</sub> |
+| <sub>4</sub> | <sub> draft-vu-sfc-md-scheme-interoperation-00</sub> | <sub>Vu anh Vu, Young-Han Kim</sub> | <sub>기고</sub> |
+| <sub>5</sub> | <sub> draft-ietf-sfc-hierarchical-02</sub> | <sub>Vu anh Vu, Young-Han Kim</sub> | <sub>채택</sub> |
 
  3차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
+|<sub>1</sub>   | <sub>High Availability Mechanisms for Service Function Chaining</sub>  | <sub>Truong-Xuan Do, Young-Han Kim</sub>  | <sub>기고</sub>  |
 
 
 ***
