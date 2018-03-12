@@ -115,7 +115,7 @@
 |  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>한국통신학회 추계종합학술발표회</sub> | <sub>WAN을 통한 분산 처리 시스템에서의 네트워크 이슈</sub> | <sub>이재욱, 고한얼, 백상헌</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>"OpenStack Tacker 프로젝트 분석 및 연구 이슈</sub> | <sub>백호성, 서동은, 이재욱, 백상헌/sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>"OpenStack Tacker 프로젝트 분석 및 연구 이슈</sub> | <sub>백호성, 서동은, 이재욱, 백상헌</sub> | <sub>Published</sub> |
 
 ***
 
@@ -142,8 +142,8 @@
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>METHOD FOR ASSIGNING MASTER CONTROLLER IN SOFTWARE DEFINED NETWORK</sub> | <sub>Sangheon Pack, Dongeun Suh </sub> | <sub>출원 (미국, No. 15/632,525)</sub> | 
 | <sub>2</sub> | <sub>의존성을 고려한 서비스 기능 배치 방법</sub> | <sub>백상헌, 백호성</sub> | <sub>출원</sub> |
-| <sub>3</sub> | <sub>소프트웨어 정의 네트워크에서 마스터 컨트롤러 할당 방법</sub> | <sub>백상헌, 서동은</sub> | <sub>등록</sub> |
-| <sub>4</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>백상헌, 고한얼, 서동은</sub> | <sub>등록</sub> |
+| <sub>3</sub> | <sub>소프트웨어 정의 네트워크에서 마스터 컨트롤러 할당 방법</sub> | <sub>백상헌, 서동은</sub> | <sub>등록 (10-1816719) </sub> |
+| <sub>4</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>백상헌, 고한얼, 서동은</sub> | <sub>등록 (10-1823346)</sub> |
 
 ***
 
