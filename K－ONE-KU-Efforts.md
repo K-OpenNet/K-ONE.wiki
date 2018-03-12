@@ -34,8 +34,10 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>[OPNFV/OpenDaylight SFC에서 Load/Path-Aware 서비스 기능 스케줄러 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2307_OPNFV%2C_OpenDaylight_SFC%EC%97%90%EC%84%9C_LoadPath-Aware_%EC%84%9C%EB%B9%84%EC%8A%A4_%EA%B8%B0%EB%8A%A5_%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC_%EA%B0%9C%EB%B0%9C_KU-v0.2.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Completed</sub> | 
-| <sub>2</sub> | <sub>[OPNFV_OpenDaylight_SFC_및_OpenStack_Tacker_기반의_VNFFG_구성_알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2320_OPNFV_OpenDaylight_SFC_%EB%B0%8F_OpenStack_Tacker_%EA%B8%B0%EB%B0%98%EC%9D%98_VNFFG_%EA%B5%AC%EC%84%B1_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Due Apr.</sub> |
-
+| <sub>2</sub> | <sub>[OPNFV_OpenDaylight_SFC_및_OpenStack_Tacker_기반의_VNFFG_구성_알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2320_OPNFV_OpenDaylight_SFC_%EB%B0%8F_OpenStack_Tacker_%EA%B8%B0%EB%B0%98%EC%9D%98_VNFFG_%EA%B5%AC%EC%84%B1_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Completed</sub> |
+| <sub>2</sub> | <sub>[OPNFV_OpenDaylight_SFC_및_OpenStack_Tacker_기반의_VNFFG_구성_알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2320_OPNFV_OpenDaylight_SFC_%EB%B0%8F_OpenStack_Tacker_%EA%B8%B0%EB%B0%98%EC%9D%98_VNFFG_%EA%B5%AC%EC%84%B1_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Completed</sub> |
+| <sub>3</sub> | <sub>[OpenDaylight SFC에서의 SF scheduler 및 Failure management module 설계 및 구현]</sub> | <sub>Dongeun Suh, Jaewook Lee</sub> | <sub>Completed</sub> |
+| <sub>4</sub> | <sub>[OpenStack Tacker의 기술동향 및 Tacker 기반의 VNFFG 구성 알고리즘]</sub> | <sub>Hosung Baek</sub> | <sub>Completed</sub> |
 
 ***
 
