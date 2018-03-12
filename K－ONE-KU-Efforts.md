@@ -25,7 +25,7 @@
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main), [OpenStack Tacker](https://wiki.openstack.org/wiki/Tacker), [OPNFV SFC] (https://wiki.opnfv.org/display/sfc/Service+Function+Chaining+Home)</sub> |
+| <sub>1</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main), [OpenStack Tacker](https://wiki.openstack.org/wiki/Tacker), [OPNFV SFC](https://wiki.opnfv.org/display/sfc/Service+Function+Chaining+Home)</sub> |
 | <sub>2</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[ODL-OFM](https://github.com/K-OpenNet/ODL-OFM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
 
 
