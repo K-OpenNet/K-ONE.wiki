@@ -26,6 +26,7 @@
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main), [OpenStack Tacker](https://wiki.openstack.org/wiki/Tacker), [OPNFV SFC] (https://wiki.opnfv.org/display/sfc/Service+Function+Chaining+Home)</sub> |
+| <sub>2</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[ODL-OFM](https://github.com/K-OpenNet/ODL-OFM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
 
 
 > ### Technical Report
@@ -33,7 +34,7 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>[OPNFV/OpenDaylight SFC에서 Load/Path-Aware 서비스 기능 스케줄러 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2307_OPNFV%2C_OpenDaylight_SFC%EC%97%90%EC%84%9C_LoadPath-Aware_%EC%84%9C%EB%B9%84%EC%8A%A4_%EA%B8%B0%EB%8A%A5_%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC_%EA%B0%9C%EB%B0%9C_KU-v0.2.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Completed</sub> | 
-| <sub>2</sub> | <sub>VNFFG Construction Algorithm in Tacker</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Due Apr.</sub> |
+| <sub>2</sub> | <sub>[OPNFV_OpenDaylight_SFC_및_OpenStack_Tacker_기반의_VNFFG_구성_알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2320_OPNFV_OpenDaylight_SFC_%EB%B0%8F_OpenStack_Tacker_%EA%B8%B0%EB%B0%98%EC%9D%98_VNFFG_%EA%B5%AC%EC%84%B1_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf)</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>Due Apr.</sub> |
 
 
 ***
@@ -51,6 +52,13 @@
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>IEEE Communications Magazine</sub> | <sub>Towards Highly Available and Scalable Software Defined Networks for Service Provider</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Myung-Sup Kim, Taehong Kim, Chang-Gyu Lim</sub> | <sub>Publised</sub> |
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Journal of Internet Technology</sub> | <sub>A Two-Stage Failover Mechanism for High Availability in Service Function Chaining</sub> | <sub>Hosung Baek, Haneul Ko, Gwangwoo Park, Sangheon Pack</sub> | <sub>Publised</sub> |
+
 
 > ### International Paper
 
@@ -74,7 +82,10 @@
 
 |  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub> Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>CFI2017</sub> | <sub>Analysis on Network Monitoring Technologies via Programmable Data Planes</sub> | <sub>Youngho Kim, Sol Han, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub>Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>ICTC2017</sub> | <sub>Order Dependency-Aware Service Function Placement in Service Function Chaining</sub> | <sub>Hosung Baek, Insun Jang, Haneul Ko, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>ICEIC2018</sub> | <sub>Optimal Leader Selection for Minimizing Control Traffic in Distributed SDN Controllers</sub> | <sub>Dongeun Suh, Jungwoo Koo, and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
@@ -96,6 +107,13 @@
 | <sub>2</sub> | <sub>한국통신학회 하계종합학술발표회</sub> | <sub>SDN 제어평면 동적 클러스터링 이슈 분석</sub> | <sub>장석원, 서동은, 백상헌</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>한국정보처리학회 추계학술대회</sub> | <sub>프로그래머블 데이터 플레인 언어의 확장성 비교</sub> | <sub>백호성, 김영호, 장석원, 한솔, 백상헌, 임용재</sub> | <sub>Published</sub> |
 | <sub>4</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>SFC의 빠른 장애복구를 위한 프레임워크</sub> | <sub>장석원, 김영호, 고한얼, 백상헌</sub> | <sub>Published</sub> |
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>한국통신학회 추계종합학술발표회</sub> | <sub>WAN을 통한 분산 처리 시스템에서의 네트워크 이슈</sub> | <sub>이재욱, 고한얼, 백상헌</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>"OpenStack Tacker 프로젝트 분석 및 연구 이슈</sub> | <sub>백호성, 서동은, 이재욱, 백상헌/sub> | <sub>Published</sub> |
 
 ***
 
@@ -121,6 +139,9 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>METHOD FOR ASSIGNING MASTER CONTROLLER IN SOFTWARE DEFINED NETWORK</sub> | <sub>Sangheon Pack, Dongeun Suh </sub> | <sub>출원 (미국, No. 15/632,525)</sub> | 
+| <sub>2</sub> | <sub>의존성을 고려한 서비스 기능 배치 방법</sub> | <sub>백상헌, 백호성</sub> | <sub>출원</sub> |
+| <sub>3</sub> | <sub>소프트웨어 정의 네트워크에서 마스터 컨트롤러 할당 방법</sub> | <sub>백상헌, 서동은</sub> | <sub>등록</sub> |
+| <sub>4</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>백상헌, 고한얼, 서동은</sub> | <sub>등록</sub> |
 
 ***
 
@@ -138,8 +159,16 @@
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-02)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
-| <sub>2</sub> | <sub>네트워크 기능 가상화 (NFV): SDN 사용 (TTAR-01.0009)</sub> | <sub>백상헌, 이승익, 신명기</sub> | <sub>기고문 채택</sub> | 
+| <sub>1</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-02)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> |
+| <sub>2</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-03)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub>  
+| <sub>3</sub> | <sub>네트워크 기능 가상화 (NFV): SDN 사용 (TTAR-01.0009)</sub> | <sub>백상헌, 이승익, 신명기</sub> | <sub>기고문 채택</sub> | 
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-04)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
+| <sub>2</sub> | <sub>Verification of NFV Services: Problem Statement and Challenges (draft-irtf-nfvrg-service-verification-05)</sub> | <sub>M. Shin, K. Nam, S. Pack, S. Lee, R. Krishnan</sub> | <sub>기고문 채택</sub> | 
 
 ***
 
@@ -156,6 +185,12 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> 모바일 엣지 컴퓨팅 환경에서 가상머신 배치 기법 성능 분석 시뮬레이터 </sub> | <sub>이재욱, 백상헌</sub> | <sub>등록</sub> | 
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> 소프트웨어 디파인드 네트워킹 기반 서비스 기능 체인 관리 성능 평가 프로그램 </sub> | <sub>백호성, 백상헌</sub> | <sub>등록</sub> | 
 
 ***
 
