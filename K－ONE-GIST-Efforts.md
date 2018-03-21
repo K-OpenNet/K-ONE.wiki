@@ -137,5 +137,6 @@
 | <sub>1</sub> | <sub>클러스터 시각화 장치</sub> | <sub>JongWon Kim, Taekho Nam</sub> | <sub>국내출원</sub> | 
 | <sub>2</sub> | <sub>클라우드 서비스 시스템</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>국내출원</sub> | 
 | <sub>3</sub> | <sub>보안 오케스트레이션 시스템</sub> | <sub>JongWon Kim, Jun-Sik Shin</sub> | <sub>국내출원</sub> | 
+| <sub>4</sub> | <sub>클러스터 시각화 장치</sub> | <sub>JongWon Kim, Taekho Nam</sub> | <sub>PCT출원</sub> | 
 
 ***
