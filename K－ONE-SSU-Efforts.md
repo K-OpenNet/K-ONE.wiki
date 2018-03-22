@@ -44,7 +44,7 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Min-Wook Kim</sub> | <sub>VNF 내 어플리케이션 모니터링을 위한 자빅스 플러그인 </sub> | <sub></sub> | <sub>9월등록시작</sub> |
+| <sub>1</sub> | <sub>Min-Wook Kim</sub> | <sub>VNF 내 어플리케이션 모니터링을 위한 자빅스 플러그인 </sub> | <sub></sub> | <sub>등록완료</sub> |
 
 > ### Technical Report
 
@@ -60,12 +60,13 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-Sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>예정(~5월)</sub> |
+| <sub>1</sub> | <sub>OpenStack tacker 에서의 VNF의 High availability 를 제공하기 위한 구조 연구 </sub> | <sub>Hyun-Sik Yang, Min-Wook Kim, Van-Tung Doan</sub> | <sub>Completed</sub> |
 
  3차년도
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>The Study of architecture for supporting Advnaced VNF High Availability in OpenStack Tacker </sub> | <sub>Hyun-Sik Yang, Do troung Xuan, Min-Wook Kim</sub> | <sub>Completed</sub> |
 
 ***
 
