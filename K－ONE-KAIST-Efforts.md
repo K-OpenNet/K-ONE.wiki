@@ -48,6 +48,7 @@
  2차년도
 
  3차년도
+
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>BigData4SmartEnergy 2018</sub> | <sub>Fault Tolerance for Software-Defined Networking in Smart Grid</sub> | <sub>Chanhee Lee, Seungwon Shin</sub> | <sub>Published</sub> |
