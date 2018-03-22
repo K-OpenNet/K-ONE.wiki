@@ -64,7 +64,7 @@ K－ONE SSU Efforts
 
  3차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>The Study of architecture for supporting Advnaced VNF High Availability in OpenStack Tacker </sub> | <sub>Hyun-Sik Yang, Do troung Xuan, Min-Wook Kim</sub> | <sub>Completed</sub> |
 
