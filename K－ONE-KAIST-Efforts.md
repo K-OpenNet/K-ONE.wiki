@@ -31,7 +31,7 @@
 | <sub>2</sub> | <sub>[Security-Mode ONOS 기반 자동 퍼미션 추출](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2310_ONOS-Security-Mode_ONOS_%EA%B8%B0%EB%B0%98_%EC%9E%90%EB%8F%99_%ED%8D%BC%EB%AF%B8%EC%85%98_%EC%B6%94%EC%B6%9C_KAIST_%EA%B9%80%EC%A7%84%EC%9A%B0-v1.0.pdf)</sub> | <sub>Jinwoo Kim</sub> | <sub>Completed</sub> |
 | <sub>3</sub> | <sub>[가상 네트워크의 접근제어를 위한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2309_ONOS-%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC_%EC%A0%9C%EC%96%B4%EB%A5%BC_%EC%9C%84%ED%95%9C_Security-Mode_ONOS_KAIST_%EC%9D%B4%EC%8A%B9%ED%98%84-v1.0.pdf)</sub> | <sub>Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>4</sub> | <sub>[Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2321_ONOS-Security-Mode_ONOS.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
-| <sub>5</sub> | <sub>[상 네트워크 접근제어 기능을 추가한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2329_%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4_%EA%B8%B0%EB%8A%A5%EC%9D%84_%EC%B6%94%EA%B0%80%ED%95%9C_Security-Mode_ONOS_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84_%EC%9D%B4%EC%B0%AC%ED%9D%AC_%EC%9D%B4%EC%8A%B9%ED%98%84.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
+| <sub>5</sub> | <sub>[가상 네트워크 접근제어 기능을 추가한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2329_%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4_%EA%B8%B0%EB%8A%A5%EC%9D%84_%EC%B6%94%EA%B0%80%ED%95%9C_Security-Mode_ONOS_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84_%EC%9D%B4%EC%B0%AC%ED%9D%AC_%EC%9D%B4%EC%8A%B9%ED%98%84.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 
 
 
@@ -46,6 +46,11 @@
 | <sub>1</sub> | <sub>SDN-NFV Security 2016</sub> | <sub>SHIELD: An Automated Framework for Static Analysis of SDN Applications</sub> | <sub>Chanhee Lee, Seungwon Shin</sub> | <sub>Published</sub> |
 
  2차년도
+
+ 3차년도
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>BigData4SmartEnergy 2018</sub> | <sub>Fault Tolerance for Software-Defined Networking in Smart Grid</sub> | <sub>Chanhee Lee, Seungwon Shin</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
@@ -65,7 +70,7 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>TBA</sub> | <sub></sub> | <sub></sub> | <sub></sub> |
+| <sub>1</sub> | <sub>한국통신학회 동계학술대회 2018</sub> | <sub>SDN API-level 접근제어 시스템을 위한 자동분석프레임워크</sub> | <sub>Heedo Kang, Seungwon Shin</sub> | <sub>Published</sub> |
 ***
 
 > ### Patent
@@ -112,5 +117,5 @@
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub> TBA </sub> | <sub></sub> | <sub></sub> | 
+| <sub>1</sub> | <sub>가상 네트워크 접근제어 기능을 추가한 보안모드 오노스</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee, Seungwon Woo, Seungwon Shin</sub> | <sub>등록</sub> | 
 ***
