@@ -6,9 +6,10 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Dongeun Suh</sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>fever1989_at_korea.ac.kr</sub>  | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Jaewook Lee</sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>iioiioiio123_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06 ~</sub> |
-| <sub>3</sub> | <sub>Hosung Baek </sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>gh1emd_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06 ~</sub> |
+| <sub>1</sub> | <sub>Jaewook Lee</sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>iioiioiio123_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06 ~</sub> |
+| <sub>2</sub> | <sub>Hosung Baek </sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>gh1emd_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06 ~</sub> |
+| <sub>3</sub> | <sub>Hochan Lee</sub> | <sub>KU</sub> | <sub>M.S (Int.)</sub> | <sub>ghcks1000_at_korea.ac.kr</sub>  | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>18.04 ~</sub> |
+
 
 
 > ### Previous Member
@@ -16,7 +17,7 @@
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Gwangwoo Park</sub> | <sub>KU</sub> | <sub>Ph.D.</sub> | <sub> kwoo17_at_korea.ac.kr</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06-16.02</sub> |
-
+| <sub>2</sub> | <sub>Dongeun Suh</sub> | <sub>KU</sub> | <sub>Ph.D. (Int.)</sub> | <sub>fever1989_at_korea.ac.kr</sub>  | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>15.06-18.08</sub> |
 ***
 
 ## Effort Outcome
