@@ -61,8 +61,13 @@
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>Journal of Internet Technology</sub> | <sub>A Two-Stage Failover Mechanism for High Availability in Service Function Chaining</sub> | <sub>Hosung Baek, Haneul Ko, Gwangwoo Park, Sangheon Pack</sub> | <sub>Publised</sub> |
+| <sub>1</sub> | <sub>Journal of Internet Technology</sub> | <sub>A Two-Stage Failover Mechanism for High Availability in Service Function Chaining</sub> | <sub>Hosung Baek, Haneul Ko, Gwangwoo Park, Sangheon Pack</sub> | <sub>Published</sub> |
 
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>IEEE Access</sub> | <sub>Energy-Efficient Proactive Edge Caching with Sleep Scheduling for Green Networks</sub> | <sub>Haneul Ko and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### International Paper
 
@@ -90,6 +95,14 @@
 | <sub>2</sub> | <sub>OSSN2017</sub> | <sub>Overload and Failure Management in Service Function Chaining</sub> | <sub>Jaewook Lee, Haneul Ko, Dongeun Suh, Seokwon Jang, and Sangheon Pack</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>ICTC2017</sub> | <sub>Order Dependency-Aware Service Function Placement in Service Function Chaining</sub> | <sub>Hosung Baek, Insun Jang, Haneul Ko, and Sangheon Pack</sub> | <sub>Published</sub> |
 | <sub>4</sub> | <sub>ICEIC2018</sub> | <sub>Optimal Leader Selection for Minimizing Control Traffic in Distributed SDN Controllers</sub> | <sub>Dongeun Suh, Jungwoo Koo, and Sangheon Pack</sub> | <sub>Published</sub> |
+
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>CCND2019</sub> | <sub>Software Defined Vehicular Advertisement Platform</sub> | <sub>Jungwoo Koo, Joonwoo Kim, and Sangheon Pack</sub> | <sub>Accepted</sub> |
+| <sub>2</sub> | <sub>CCNC2019</sub> | <sub>Trajectory-Aware Edge Node Clustering in Vehicular Edge Clouds</sub> | <sub>Jaewook Lee, Haneul Ko, and Sangheon Pack</sub> | <sub>Accepted</sub> |
+
 
 > ### Domestic Paper
 
@@ -119,6 +132,14 @@
 | <sub>1</sub> | <sub>한국통신학회 추계종합학술발표회</sub> | <sub>WAN을 통한 분산 처리 시스템에서의 네트워크 이슈</sub> | <sub>이재욱, 고한얼, 백상헌</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>한국통신학회 동계종합학술발표회</sub> | <sub>"OpenStack Tacker 프로젝트 분석 및 연구 이슈</sub> | <sub>백호성, 서동은, 이재욱, 백상헌</sub> | <sub>Published</sub> |
 
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>KNOM2018</sub> | <sub>블록체인 기반의 SDN 제어 평면 구성 방안</sub> | <sub>서동은, 백상헌</sub> | <sub>Published</sub> |
+
+
+
 ***
 
 > ### Patent
@@ -146,6 +167,14 @@
 | <sub>2</sub> | <sub>의존성을 고려한 서비스 기능 배치 방법</sub> | <sub>백상헌, 백호성</sub> | <sub>출원</sub> |
 | <sub>3</sub> | <sub>소프트웨어 정의 네트워크에서 마스터 컨트롤러 할당 방법</sub> | <sub>백상헌, 서동은</sub> | <sub>등록 (No. 10-1816719) </sub> |
 | <sub>4</sub> | <sub>서비스 기능 체이닝 시스템 및 그 방법</sub> | <sub>백상헌, 고한얼, 서동은</sub> | <sub>등록 (No. 10-1823346)</sub> |
+
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>BFD 프로토콜 기반의 결함 분류 장치 및 방법</sub> | <sub>백상헌, 백호성 </sub> | <sub>등록(No. 10-1892272)</sub> | 
+| <sub>2</sub> | <sub>프로그래밍 가능한 스위치 기반의 서비스 기능 체이닝 기법</sub> | <sub>백상헌, 이재욱, 고한얼, 이호찬</sub> | <sub>출원</sub> |
+
 
 ***
 
@@ -195,6 +224,13 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub> 소프트웨어 디파인드 네트워킹 기반 서비스 기능 체인 관리 성능 평가 프로그램 </sub> | <sub>백호성, 백상헌</sub> | <sub>등록</sub> | 
+
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub> 차량 엣지 클라우드 환경에서의 경로-기반 노드 클러스터링 기법 시뮬레이션 </sub> | <sub>이재욱, 백상헌</sub> | <sub>등록</sub> | 
+
 
 ***
 
