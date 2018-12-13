@@ -55,7 +55,7 @@
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE Communications Magazine</sub> | <sub>Towards Highly Available and Scalable Software Defined Networks for Service Provider</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Myung-Sup Kim, Taehong Kim, Chang-Gyu Lim</sub> | <sub>Publised</sub> |
+| <sub>1</sub> | <sub>IEEE Communications Magazine</sub> | <sub>Towards Highly Available and Scalable Software Defined Networks for Service Provider</sub> | <sub>Dongeun Suh, Seokwon Jang, Sol Han, Sangheon Pack, Myung-Sup Kim, Taehong Kim, Chang-Gyu Lim</sub> | <sub>Published</sub> |
 
  3차년도
 
