@@ -48,6 +48,12 @@
 
 > ### SCI & SCI-E Journal
 
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>The Computer Journal (Oxford)</sub> | <sub>Interactive Visualization of SDN-enabled Multi-site Cloud Playgrounds Leveraging SmartX MultiView Visibility Framework</sub> | <sub>Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, JongWon Kim</sub> | <sub>Accepted</sub> |
+
  3차년도
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
@@ -56,15 +62,30 @@
 
 > ### International Paper
 
- 1차년도
+ 4차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>ICCCRI2016</sub> | <sub>Design and Verification of Software-Defined RAID for Hybrid Cloud Storage</sub> | <sub>ByungRae Cha, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>CFI 2018</sub> | <sub>Integrating Active Monitoring for Restricted Topology-awareness of SmartX Multi-View Playground Visibility</sub> | <sub>Muhammad Ahmad Rathore, Muhammad Usman, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>CBDP 2018 Workshop</sub> | <sub>Automated Multi-Swarm Networking with Open Baton NFV MANO Framework</sub> | <sub>Jun-Sik Shin, Mathias Santos de Brito, Thomas Magedanz, JongWon Kim</sub> | <sub>Presented</sub> |
+| <sub>3</sub> | <sub>ICTC 2018</sub> | <sub>Conceptual Verification of Multi-Level Visibility Points for SmartX MultiView Security</sub> | <sub>Jun-Sik Shin, Muhammad Usman, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>ICOIN 2019</sub> | <sub>Protected Service Mesh Coordination for Container-based 3-Tier Service Traffic</sub> | <sub>Moonjoon Kang, Jun-Sik Shin, JongWon Kim</sub> | <sub>Accepted</sub> |
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>VENOA 2017 Workshop</sub> | <sub>Realizing Diverse Services over Hyper-converged Boxes with SmartX Automation Framework</sub> | <sub>JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>APAN Research Workshop 2017</sub> | <sub>Comparison of Service Description and Composition for Complex 3-Tier Cloud-based Services</sub> | <sub>Moonjoong Kang and JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>APNOMS 2017</sub> | <sub>IO visor-based packet tracing and collection over distributed SmartX server-switch boxes</sub> | <sub>Jungi Lee, Taekho Nam, Aris Cahyadi Risdianto, and JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>ICTC 2017</sub> | <sub>Open-Source IO Visor eBPF-based Packet Tracing on Multiple Network Interfaces of Linux Boxes</sub> | <sub>Taekho Nam and JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>5</sub> | <sub>CUTE 2017</sub> | <sub>Prototype Implementation of Site Visibility Framework employing IO Visor-based Packet Tracing</sub> | <sub>Taekho Nam and JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>6</sub> | <sub>CUTE 2017</sub> | <sub>Comparing IO Visor and Pcap for Security Inspection of Traced Packets from SmartX Box</sub> | <sub>Muhammad Ahmad Rathore, Aris Cahyadi Risdianto, Taekho Nam, and JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>7</sub> | <sub>ICEIC 2018</sub> | <sub>Traffic Sampling and Forwarding for Multiple Intrusion Detection Systems</sub> | <sub>Taejin Ha, JongWon Kim, and Hyuk Lim</sub> | <sub>Published</sub> |
 
  2차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>OSSN2016</sub> | <sub>Leveraging Open-Source Software for Federated Multisite SDN-Cloud Playground</sub> | <sub>Aris Risdianto 외 3인</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>OSSN2016</sub> | <sub>Enabling Operation Data Visibility for SmartX-mini IoT-Cloud Playground</sub> | <sub>Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
@@ -76,33 +97,31 @@
 | <sub>8</sub> | <sub>ICOIN2017</sub> | <sub>Physical-Virtual Topological Visualization of OF@TEIN SDN-enabled Multi-site Cloud</sub> | <sub>Muhammad Usman 외 4인</sub> | <sub>Published</sub> |
 | <sub>9</sub> | <sub>ICOIN2017</sub> | <sub>Dynamic Flow Steering for IoT Monitoring Data in SDN-coordinated IoT-Cloud Services</sub> | <sub>Heebum Yoon, Seungryong Kim, Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
 
- 3차년도
+ 1차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>VENOA 2017 Workshop</sub> | <sub>Realizing Diverse Services over Hyper-converged Boxes with SmartX Automation Framework</sub> | <sub>JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>APAN Research Workshop 2017</sub> | <sub>Comparison of Service Description and Composition for Complex 3-Tier Cloud-based Services</sub> | <sub>Moonjoong Kang and JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>3</sub> | <sub>APNOMS 2017</sub> | <sub>IO visor-based packet tracing and collection over distributed SmartX server-switch boxes</sub> | <sub>Jungi Lee, Taekho Nam, Aris Cahyadi Risdianto, and JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>4</sub> | <sub>ICTC 2017</sub> | <sub>Open-Source IO Visor eBPF-based Packet Tracing on Multiple Network Interfaces of Linux Boxes</sub> | <sub>Taekho Nam and JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>5</sub> | <sub>CUTE 2017</sub> | <sub>Prototype Implementation of Site Visibility Framework employing IO Visor-based Packet Tracing</sub> | <sub>Taekho Nam and JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>6</sub> | <sub>CUTE 2017</sub> | <sub>Comparing IO Visor and Pcap for Security Inspection of Traced Packets from SmartX Box</sub> | <sub>Muhammad Ahmad Rathore, Aris Cahyadi Risdianto, Taekho Nam, and JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>7</sub> | <sub>ICEIC 2018</sub> | <sub>Traffic Sampling and Forwarding for Multiple Intrusion Detection Systems</sub> | <sub>Taejin Ha, JongWon Kim, and Hyuk Lim</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>ICCCRI2016</sub> | <sub>Design and Verification of Software-Defined RAID for Hybrid Cloud Storage</sub> | <sub>ByungRae Cha, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
- 1차년도
+ 4차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>OSIA S&TR</sub> | <sub>소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영</sub> | <sub>ByungRae Cha, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>JCCI2016</sub> | <sub>SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증</sub> | <sub>Jiwon Song, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>3</sub> | <sub>JCCI2016</sub> | <sub>SmartX IoT-Cloud 서비스를 위한 DevOps 자동화</sub> | <sub>Jeongju Bae, JungSu Han, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>4</sub> | <sub>JCCI2016</sub>  | <sub>SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정</sub> | <sub>Heebum Yoon, Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>5</sub> | <sub>JCCI2016</sub>  | <sub>SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증</sub> | <sub>Jungi Lee, JunSik Shin, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>KICS 컴퓨팅의실제 논문지</sub> | <sub>SmartX IoT-Cloud Hub 설계 및 구현과 SDN 기반 플로우 경로 제어</sub> | <sub>윤희범, 김주성, 김승룡, 김종원</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>KICS 하계종합학술대회 2018</sub> | <sub>융합형 SmartX 박스를 위한 eBPF 기반 통합적인 자원 가시성 지원의 개념 설계</sub> | <sub>신준식, 김종원</sub> | <sub>Published</sub> |
+
+ 3차년도
+
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>KICS 하계종합학술대회 2017</sub> | <sub>복잡한 Web-App-DB 3티어 서비스들을 위한 컨테이너 기반 서비스 기능 체이닝</sub> | <sub>강문중, 남택호, 김종원</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>KICS 동계종합학술대회 2017</sub> | <sub>세밀한 QoS 제어를 위한 견실한 Service Mesh의 프로그래머블 NIC을 활용한 가속화 방안</sub> | <sub>강문중, 남택호, 김종원</sub> | <sub>Published</sub> |
 
  2차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>SWCC2016</sub> | <sub>리눅스 커널 네트워킹과 연계된 가상 스위치 플로우 모니터링의 실증 및 시각화</sub> | <sub>Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>정보과학회 컴퓨팅의 실제</sub> | <sub>멀티사이트 기반 클라우드 환경의 구성 자동화를 위한 SmartX 프로비저닝 프레임워크</sub> | <sub>Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
@@ -112,23 +131,25 @@
 | <sub>6</sub> | <sub>JCCI2017</sub> | <sub>네트워크 인터페이스에 선별적으로 적용하는 IO Visor 기반의 SmartX Box 패킷 트레이싱</sub> | <sub>Taekho Nam, JongWon Kim</sub> | <sub>Published</sub> |
 
 
- 3차년도
+ 1차년도
 
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>KICS 하계종합학술대회 2017</sub> | <sub>복잡한 Web-App-DB 3티어 서비스들을 위한 컨테이너 기반 서비스 기능 체이닝</sub> | <sub>강문중, 남택호, 김종원</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>KICS 동계종합학술대회 2017</sub> | <sub>세밀한 QoS 제어를 위한 견실한 Service Mesh의 프로그래머블 NIC을 활용한 가속화 방안</sub> | <sub>강문중, 남택호, 김종원</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>OSIA S&TR</sub> | <sub>소프트웨어-정의 인프라 대응을 위한 통합형 테스트베드의 구축 및 운영</sub> | <sub>ByungRae Cha, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>JCCI2016</sub> | <sub>SmartX-mini Playground를 활용한 FastData 분석엔진과 Data Lake 기능 검증</sub> | <sub>Jiwon Song, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>JCCI2016</sub> | <sub>SmartX IoT-Cloud 서비스를 위한 DevOps 자동화</sub> | <sub>Jeongju Bae, JungSu Han, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>JCCI2016</sub>  | <sub>SmartX-mini Playground 를 활용한 IoT-Cloud 모니터링 데이터를 위한 SDN 기반 수집 경로 설정</sub> | <sub>Heebum Yoon, Seungryong Kim, JongWon Kim</sub> | <sub>Published</sub> |
+| <sub>5</sub> | <sub>JCCI2016</sub>  | <sub>SmartX Box 간의 오버레이 네트워킹에 대한 IO Visor 기반 플로우 트레이싱의 적용 및 검증</sub> | <sub>Jungi Lee, JunSik Shin, JongWon Kim</sub> | <sub>Published</sub> |
 
 ***
 
 > ### Patent
 
- 1차년도
+ 4차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>클라우드 서비스를 위한 사용자 인터페이스</sub> | <sub>JongWon Kim, Jun-Sik Shin, Jeongju Bae</sub> | <sub>국내출원</sub> | 
-| <sub>2</sub> | <sub>클라우드 서비스 제공장치 및 클라우드 서비스 제공방법</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>국내출원</sub> | 
+| <sub>1</sub> | <sub>서비스 메쉬가 적용되는 클라우드 서비스 시스템</sub> | <sub>Moonjoong Kang, Jun-Sik Shin, JongWon Kim</sub> | <sub>국내출원</sub> | 
 
  3차년도
 
@@ -138,5 +159,12 @@
 | <sub>2</sub> | <sub>클라우드 서비스 시스템</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>국내출원</sub> | 
 | <sub>3</sub> | <sub>보안 오케스트레이션 시스템</sub> | <sub>JongWon Kim, Jun-Sik Shin</sub> | <sub>국내출원</sub> | 
 | <sub>4</sub> | <sub>클러스터 시각화 장치</sub> | <sub>JongWon Kim, Taekho Nam</sub> | <sub>국제(PCT)출원</sub> | 
+
+ 1차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>클라우드 서비스를 위한 사용자 인터페이스</sub> | <sub>JongWon Kim, Jun-Sik Shin, Jeongju Bae</sub> | <sub>국내출원</sub> | 
+| <sub>2</sub> | <sub>클라우드 서비스 제공장치 및 클라우드 서비스 제공방법</sub> | <sub>JongWon Kim, Jungsu Han</sub> | <sub>국내출원</sub> | 
 
 ***
