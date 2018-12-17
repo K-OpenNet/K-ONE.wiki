@@ -100,7 +100,7 @@
 
 |  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>CCND2019</sub> | <sub>Software Defined Vehicular Advertisement Platform</sub> | <sub>Jungwoo Koo, Joonwoo Kim, and Sangheon Pack</sub> | <sub>Accepted</sub> |
+| <sub>1</sub> | <sub>CCNC2019</sub> | <sub>Software Defined Vehicular Advertisement Platform</sub> | <sub>Jungwoo Koo, Joonwoo Kim, and Sangheon Pack</sub> | <sub>Accepted</sub> |
 | <sub>2</sub> | <sub>CCNC2019</sub> | <sub>Trajectory-Aware Edge Node Clustering in Vehicular Edge Clouds</sub> | <sub>Jaewook Lee, Haneul Ko, and Sangheon Pack</sub> | <sub>Accepted</sub> |
 
 
