@@ -67,7 +67,7 @@
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE Access</sub> | <sub>Energy-Efficient Proactive Edge Caching with Sleep Scheduling for Green Networks</sub> | <sub>Haneul Ko and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>IEEE Access</sub> | <sub>Energy-Efficient Mode Switching Mechanism with Flexible Functional Splitting in Energy Harvesting Cloud Radio Access Networks</sub> | <sub>Haneul Ko and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### International Paper
 
