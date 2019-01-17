@@ -39,3 +39,4 @@
 13| Yoonseon Han | POSTECH | Ph.D. (Int.)| seon054_at_postech.ac.kr | [ONOS-LISP(MGMT Plane)](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)| 15.06-17.07 
 14| Van-Tung Doan | Soongsil Univ. | M.S. | tungdoan_at_dcn.ssu.ac.kr | [OPNFV-Alarm](https://github.com/K-OpenNet/OPNFV-Alarm) | 16.06-17.07 
 15| Taekho Nam | GIST | M.S.| thnam_at_smartx.kr | [ONOS-IoTCon](https://github.com/K-OpenNet/ONOS-IoT-Cloud-Hub) | 16.06-18.01
+16| Chanhee Lee | KAIST | Researcher | mitzvah_at_kaist.ac.kr | [ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV) | 17.01-18.03 
