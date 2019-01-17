@@ -17,7 +17,7 @@
 11| Woojoong Kim | POSTECH | Ph.D. (Int.) | woojoong_at_postech.ac.kr | [ONOS-MAS-Man](https://github.com/K-OpenNet/ONOS-MAS-Man) |15.06-Current 
 13| Heedo Kang | KAIST | Ph.D. | kangheedo_at_kaist.ac.kr | [ONOS-SSM](https://gerrit.onosproject.org/#/q/Heedo+Kang) | 16.01-Current 
 14| Seunghyeon Lee | KAIST | Ph.D. | coksm1963_at_kaist.ac.kr | [ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV) | 15.06-Current 
-15| Chanhee Lee | KAIST | Researcher | mitzvah_at_kaist.ac.kr | [ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV) | 17.01-Current 
+15| Seungwon Woo | KAIST | M.S. | seungwonwoo_at_kaist.ac.kr | [ONOS-HAC](https://github.com/K-OpenNet/ONOS-HAC) | 18.04-Current 
 
 
 
