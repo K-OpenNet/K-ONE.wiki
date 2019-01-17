@@ -12,3 +12,5 @@ No. | Software | Developer | Target OSS Project | Github Repository |
 10| ONOS-SMoV | Heedo Kang, Seunghyun Lee, Chanhee Lee (KAIST) | Security Mode ONOS | https://gerrit.onosproject.org/#/q/Heedo+Kang https://github.com/K-OpenNet/ONOS-SMoV |
 11| ONOS-Mas-Man | Woojoong Kim | ONOS MAS-MAN (POSTECH) | https://github.com/K-OpenNet/ONOS-MAS-Man |
 12| ONOS-LISP-RTR | Junmook Choi, Jibum Hong (POSTECH) | ONOS LISP | https://github.com/K-OpenNet/ONOS-LISP-RTR |
+13| ONOS-SSM | Heedo Kang (KAIST) | Security Mode ONOS | https://github.com/K-OpenNet/ONOS-SSM |
+14| ONOS-HAC | Seungwon Woo (KAIST) | Security Mode ONOS | https://github.com/K-OpenNet/ONOS-HAC |
