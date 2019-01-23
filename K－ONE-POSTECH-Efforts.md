@@ -25,10 +25,10 @@
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>0.8</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>2</sub> | <sub>Yoonseon Han, Junemuk Choi</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>0.7</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>1</sub> | <sub>Yoonseon Han</sub> | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)</sub> | <sub>1.0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>2</sub> | <sub>Yoonseon Han, Junemuk Choi</sub> | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>1.0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 | <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>[ONOS-MasMan](https://github.com/K-OpenNet/ONOS-MasMan)</sub> | <sub>3.0</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>4</sub> | <sub>Woojoong Kim</sub> | <sub>SDN상 휴리스틱 기반의 스위치-컨트롤러 배치 소프트웨어</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>4</sub> | <sub>Woojoong Kim</sub> | <sub>SDN상 휴리스틱 기반의 스위치-컨트롤러 배치 소프트웨어</sub> | <sub>0.5</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 | <sub>5</sub> | <sub>Woojoong Kim, Jibum Hong, and Junemuk Choi</sub> | <sub>[K-ONE M-CORD Release and its monitoring system](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)</sub> | <sub>1.0</sub> | <sub>[CORD](http://opencord.org/)</sub> |
 
 > ### Technical Report
