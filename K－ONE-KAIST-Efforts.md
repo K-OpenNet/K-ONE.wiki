@@ -7,9 +7,8 @@
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>kangheedo_at_kaist.ac.kr</sub>  | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Chanhee Lee</sub> | <sub>KAIST</sub> | <sub>Researcher</sub> | <sub>mitzvah_at_kaist.ac.kr</sub> | <sub>[ONOS-ApSM](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>16.10 ~</sub> |
-| <sub>3</sub> | <sub>Seunghyeon Lee</sub> | <sub>KAIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>coksm1963_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>15.06 ~</sub> 
-
+| <sub>2</sub> | <sub>Seunghyeon Lee</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>coksm1963_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>15.06 ~</sub> 
+| <sub>3</sub> | <sub>Seungwon Woo</sub> | <sub>KAIST</sub> | <sub>M.S.</sub> | <sub>seungwonwoo_at_kaist.ac.kr</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-HAC)</sub> | <sub>18.04 ~</sub> |
 
 ***
 
@@ -20,8 +19,8 @@
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>0.3</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>2</sub> | <sub>Jinwoo Kim</sub> | <sub>[ONOS-ApSM](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>3</sub> | <sub>Seunghyeon Lee</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>2</sub> | <sub>Seunghyeon Lee</sub> | <sub>[ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>3</sub> | <sub>Seungwon Woo</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 
 > ### Technical Report
 
@@ -32,6 +31,7 @@
 | <sub>3</sub> | <sub>[가상 네트워크의 접근제어를 위한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2309_ONOS-%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC_%EC%A0%9C%EC%96%B4%EB%A5%BC_%EC%9C%84%ED%95%9C_Security-Mode_ONOS_KAIST_%EC%9D%B4%EC%8A%B9%ED%98%84-v1.0.pdf)</sub> | <sub>Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>4</sub> | <sub>[Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2321_ONOS-Security-Mode_ONOS.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>5</sub> | <sub>[가상 네트워크 접근제어 기능을 추가한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2329_%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4_%EA%B8%B0%EB%8A%A5%EC%9D%84_%EC%B6%94%EA%B0%80%ED%95%9C_Security-Mode_ONOS_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84_%EC%9D%B4%EC%B0%AC%ED%9D%AC_%EC%9D%B4%EC%8A%B9%ED%98%84.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
+| <sub>6</sub> | <sub>[Security-Mode ONOS with Host-level Access Control](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2339_Security-Mode_ONOS_with_Host-level_Access_Control.pdf)</sub> | <sub>Seungwon Woo, Heedo Kang, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 
 
 
@@ -53,6 +53,16 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>BigData4SmartEnergy 2018</sub> | <sub>Fault Tolerance for Software-Defined Networking in Smart Grid</sub> | <sub>Chanhee Lee, Seungwon Shin</sub> | <sub>Published</sub> |
 
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>INFOCOM 2018</sub> | <sub>Barista: An Event-centric NOS Composition Framework for Software-Defined Networks</sub> | <sub>Jaehyun Nam, Hyeonseong Jo, Yeonkeun Kim, Phillip Porras, Vinod Yegneswaran, Seungwon Shin</sub> | <sub>Published</sub> |
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>2</sub> | <sub>PRDC 2018 (fast abstract)</sub> | <sub>Towards a security-enhanced cloud platform</sub> | <sub>Junsik Seo, Jaehyun Nam, Seungwon Shin</sub> | <sub>Published</sub> |
+
+
 > ### Domestic Paper
 
  1차년도
@@ -72,6 +82,13 @@
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>한국통신학회 동계학술대회 2018</sub> | <sub>SDN API-level 접근제어 시스템을 위한 자동분석프레임워크</sub> | <sub>Heedo Kang, Seungwon Shin</sub> | <sub>Published</sub> |
+
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>한국정보통신학회 추계종합학술대회 2018</sub> | <sub>블록체인 기반의 안전한 소프트웨어 정의 네트워킹</sub> | <sub>Seungwon Woo, Seungwon Shin</sub> | <sub>Published</sub> |
+
 ***
 
 > ### Patent
@@ -98,6 +115,13 @@
 | <sub>1</sub> | <sub>소프트웨어 정의 네트워크에서 퍼미션 모델링 방법, 시스템 및 컴퓨터 프로그램</sub> | <sub>Seungwon Shin, Heedo Kang</sub> | <sub>출원</sub> | 
 | <sub>2</sub> | <sub> APPARATUS, METHOD, AND COMPUTER PROGRAM FOR DETECTING MALWARE IN SOFTWARE DEFINED NETWORK </sub> | <sub>Seungwon Shin, Chanhee Lee, Changhoon Yoon, Sangkil Cha</sub> | <sub>해외출원</sub> | 
 
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>블록체인 기반의 안전한 소프트웨어 정의 네트워킹 시스템 및 그 방법</sub> | <sub>Seungwon Shin, Seungwon Woo</sub> | <sub>출원</sub> | 
+
+
 ***
 
 > ### Software
@@ -119,4 +143,11 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>가상 네트워크 접근제어 기능을 추가한 보안모드 오노스</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee, Seungwon Woo, Seungwon Shin</sub> | <sub>등록</sub> | 
+
+ 4차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>호스트 레벨 접근제어 기능을 추가한 보안모드 오노스</sub> | <sub>Seungwon Woo, Seungwon Shin</sub> | <sub>등록</sub> | 
+
 ***
