@@ -42,7 +42,7 @@
 | <sub>5</sub> | <sub>[효율적인 마스터쉽 제어/관리를 위한 소프트웨어의 설계 및 구현](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2323_%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8_%EB%A7%88%EC%8A%A4%ED%84%B0%EC%89%BD_%EC%A0%9C%EC%96%B4%EA%B4%80%EB%A6%AC%EB%A5%BC_%EC%9C%84%ED%95%9C_%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%9D%98_%EC%84%A4%EA%B3%84_%EB%B0%8F_%EA%B5%AC%ED%98%84.pdf)</sub> | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
 | <sub>6</sub> | <sub>[MAS-Manv2: Mastership and Auto-Scaling Management System Version 2.0](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2330_MAS-Manv2_Mastership_and_Auto-Scaling_Management_System_Version2.0_POSTECH_%EA%B9%80%EC%9A%B0%EC%A4%91.pdf)</sub> | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
 | <sub>7</sub> | <sub>[ONOS 상 LISP Mobility Management 개발 방안](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2331_ONOS%EC%83%81_LISP_Mobility_Management_%EA%B0%9C%EB%B0%9C_%EB%B0%A9%EC%95%88_POSTECH_%EC%B5%9C%EC%A4%80%EB%AC%B5_%ED%99%8D%EC%A7%80%EB%B2%94_v01.pdf)</sub> | <sub>Junmuk Choi, Jibum Hong </sub> | <sub>Completed</sub> | 
-| <sub>8</sub> | <sub>[M-CORD 모니터링 시스템의 구조 및 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2331_ONOS%EC%83%81_LISP_Mobility_Management_%EA%B0%9C%EB%B0%9C_%EB%B0%A9%EC%95%88_POSTECH_%EC%B5%9C%EC%A4%80%EB%AC%B5_%ED%99%8D%EC%A7%80%EB%B2%94_v01.pdf)</sub> | <sub>Woojoong Kim and Jibum Hong </sub> | <sub>Completed</sub> | 
+| <sub>8</sub> | <sub>[M-CORD 모니터링 시스템의 구조 및 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2338_A_design_of_M-CORD_monitoring_system.pdf)</sub> | <sub>Woojoong Kim and Jibum Hong </sub> | <sub>Completed</sub> | 
 ***
 
 > ### International Paper
