@@ -58,8 +58,6 @@
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>INFOCOM 2018</sub> | <sub>Barista: An Event-centric NOS Composition Framework for Software-Defined Networks</sub> | <sub>Jaehyun Nam, Hyeonseong Jo, Yeonkeun Kim, Phillip Porras, Vinod Yegneswaran, Seungwon Shin</sub> | <sub>Published</sub> |
-|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
-|:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>2</sub> | <sub>PRDC 2018 (fast abstract)</sub> | <sub>Towards a security-enhanced cloud platform</sub> | <sub>Junsik Seo, Jaehyun Nam, Seungwon Shin</sub> | <sub>Published</sub> |
 
 
