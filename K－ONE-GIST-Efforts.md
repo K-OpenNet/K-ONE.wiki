@@ -6,9 +6,9 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jsshin_at_smartx.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)</sub> | <sub>15.06 ~</sub> |
+| <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jsshin_at_smartx.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)<br>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~</sub> |
 | <sub>2</sub> | <sub>Usman Muhammad</sub> | <sub>GIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>usman_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>16.06 ~</sub> |
-| <sub>3</sub> | <sub>Moonjoong Kang</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation)</sub> | <sub>17.06 ~</sub> |
+| <sub>3</sub> | <sub>Moonjoong Kang</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) <br> [Istio-NASM](https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub> | <sub>17.06 ~</sub> |
 
 > ### Previous Member
 
@@ -54,7 +54,7 @@
 
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>The Computer Journal (Oxford)</sub> | <sub>Interactive Visualization of SDN-enabled Multi-site Cloud Playgrounds Leveraging SmartX MultiView Visibility Framework</sub> | <sub>Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, JongWon Kim</sub> | <sub>Accepted</sub> |
+| <sub>1</sub> | <sub>The Computer Journal (Oxford)</sub> | <sub>Interactive Visualization of SDN-enabled Multi-site Cloud Playgrounds Leveraging SmartX MultiView Visibility Framework</sub> | <sub>Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, JongWon Kim</sub> | <sub>Online Published</sub> |
 
  3차년도
 
@@ -69,9 +69,9 @@
 |  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>CFI 2018</sub> | <sub>Integrating Active Monitoring for Restricted Topology-awareness of SmartX Multi-View Playground Visibility</sub> | <sub>Muhammad Ahmad Rathore, Muhammad Usman, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>2</sub> | <sub>CBDP 2018 Workshop</sub> | <sub>Automated Multi-Swarm Networking with Open Baton NFV MANO Framework</sub> | <sub>Jun-Sik Shin, Mathias Santos de Brito, Thomas Magedanz, JongWon Kim</sub> | <sub>Presented</sub> |
+| <sub>2</sub> | <sub>CBDP 2018 Workshop</sub> | <sub>Automated Multi-Swarm Networking with Open Baton NFV MANO Framework</sub> | <sub>Jun-Sik Shin, Mathias Santos de Brito, Thomas Magedanz, JongWon Kim</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>ICTC 2018</sub> | <sub>Conceptual Verification of Multi-Level Visibility Points for SmartX MultiView Security</sub> | <sub>Jun-Sik Shin, Muhammad Usman, JongWon Kim</sub> | <sub>Published</sub> |
-| <sub>4</sub> | <sub>ICOIN 2019</sub> | <sub>Protected Service Mesh Coordination for Container-based 3-Tier Service Traffic</sub> | <sub>Moonjoon Kang, Jun-Sik Shin, JongWon Kim</sub> | <sub>Accepted</sub> |
+| <sub>4</sub> | <sub>ICOIN 2019</sub> | <sub>Protected Service Mesh Coordination for Container-based 3-Tier Service Traffic</sub> | <sub>Moonjoon Kang, Jun-Sik Shin, JongWon Kim</sub> | <sub>Published</sub> |
 
  3차년도
 
