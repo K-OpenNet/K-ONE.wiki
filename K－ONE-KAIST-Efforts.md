@@ -2,7 +2,7 @@
 
 > ### Current Member
 
-![](https://github.com/K-OpenNet/K-ONE/blob/master/WWW/images/KAIST_participant (2018).png)
+![](https://github.com/K-OpenNet/K-ONE/blob/master/WWW/images/KAIST_participant%20(2018).png)
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
