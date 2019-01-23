@@ -28,6 +28,9 @@
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[OPNFV-ODL-SFC](https://github.com/K-OpenNet/OPNFV-ODL-SFC)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main), [OpenStack Tacker](https://wiki.openstack.org/wiki/Tacker), [OPNFV SFC](https://wiki.opnfv.org/display/sfc/Service+Function+Chaining+Home)</sub> |
 | <sub>2</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[ODL-OFM](https://github.com/K-OpenNet/ODL-OFM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
+| <sub>3</sub> | <sub>Jaewook Lee</sub> | <sub>[ODL-iOAM](https://github.com/K-OpenNet/KU-OPNFV-ODL-SFC-iOAM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
+| <sub>4</sub> | <sub> Hosung Baek</sub> | <sub>[Openstack-RedundantVNFFG](https://github.com/K-OpenNet/OpenStack-Redundant_VNFFG)</sub> | <sub>0.4</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
+| <sub>5</sub> | <sub>Hochan Lee</sub> | <sub>[Openstack-MultisiteSFC](https://github.com/K-OpenNet/OPNFV-ODL-MultisiteSFC)</sub> | <sub>0.4</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
 
 
 > ### Technical Report
