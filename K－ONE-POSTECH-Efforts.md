@@ -43,6 +43,7 @@
 | <sub>6</sub> | <sub>[MAS-Manv2: Mastership and Auto-Scaling Management System Version 2.0](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2330_MAS-Manv2_Mastership_and_Auto-Scaling_Management_System_Version2.0_POSTECH_%EA%B9%80%EC%9A%B0%EC%A4%91.pdf)</sub> | <sub>Woojoong Kim</sub> | <sub>Completed</sub> | 
 | <sub>7</sub> | <sub>[ONOS 상 LISP Mobility Management 개발 방안](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2331_ONOS%EC%83%81_LISP_Mobility_Management_%EA%B0%9C%EB%B0%9C_%EB%B0%A9%EC%95%88_POSTECH_%EC%B5%9C%EC%A4%80%EB%AC%B5_%ED%99%8D%EC%A7%80%EB%B2%94_v01.pdf)</sub> | <sub>Junmuk Choi, Jibum Hong </sub> | <sub>Completed</sub> | 
 | <sub>8</sub> | <sub>[M-CORD 모니터링 시스템의 구조 및 개발](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2338_A_design_of_M-CORD_monitoring_system.pdf)</sub> | <sub>Woojoong Kim and Jibum Hong </sub> | <sub>Completed</sub> | 
+| <sub>9</sub> | <sub>[A Design of M-CORD Anomaly Detection](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2340_A_Design_of_M-CORD_Anomaly_Detection.pdf)</sub> | <sub>Jibum Hong </sub> | <sub>Completed</sub> | 
 ***
 
 > ### International Paper
