@@ -15,7 +15,7 @@
 | <sub>1</sub> | <sub>Seungho Ryu</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>seunghoryu@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>15.06 ~ 16.06</sub> |
 | <sub>2</sub> | <sub>Yoonseon Han</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>seon054@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Management-Plane](https://github.com/K-OpenNet/ONOS-LISP-Management-Plane)<p>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)</sub> | <sub>15.06 ~ 17.08</sub> |
 | <sub>3</sub> | <sub>Woojoong Kim</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>woojoong@postech.ac.kr</sub>  | <sub>[ONOS-MasMan](https://github.com/K-OpenNet/ONOS-MasMan)<p>[K-ONE-M-CORD-Lite](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)</sub> | <sub>15.06 ~ 19.02</sub> |
-| <sub>4</sub> | <sub>Junemuk Choi</sub> | <sub>POSTECH</sub> | <sub>Ph.D.</sub> | <sub>juk909090@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)<p>[ONOS-LISP-RTR](https://github.com/K-OpenNet/ONOS-LISP-RTR)<p>[K-ONE-M-CORD-Lite](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)</sub> | <sub>16.06 ~ 19.02</sub> |
+| <sub>4</sub> | <sub>Junemuk Choi</sub> | <sub>POSTECH</sub> | <sub>-</sub> | <sub>juk909090@postech.ac.kr</sub>  | <sub>[ONOS-LISP-Control-Plane](https://github.com/K-OpenNet/ONOS-LISP-Control-Plane)<p>[ONOS-LISP-RTR](https://github.com/K-OpenNet/ONOS-LISP-RTR)<p>[K-ONE-M-CORD-Lite](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)</sub> | <sub>16.06 ~ 19.02</sub> |
 
 ***
 
