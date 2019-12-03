@@ -52,18 +52,18 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>WLANMan: A Cloud-based Wireless LAN Management System in ONOS Controllers</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Proceeded</sub> |
-| <sub>2</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>Graph Abstraction Based Virtual Network Management Framework For SDN</sub> | <sub>Yoonseon Han, Jonghwan Hyun, James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
-| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>A Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Proceeded</sub> |
+| <sub>1</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>WLANMan: A Cloud-based Wireless LAN Management System in ONOS Controllers</sub> | <sub>Woojoong Kim, Seungho Ryu, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>Graph Abstraction Based Virtual Network Management Framework For SDN</sub> | <sub>Yoonseon Han, Jonghwan Hyun, James Won-Ki Hong</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>IEEE INFOCOM Student Activities Workshop</sub> | <sub>A Block ACK Transmission Scheme for Reliable Multicast in IEEE 802.11 WLANs</sub> | <sub>Seungho Ryu,Woojoong Kim, Young-Joo Suh</sub> | <sub>Published</sub> |
 
  2차년도
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>IEEE Workshop Open-Source Software Networking</sub> | <sub>Design and Implementation of LISP Controller in ONOS</sub> | <sub>Yoonseon Han, Seungho Ryu, Young-Joo Suh, James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
-| <sub>2</sub> | <sub>IEEE Workshop Open-Source Software Networking</sub> | <sub>OFMon: OpenFlow Monitoring System in ONOS Controllers</sub> | <sub>Woojoong Kim, Jian Li, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Proceeded</sub> |
-| <sub>3</sub> | <sub>IEEE Conference on Network Softwarization</sub> | <sub>FLAME: Flow Level Traffic Matrix Estimation using Poisson Shot-Noise Process for SDN</sub> | <sub>Yoonseon Han, Taeyeol Jeong, Jae-Hyoung Yoo, James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
-| <sub>4</sub> | <sub>ManSDN/NFV</sub> | <sub>An Intent-based Network Virtualization Platform for SDN</sub> | <sub>Yoonseon Han, Jian Li, Doan Hoang, Jae-Hyoung Yoo, James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
+| <sub>1</sub> | <sub>IEEE Workshop Open-Source Software Networking</sub> | <sub>Design and Implementation of LISP Controller in ONOS</sub> | <sub>Yoonseon Han, Seungho Ryu, Young-Joo Suh, James Won-Ki Hong</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>IEEE Workshop Open-Source Software Networking</sub> | <sub>OFMon: OpenFlow Monitoring System in ONOS Controllers</sub> | <sub>Woojoong Kim, Jian Li, James Won-Ki Hong, Young-Joo Suh</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>IEEE Conference on Network Softwarization</sub> | <sub>FLAME: Flow Level Traffic Matrix Estimation using Poisson Shot-Noise Process for SDN</sub> | <sub>Yoonseon Han, Taeyeol Jeong, Jae-Hyoung Yoo, James Won-Ki Hong</sub> | <sub>Published</sub> |
+| <sub>4</sub> | <sub>ManSDN/NFV</sub> | <sub>An Intent-based Network Virtualization Platform for SDN</sub> | <sub>Yoonseon Han, Jian Li, Doan Hoang, Jae-Hyoung Yoo, James Won-Ki Hong</sub> | <sub>Published</sub> |
 
  3차년도
 
@@ -76,10 +76,15 @@
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>CFI 2018</sub> | <sub>Design and Implementation of Fault-Tolerant LISP Mapping System</sub> | <sub>Junemuk Choi, Jian Li, and James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
-| <sub>2</sub> | <sub>CNSM 2018 Workshop</sub> | <sub>Design and Implementation of eBPF-based Virtual TAP for Inter-VM Traffic Monitoring</sub> | <sub>Jibum Hong, Seyeon Hong, Jae-Hyoung Yoo, and James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
-| <sub>3</sub> | <sub>NOMS 2018</sub> | <sub>Live Distributed Controller Migration for Software-Defined Data Center Networks</sub> | <sub>Woojoong Kim, James Won-Ki Hong, and Young-Joo Suh</sub> | <sub>Proceeded</sub> |
-| <sub>4</sub> | <sub>IEEE Communications Letters</sub> | <sub>T-DCORAL: A Threshold-based Dynamic Controller Resource Allocation for Elastic Control Plane in Software-Defined Data Center Networks</sub> | <sub>Woojoong Kim, James Won-Ki Hong, and Young-Joo Suh</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>CNSM 2018 Workshop</sub> | <sub>Design and Implementation of eBPF-based Virtual TAP for Inter-VM Traffic Monitoring</sub> | <sub>Jibum Hong, Seyeon Hong, Jae-Hyoung Yoo, and James Won-Ki Hong</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>NOMS 2018</sub> | <sub>Live Distributed Controller Migration for Software-Defined Data Center Networks</sub> | <sub>Woojoong Kim, James Won-Ki Hong, and Young-Joo Suh</sub> | <sub>Published</sub> |
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>IEEE Communications Letters</sub> | <sub>T-DCORAL: A Threshold-based Dynamic Controller Resource Allocation for Elastic Control Plane in Software-Defined Data Center Networks</sub> | <sub>Woojoong Kim, James Won-Ki Hong, and Young-Joo Suh</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>APNOMS 2019</sub> | <sub>Design and Implementation M-CORD Monitoring System</sub> | <sub>Jibum Hong, Woojoong Kim, Jae-Hyoung Yoo, and James Won-Ki Hong</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
 
