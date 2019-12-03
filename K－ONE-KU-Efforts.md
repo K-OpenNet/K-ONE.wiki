@@ -30,7 +30,9 @@
 | <sub>2</sub> | <sub>Dongeun Suh, Jaewook Lee, Hosung Baek</sub> | <sub>[ODL-OFM](https://github.com/K-OpenNet/ODL-OFM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
 | <sub>3</sub> | <sub>Jaewook Lee</sub> | <sub>[ODL-iOAM](https://github.com/K-OpenNet/KU-OPNFV-ODL-SFC-iOAM)</sub> | <sub>0.4</sub> | <sub>[Opendaylight SFC](https://wiki.opendaylight.org/view/Service_Function_Chaining:Main)</sub> |
 | <sub>4</sub> | <sub> Hosung Baek</sub> | <sub>[Openstack-RedundantVNFFG](https://github.com/K-OpenNet/OpenStack-Redundant_VNFFG)</sub> | <sub>0.4</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
-| <sub>5</sub> | <sub>Hochan Lee</sub> | <sub>[Openstack-MultisiteSFC](https://github.com/K-OpenNet/OPNFV-ODL-MultisiteSFC)</sub> | <sub>0.4</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
+| <sub>5</sub> | <sub>Hochan Lee</sub> | <sub>[Openstack-MultisiteSFC](https://github.com/K-OpenNet/OPNFV-ODL-MultisiteSFC)</sub> | <sub>0.6</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
+| <sub>6</sub> | <sub>Jaewook Lee</sub> | <sub>[OPNFV-OpenStack-VNFFG-Healing](https://github.com/K-OpenNet/OPNFV-OpenStack-VNFFG-Healing)</sub> | <sub>0.5</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
+| <sub>7</sub> | <sub>Hochan Lee</sub> | <sub>[OPNFV-OpenStack-VNFFG-Scaling](https://github.com/K-OpenNet/OPNFV-OpenStack-VNFFG-Scaling)</sub> | <sub>0.5</sub> | <sub>[Openstack Tacker](https://wiki.openstack.org/wiki/Tacker)</sub> |
 
 
 > ### Technical Report
@@ -44,17 +46,12 @@
 | <sub>4</sub> | <sub>[OpenStack Tacker의 기술동향 및 Tacker 기반의 VNFFG 구성 알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2327_OpenStack_Tacker_%EA%B8%B0%EB%B0%98_VNFFG_%EB%AF%B8%ED%84%B0%EB%A7%81_%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC_%EA%B0%9C%EB%B0%9C_%EB%B0%A9%EC%95%88_%EA%B3%A0%EB%A0%A4%EB%8C%80_%EB%B0%B1%ED%98%B8%EC%84%B1_v01.pdf)</sub> | <sub>Hosung Baek</sub> | <sub>Completed</sub> |
 | <sub>5</sub> | <sub>[RSP_Construction_and_Monitoring_Method_in_Multisite](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2334_RSP_Construction_and_Monitoring_Method_in_Multisite.pdf)</sub> | <sub>Jaewook Lee, Hochan Lee</sub> | <sub>Completed</sub> |
 | <sub>6</sub> | <sub>[Redundancy_VNFFG_module_in_Tacker](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2335-Redundancy_VNFFG_module_in_Tacker.pdf)</sub> | <sub>Hosung Baek</sub> | <sub>Completed</sub> |
-
+| <sub>7</sub> | <sub>[Auto healing and scaling feature for VNFFG in OpenStack Tacker](hhttps://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2343-Auto_healing_and_scaling_feature_for_VNFFG_in_OpenStack_Tacker_KU.pdf)</sub> | <sub>Jaewook Lee, Hochan Lee</sub> | <sub>Completed</sub> |
 ***
 
 > ### SCI & SCI-E Journal
 
- To appear 
 
-|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
-|:---:|:-------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>Future Generation Computer Systems (FGCS)</sub> | <sub>CG-E2S2: Consistency-Guaranteed and Energy Efficient Sleep Scheduling Algorithm with Data Aggregation for IoT</sub> | <sub>Haneul Ko, Jaewook Lee, and Sangheon Pack</sub> | <sub>Accepted</sub> |
-| <sub>2</sub> | <sub>IEEE Access</sub> | <sub>Spatial and Temporal Computation Offloading Decision Algorithm in Edge Cloud-Enabled Heterogeneous Networks</sub> | <sub>Haneul Ko, Jaewook Lee, and Sangheon Pack</sub> | <sub>Accepted</sub> |
 
  2차년도
 
@@ -73,6 +70,13 @@
 |  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>IEEE Access</sub> | <sub>Energy-Efficient Mode Switching Mechanism with Flexible Functional Splitting in Energy Harvesting Cloud Radio Access Networks</sub> | <sub>Haneul Ko and Sangheon Pack</sub> | <sub>Published</sub> |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>Future Generation Computer Systems (FGCS)</sub> | <sub>CG-E2S2: Consistency-Guaranteed and Energy Efficient Sleep Scheduling Algorithm with Data Aggregation for IoT</sub> | <sub>Haneul Ko, Jaewook Lee, and Sangheon Pack</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>IEEE Access</sub> | <sub>Spatial and Temporal Computation Offloading Decision Algorithm in Edge Cloud-Enabled Heterogeneous Networks</sub> | <sub>Haneul Ko, Jaewook Lee, and Sangheon Pack</sub> | <sub>Published</sub> |
 
 > ### International Paper
 
@@ -107,6 +111,12 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>CCNC2019</sub> | <sub>Software Defined Vehicular Advertisement Platform</sub> | <sub>Jungwoo Koo, Joonwoo Kim, and Sangheon Pack</sub> | <sub>Accepted</sub> |
 | <sub>2</sub> | <sub>CCNC2019</sub> | <sub>Trajectory-Aware Edge Node Clustering in Vehicular Edge Clouds</sub> | <sub>Jaewook Lee, Haneul Ko, and Sangheon Pack</sub> | <sub>Accepted</sub> |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>EuroP4 Workshop</sub> | <sub>Resource-Efficient Service Function Chaining in Programmable Data Plane</sub> | <sub>Hochan Lee, Jaewook Lee and Sangheon Pack</sub> | <sub>Accepted</sub> |
 
 
 > ### Domestic Paper
@@ -143,7 +153,13 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>KNOM2018</sub> | <sub>블록체인 기반의 SDN 제어 평면 구성 방안</sub> | <sub>서동은, 백상헌</sub> | <sub>Published</sub> |
 
+ 5차년도
 
+|  <sub>#</sub>  | <sub>Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>KNOM2019</sub> | <sub>고신뢰성 5G 코어망을 위한 네트워크 자동화 기법 연구</sub> | <sub> 이재욱, 고한얼, 백상헌</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>KNOM2019</sub> | <sub>혼잡한 대중교통 상황에서의 p2p offloading 기법 연구</sub> | <sub> 백호성, 백상헌</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>한국통신학회 하계종합학술발표회</sub> | <sub>오픈스택 환경에서 NFV의 고가용성을 위한 VNF 스케일링 기능 분석 및 VNFFG 스케일링 기능 구현 방안</sub> | <sub> 이호찬, 이재욱, 최홍록, 백상헌</sub> | <sub>Published</sub> |
 
 ***
 
