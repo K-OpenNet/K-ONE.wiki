@@ -75,7 +75,7 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>CFI 2018</sub> | <sub>Design and Implementation of Fault-Tolerant LISP Mapping System</sub> | <sub>Junemuk Choi, Jian Li, and James Won-Ki Hong</sub> | <sub>Proceeded</sub> |
+| <sub>1</sub> | <sub>CFI 2018</sub> | <sub>Design and Implementation of Fault-Tolerant LISP Mapping System</sub> | <sub>Junemuk Choi, Jian Li, and James Won-Ki Hong</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>CNSM 2018 Workshop</sub> | <sub>Design and Implementation of eBPF-based Virtual TAP for Inter-VM Traffic Monitoring</sub> | <sub>Jibum Hong, Seyeon Hong, Jae-Hyoung Yoo, and James Won-Ki Hong</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>NOMS 2018</sub> | <sub>Live Distributed Controller Migration for Software-Defined Data Center Networks</sub> | <sub>Woojoong Kim, James Won-Ki Hong, and Young-Joo Suh</sub> | <sub>Published</sub> |
 
