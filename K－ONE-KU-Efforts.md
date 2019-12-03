@@ -46,7 +46,7 @@
 | <sub>4</sub> | <sub>[OpenStack Tacker의 기술동향 및 Tacker 기반의 VNFFG 구성 알고리즘](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2327_OpenStack_Tacker_%EA%B8%B0%EB%B0%98_VNFFG_%EB%AF%B8%ED%84%B0%EB%A7%81_%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC_%EA%B0%9C%EB%B0%9C_%EB%B0%A9%EC%95%88_%EA%B3%A0%EB%A0%A4%EB%8C%80_%EB%B0%B1%ED%98%B8%EC%84%B1_v01.pdf)</sub> | <sub>Hosung Baek</sub> | <sub>Completed</sub> |
 | <sub>5</sub> | <sub>[RSP_Construction_and_Monitoring_Method_in_Multisite](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2334_RSP_Construction_and_Monitoring_Method_in_Multisite.pdf)</sub> | <sub>Jaewook Lee, Hochan Lee</sub> | <sub>Completed</sub> |
 | <sub>6</sub> | <sub>[Redundancy_VNFFG_module_in_Tacker](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2335-Redundancy_VNFFG_module_in_Tacker.pdf)</sub> | <sub>Hosung Baek</sub> | <sub>Completed</sub> |
-| <sub>7</sub> | <sub>[Auto healing and scaling feature for VNFFG in OpenStack Tacker](hhttps://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2343-Auto_healing_and_scaling_feature_for_VNFFG_in_OpenStack_Tacker_KU.pdf)</sub> | <sub>Jaewook Lee, Hochan Lee</sub> | <sub>Completed</sub> |
+| <sub>7</sub> | <sub>[Auto healing and scaling feature for VNFFG in OpenStack Tacker](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2343-Auto_healing_and_scaling_feature_for_VNFFG_in_OpenStack_Tacker_KU.pdf)</sub> | <sub>Jaewook Lee, Hochan Lee</sub> | <sub>Completed</sub> |
 ***
 
 > ### SCI & SCI-E Journal
