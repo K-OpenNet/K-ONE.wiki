@@ -6,7 +6,7 @@
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Jibum Hong</sub> | <sub>POSTECH</sub> | <sub>Master</sub> | <sub>hosewq@postech.ac.kr</sub>  | <sub>[ONOS-LISP-RTR](https://github.com/K-OpenNet/ONOS-LISP-RTR)<p>[K-ONE-M-CORD-Lite](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)<p>[K-ONE-M-CORD-Lite-Monitoring](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite-Monitoring)</sub> | <sub>17.09 ~</sub> |
+| <sub>1</sub> | <sub>Jibum Hong</sub> | <sub>POSTECH</sub> | <sub>M.S.</sub> | <sub>hosewq@postech.ac.kr</sub>  | <sub>[ONOS-LISP-RTR](https://github.com/K-OpenNet/ONOS-LISP-RTR)<p>[K-ONE-M-CORD-Lite](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite)<p>[K-ONE-M-CORD-Lite-Monitoring](https://github.com/K-OpenNet/K-ONE-M-CORD-Lite-Monitoring)</sub> | <sub>17.09 ~</sub> |
 
 > ### Previous Member
 
