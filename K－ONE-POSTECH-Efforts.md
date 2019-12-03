@@ -109,9 +109,17 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>KNOM2018</sub> | <sub>VNF의 자원 수요 예측 모델을 활용한 NFV 스케일링 시스템</sub> | <sub>최준묵, 유재형, 홍원기</sub> | <sub>Proceeded</sub> |
-| <sub>2</sub> | <sub>KNOM2018</sub> | <sub>머신러닝 기반의 VNF Live Migration 기술 연구</sub> | <sub>홍지범, 이도영, 최준묵, 유재형, 홍원기</sub> | <sub>Proceeded</sub> |
+| <sub>1</sub> | <sub>KNOM2018</sub> | <sub>VNF의 자원 수요 예측 모델을 활용한 NFV 스케일링 시스템</sub> | <sub>최준묵, 유재형, 홍원기</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>KNOM2018</sub> | <sub>머신러닝 기반의 VNF Live Migration 기술 연구</sub> | <sub>홍지범, 이도영, 최준묵, 유재형, 홍원기</sub> | <sub>Published</sub> |
 | <sub>3</sub> | <sub>KNOM Review</sub> | <sub>가상 네트워크 트래픽 모니터링을 위한 eBPF 기반 Virtual TAP 설계 및 구현</sub> | <sub>홍지범, 정세연, 유재형, 홍원기</sub> | <sub>Published</sub> |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>KNOM 2019</sub> | <sub>M-CORD 컨테이너 기반 M-CORD 모니터링 시스템 설계 및 구현</sub> | <sub>홍지범, 김우중, 유재형, 홍원기</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>KNOM 2019</sub> | <sub>인공지능 기반 NFV 관리 시스템 구조 및 테스트베드 구축</sub> | <sub>정세연, 이도영, 유재형, 홍원기</sub> | <sub>Published</sub> |
+| <sub>3</sub> | <sub>KNOM 2019</sub> | <sub>M-CORD 모니터링 시스템을 이용한 비정상 상태 탐지 연구</sub> | <sub>박수현, 홍지범, 유재형, 홍원기</sub> | <sub>Published</sub> |
 
 
 ***
