@@ -5,7 +5,7 @@
 ----|----------|------------|--------|---------|---------------|-------
 1| Jun-Sik Shin | GIST | Ph.D. | jsshin_at_smartx.kr  | [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06-Current
 2| Jungsu Han | GIST | Ph.D. | jshan_at_nm.gist.ac.kr | [OpenStack-MultiCloud-Platform](https://github.com/K-OpenNet/OpenStack-MultiCloud-Platform) <br> [OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView) | 15.06-17.05 <br> 19.02-Current
-3| Youngeun Choi | GIST | M.S. | yechoi_at_nm.gist.ac.kr | [IOVisor-eDPFM](https://github.com/K-OpenNet/IOVisor-eDPFM) | 19.02-Current
+3| Youngeun Choe | GIST | M.S. | yechoe_at_nm.gist.ac.kr | [IOVisor-eDPFM](https://github.com/K-OpenNet/IOVisor-eDPFM) | 19.02-Current
 4| Geumsung Yoon | GIST | M.S. | gsyoon_at_nm.gist.ac.kr | [Kubeflow-MVF-DataOps](https://github.com/K-OpenNet/Kubeflow-MVF-DataOps) | 19.02-Current
 5| Hyunsik Yang | Soongsil Univ. | Ph.D.| yangun_at_dcn.ssu.ac.kr |[OPNFV-Fenix](https://github.com/K-OpenNet/OPNFV-Fenix) <br> [OPNFV-Cluster](https://github.com/K-OpenNet/OPNFV-Cluster)| 15.06-Current 
 6| Jaewook Oh | Soongsil Univ. | M.S.| jwoh95_at_dcn.ssu.ac.kr |[OPNFV-Container-Multi-Interface](https://github.com/K-OpenNet/OPNFV-Container-Multi-Interface)| 19.02-Current 
