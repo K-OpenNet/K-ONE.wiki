@@ -1,7 +1,7 @@
 K－ONE SSU Efforts
 
 ## Participants
-![Kone6thProfileSSU](https://user-images.githubusercontent.com/16011260/70199582-61e0c180-1755-11ea-8fa1-03b66b1da52b.png)
+![Kone6thProfileSSU](https://github.com/K-OpenNet/K-ONE/blob/master/WWW/images/SSU_Participants_new%20(2019).png)
 
 > ### Current Member
 
