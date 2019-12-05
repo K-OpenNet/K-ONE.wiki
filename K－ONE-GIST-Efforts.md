@@ -128,6 +128,14 @@
 | <sub>1</sub> | <sub>ICCCRI2016</sub> | <sub>Design and Verification of Software-Defined RAID for Hybrid Cloud Storage</sub> | <sub>ByungRae Cha, Sun Park, JongWon Kim</sub> | <sub>Published</sub> |
 
 > ### Domestic Paper
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>정보과학회 컴퓨팅의 실제</sub> | <sub>유무선 Multi-Access를 지원하는 SmartX Box를 활용한 IoT 디바이스 대응 SDN 기반 관제 기능의 설계와 검증</sub> | <sub>김주성, 신준식, 김종원</sub> | <sub>Submitted</sub> |
+| <sub>2</sub> | <sub>정보과학회 컴퓨팅의 실제</sub> | <sub>클라우드-네이티브 IoT-Cloud 서비스를 위한 마이크로서비스 구조 합성의 설계 및 검증</sub> | <sub>이승형, 한정수, 김종원</sub> | <sub>Submitted</sub> |
+| <sub>3</sub> | <sub>한국통신학회 추계학술대회 2019</sub> | <sub>가상화된 머신 내부의 리눅스 방화벽을 위한 eBPF/XDP 패킷 필터링 성능 비교</sub> | <sub>최영은, 신준식, 김종원</sub> | <sub>Accepted</sub> |
+| <sub>4</sub> | <sub>한국통신학회 추계학술대회 2019</sub> | <sub>클라우드-네이티브 기반 SmartX AI 다중 클러스터를 위한 DevOps Portal 설계</sub> | <sub>윤금성, 한정수, 김종원</sub> | <sub>Accepted</sub> |
 
  4차년도
 
