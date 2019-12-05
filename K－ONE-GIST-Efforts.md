@@ -177,6 +177,14 @@
 
 > ### Patent
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>안전한 클라우드 네이티브 에지박스를 위한 논리적인 포스트</sub> | <sub>JongWon Kim, Jun-Sik Shin/sub> | <sub>국내출원</sub> | 
+| <sub>2</sub> | <sub>클라우드 서비스를 위한 사용자 인터페이스</sub> | <sub>JongWon Kim, Jun-Sik Shin, JeongJu Bae</sub> | <sub>국내등록</sub> | 
+| <sub>3</sub> | <sub>보안 오케스트레이션 시스템</sub> | <sub>JongWon Kim, Jun-Sik Shin</sub> | <sub>국내등록</sub> | 
+
  4차년도
 
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
