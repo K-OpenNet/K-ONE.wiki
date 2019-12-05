@@ -1,7 +1,7 @@
 K－ONE SSU Efforts
 
 ## Participants
-![KONESSU6th](https://user-images.githubusercontent.com/16011260/70197999-e7ae3e00-1750-11ea-9232-c920db195d75.png)
+![Kone6thProfileSSU](https://user-images.githubusercontent.com/16011260/70199582-61e0c180-1755-11ea-8fa1-03b66b1da52b.png)
 
 > ### Current Member
 
@@ -9,17 +9,19 @@ K－ONE SSU Efforts
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub>OPNFV-portscanning</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub>OPFV-Cluster</sub> | <sub>17.06 ~</sub> |
-| <sub>3</sub> | <sub>Min-Wook Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>delightwook@dcn.ssu.ac.kr</sub> | <sub>OPFV-HA</sub> | <sub>17.03 ~</sub> |
-
+| <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>yangun@dcn.ssu.ac.kr</sub>  | <sub>OPNFV-Fenix</sub> | <sub>15.06 ~</sub> |
+| <sub>2</sub> | <sub>Jaewook Oh</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>jwoh95@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Container-Multi-Interface</sub> | <sub>19.02 ~</sub> |
+| <sub>3</sub> | <sub>Ho Joon Won</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>hjwon@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Container-Multi-Interface</sub> | <sub>19.02 ~</sub> |
+| <sub>3</sub> | <sub>Hokeun Lim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>limhk@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Fenix</sub> | <sub>19.02 ~</sub> |
 
 
 > ### Previous Member
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub>OPNFV-StateMon</sub> | <sub>15.06 ~17.03</sub> |
-| <sub>2</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Alarm </sub> | <sub>15.06 ~17.06</sub> |
+| <sub>1</sub> | <sub>Min-Sik Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>chonti@dcn.ssu.ac.kr</sub> | <sub>OPNFV-StateMon</sub> | <sub>15.06 ~ 17.03</sub> |
+| <sub>2</sub> | <sub>Van-Tung Doan</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>tungdoan@dcn.ssu.ac.kr</sub> | <sub>OPNFV-Alarm </sub> | <sub>15.06 ~ 17.06</sub> |
+| <sub>3</sub> | <sub>Truong-Xuan Do</sub> | <sub>SSU</sub> | <sub>Ph.D.</sub> | <sub>xuan@dcn.ssu.ac.kr</sub> | <sub>OPFV-Cluster</sub> | <sub>17.06 ~ 19.01</sub> |
+| <sub>4</sub> | <sub>Min-Wook Kim</sub> | <sub>SSU</sub> | <sub>M.S.</sub> | <sub>delightwook@dcn.ssu.ac.kr</sub> | <sub>OPFV-HA</sub> | <sub>17.03 ~ 19.01</sub> |
 
 
 ***
@@ -52,6 +54,12 @@ K－ONE SSU Efforts
 |:---:|:---------:|:--------:|:-------:|:------------------:|
 | <sub>1</sub> | <sub>Min-Wook Kim</sub> | <sub>멀티사이트 환경에서의 장애 관리 시스템</sub> | <sub></sub> | <sub>등록완료</sub> |
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
+|:---:|:---------:|:--------:|:-------:|:------------------:|
+| <sub>1</sub> | <sub>Hyun-Sik Yang</sub> | <sub>멀티 도메인 환경에서 상태 관리 및 이전 통합 기술을 위한 Fenix 플러그인</sub> | <sub></sub> | <sub>6월등록시작</sub> |
+
 
 > ### Technical Report
 
@@ -82,6 +90,12 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub>Integrated management system for High availability in multi-site</sub> | <sub>Hyun-Sik Yang, Min-Wook Kim</sub> | <sub>Completed</sub> |
 | <sub>2</sub> | <sub>Optimization models for placing high availability requests over cloud infra</sub> | <sub>Do troung Xuan</sub> | <sub>Completed</sub> |
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>NFV 환경에서 서비스 고가용성 제공을 위한 구조 및 분석</sub> | <sub>Jaewook Oh, Hyun-Sik Yang</sub> | <sub>Completed</sub> |
+
 ***
 
 > ### SCI & SCI-E Journal
@@ -98,6 +112,11 @@ K－ONE SSU Efforts
 |:---:|:-------------------:|-------|:-------:|:------:|
 
  4차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+
+ 5차년도
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
@@ -134,6 +153,12 @@ K－ONE SSU Efforts
 | <sub>2</sub> | <sub>ICISS 18</sub> | <sub>An Extended Virtual Network Functions Manager Architecture to Support Container</sub> |<sub>Cong-Phuoc Hoang, Ngoc-Thanh Dinh, YoungHan Kim</sub> | <sub>Published</sub>|
 | <sub>3</sub> | <sub>ICOIN 2019</sub> | <sub>PMIP-based Distributed Session Mobility Management for 5G mobile network</sub>  | <sub>Kyoungjae Sun, Younghan Kim</sub>  | <sub>Published</sub>  |
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>ICTC 2019</sub> | <sub>An Openflow-based Scheme for Service Chaining's High Availability in Cloud Network</sub> | <sub>Hiep Binh Nguyen, Ngoc-Thanh Dinh, Jaewook Oh, Younghan Kim</sub> | <sub>Published</sub> |
+
 > ### Domestic Paper
 
  1차년도
@@ -161,6 +186,13 @@ K－ONE SSU Efforts
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>2018 추계학술대회</sub> | <sub>클라우드 환경에서의 쿠버네티스 기반 RCA 적용 마이크로 서비스 구현</sub> | <sub>Ho Joon Won, Young Han Kim</sub> | <sub>Published</sub> |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>2019년도 한국통신학회 하계종합학술발표회</sub> | <sub>Edge 클라우드 환경에서 서비스 고가용성 제공을 위한 구조</sub> | <sub>Hyun-Sik Yang, Young Han Kim</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>2019년도 한국통신학회 하계종합학술발표회</sub> | <sub>NFV 환경에서 SFC 고가용성을 위한 VNFFG 재 설정 방법 설계</sub> | <sub>Hokeun Lim, Young Han Kim</sub> | <sub>Published</sub> |
 
 ***
 
@@ -195,6 +227,14 @@ K－ONE SSU Efforts
 | <sub>1</sub> | <sub>네트워크 기능 가상 환경에서의 고가용성 제공을 위한 상태정보 관리 방안</sub> | <sub>Young Han Kim, Hyun Sik Yang, Xian Jun Hong</sub> | <sub>출원</sub> |
 | <sub>2</sub> | <sub>멀티 도메인 환경에서 도메인과 대응되는 피어 및 이의 제어 방법</sub> | <sub>Young-Han Kim, Vu-Anh Vu, Hyun-Sik Yang</sub> | <sub>등록</sub> |
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>복수개의 플랫폼을 포함하는 통합 클라우드 시스템의 실패 복구 방법</sub> | <sub>Young Han Kim, Jaewook Oh</sub> | <sub>출원</sub> |
+| <sub>2</sub> | <sub>서비스 매쉬 구조를 이용해 배포된 서비스를 모니터링하는 모니터링 시스템</sub> | <sub>Young-Han Kim, Hokeun Lim</sub> | <sub>출원</sub> |
+| <sub>3</sub> | <sub>SYSTEM AND METHOD FOR CONFIGURING CLUSTER OF VIRTUALIZATION NETWORK FUNCTIONS</sub> | <sub>Young Han Kim, Hyun-Sik Yang</sub> | <sub>출원</sub> |
+
 ***
 
 > ### 표준화
@@ -228,5 +268,11 @@ K－ONE SSU Efforts
 |:---:|-------|:-------:|:------:|
 |<sub>1</sub>   | <sub>I2NSF on the NFV Reference Architecture draft-yang-i2nsf-nfv-architecture-03</sub>  | <sub>Hyunsik Yang, Younghan Kim</sub>  | <sub>기고</sub>  |
 |<sub>2</sub>   | <sub>I2NSF on the NFV Reference Architecture draft-yang-i2nsf-nfv-architecture-04</sub>  | <sub>Hyunsik Yang, Younghan Kim</sub>  | <sub>기고</sub>  |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+|<sub>1</sub>   | <sub>Applicability of Interfaces to Network Security Functions to Network- Based Security Services draft-ietf-i2nsf-applicability-09</sub>  | <sub>Hyunsik Yang, Younghan Kim</sub>  | <sub>기고</sub>  |
 
 ***
