@@ -2,7 +2,7 @@
 
 > ### Current Member
 
-![](https://github.com/K-OpenNet/K-ONE/blob/master/WWW/images/%5B180321%5DGIST_Participants.png)
+![](https://github.com/K-OpenNet/K-ONE/blob/master/WWW/images/GIST_Participants_2019.png?raw=true)
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
