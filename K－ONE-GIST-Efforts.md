@@ -76,6 +76,16 @@
 
 > ### International Paper
 
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>ICFCC 2019</sub> | <sub>Multi-belt Onion-ring Visualization of OF@TEIN Testbed for SmartX Multi-View Visibility</sub> | <sub>Muhammad Usman, Nguyen Tien Manh, and JongWon Kim</sub> | <sub>Presented/sub> |
+| <sub>2</sub> | <sub>APAN-RW48</sub> | <sub>SDN-based Coordination for IoT-Cloud Connectivity employing Wired/Wireless Multi-Access SmartX Boxes</sub> | <sub>Juseong Kim, Jun-Sik Shin and Jongwon Kim</sub> | <sub>Presented</sub> |
+| <sub>3</sub> | <sub>APAN-RW48</sub> | <sub>Relocatable Service Composition for Cloud-Native SmartX IoT-Cloud Service</sub> | <sub>Seunghyung Lee, Jungsu Han, JinCheol Kwon, JongWon Kim</sub> | <sub>Presented</sub> |
+| <sub>4</sub> | <sub>EIDWT-2020</sub> | <sub>Design of SmartX AI Cluster DeOps Portal for Machine Learning Workflows</sub> | <sub>GeumSeong Yoon, Jungsu Han, Seunghyung Lee, JongWon Kim</sub> | <sub>Submitted</sub> |
+| <sub>5</sub> | <sub>EIDWT-2020</sub> | <sub>eBPF/XDP based Network Traffic Visulaization and DoS Mitigation for Intelligent Service Protection</sub> | <sub>Youngeun Choe, Jun-Sik Shin, Seunghyung Lee, JongWon Kim</sub> | <sub>Submitted</sub> |
+
  4차년도
 
 |  <sub>#</sub>  | <sub>Journal/Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
