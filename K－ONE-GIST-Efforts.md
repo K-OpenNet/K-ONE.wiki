@@ -11,9 +11,6 @@
 | <sub>3</sub> | <sub>Geumseong Yoon</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) <br> [Istio-NASM](https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub> | <sub>19.06 ~</sub> |
 | <sub>4</sub> | <sub>YoungEun Choe</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>yechoe_at_smartx.kr</sub> | <sub>[IOVisor-eDPFM](https://github.com/K-OpenNet/IOVisor-eDPFM) <br></sub> | <sub>19.06 ~</sub> |
 
-
-<sub>[OpenStack-MultiView-IOVisor-eDPFM](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) (https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub>
-
 > ### Previous Member
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
