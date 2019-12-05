@@ -7,17 +7,20 @@
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Jun-Sik Shin</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jsshin_at_smartx.kr</sub>  | <sub>[OpenStack-OvN](https://github.com/K-OpenNet/OpenStack-OvN)<br>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Usman Muhammad</sub> | <sub>GIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>usman_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>16.06 ~</sub> |
-| <sub>3</sub> | <sub>Moonjoong Kang</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) <br> [Istio-NASM](https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub> | <sub>17.06 ~</sub> |
+| <sub>2</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>usman_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>19.06 ~</sub> |
+| <sub>3</sub> | <sub>Geumseong Yoon</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) <br> [Istio-NASM](https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub> | <sub>19.06 ~</sub> |
+| <sub>4</sub> | <sub>YoungEun Choe</sub> | <sub>GIST</sub> | <sub>M.S.</sub>| <sub>yechoe_at_smartx.kr</sub> | <sub>[OpenStack-MultiView-IOVisor-eDPFM](https://github.com/K-OpenNet/OpenStack-Multisite-Networking-Automation) (https://github.com/K-OpenNet/Istio-NetworkAwareServiceMesh)</sub> | <sub>19.06 ~</sub> |
 
 > ### Previous Member
 
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
-| <sub>1</sub> | <sub>Namgon Lucas Kim</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>namgon_at_smartx.kr</sub> | <sub>[OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>15.06 - 16.06</sub> |
-| <sub>2</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jshan_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 - 17.06</sub> |
-| <sub>3</sub> | <sub>Heebum Yoon</sub> | <sub>GIST</sub> | <sub>M.S.</sub> | <sub>hbyoon_at_smartx.kr</sub> | <sub>[IoT-Cloud Hub](https://github.com/K-OpenNet/ONOS-IoT-Cloud-Hub)</sub> | <sub>16.06 - 17.05 </sub> |
-| <sub>4</sub> | <sub>Taekho Nam</sub> | <sub>GIST</sub> | <sub>M.S.</sub> | <sub>thnam_at_smartx.kr</sub> | <sub>[IoT-Cloud Hub](https://github.com/K-OpenNet/ONOS-IoT-Cloud-Hub)</sub> | <sub>16.06 - 18.01 </sub> |
+| <sub>1</sub> | <sub>Usman Muhammad</sub> | <sub>GIST</sub> | <sub>Ph.D. (Int.)</sub> | <sub>usman_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>16.06 - 19.06</sub> |
+| <sub>2</sub> | <sub>Moonjoong Kang</sub> | <sub>GIST</sub> | <sub>M.S.</sub> | <sub>mjkang_at_smartx.kr</sub> | <sub>[OpenStack-MNA <br>Istio-NASM](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>17.06 - 19.06</sub> |
+| <sub>3</sub> | <sub>Namgon Lucas Kim</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>namgon_at_smartx.kr</sub> | <sub>[OpenStack-Mesos](https://github.com/K-OpenNet/OpenStack-Mesos)</sub> | <sub>15.06 - 16.06</sub> |
+| <sub>4</sub> | <sub>Jungsu Han</sub> | <sub>GIST</sub> | <sub>Ph.D.</sub> | <sub>jshan_at_smartx.kr</sub> | <sub>[OpenStack-MultiView](https://github.com/K-OpenNet/OpenStack-MultiView)</sub> | <sub>15.06 - 17.06</sub> |
+| <sub>5</sub> | <sub>Heebum Yoon</sub> | <sub>GIST</sub> | <sub>M.S.</sub> | <sub>hbyoon_at_smartx.kr</sub> | <sub>[IoT-Cloud Hub](https://github.com/K-OpenNet/ONOS-IoT-Cloud-Hub)</sub> | <sub>16.06 - 17.05 </sub> |
+| <sub>6</sub> | <sub>Taekho Nam</sub> | <sub>GIST</sub> | <sub>M.S.</sub> | <sub>thnam_at_smartx.kr</sub> | <sub>[IoT-Cloud Hub](https://github.com/K-OpenNet/ONOS-IoT-Cloud-Hub)</sub> | <sub>16.06 - 18.01 </sub> |
 
 ***
 
