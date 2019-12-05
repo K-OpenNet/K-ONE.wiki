@@ -58,7 +58,7 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>The Computer Journal (Oxfod)"</sub> | <sub>Interactive Visualization of SDN-enabled Multi-site Cloud Playgrounds Leveraging SmartX MultiView Visibility Framework</sub> | <sub>Muhammad Usman, Aris Cahyadi Risdianto, JungSu Han, and JongWon Kim </sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>CBDP MOFI (Special Issue of MDPI electronics) </sub> | <sub>SmartX Box: Virtualized Hyper-Converged Resources for Building an Affordable Playground </sub> | <sub>Aris Cahyadi Risdianto, Muhammad Usman, and JongWon Kim
-</sub> | <sub> Online published </sub> |
+</sub> | <sub>Online published</sub> |
 | <sub>3</sub> | <sub>ETT</sub> | <sub>SmartX Multi-View Visibility Framework for Unified Monitoring of SDN-enabled MultiSite Clouds </sub> | <sub>Muhammad Usman, and JongWon Kim </sub> | <sub>Minor revision</sub> |
 | <sub>4</sub> | <sub>ETT</sub> | <sub>Maintaining SmartX Multi-View Visibility for OF@TEIN+ Distributed Edge Clouds</sub> | <sub>Muhammad Ahmad Rathore, Muhammad Usman and JongWon Kim </sub> | <sub>Submitted</sub> |
 
