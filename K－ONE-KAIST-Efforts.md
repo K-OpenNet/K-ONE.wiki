@@ -32,7 +32,7 @@
 | <sub>4</sub> | <sub>[Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2321_ONOS-Security-Mode_ONOS.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>5</sub> | <sub>[가상 네트워크 접근제어 기능을 추가한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2329_%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4_%EA%B8%B0%EB%8A%A5%EC%9D%84_%EC%B6%94%EA%B0%80%ED%95%9C_Security-Mode_ONOS_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84_%EC%9D%B4%EC%B0%AC%ED%9D%AC_%EC%9D%B4%EC%8A%B9%ED%98%84.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>6</sub> | <sub>[Security-Mode ONOS with Host-level Access Control](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2339_Security-Mode_ONOS_with_Host-level_Access_Control.pdf)</sub> | <sub>Seungwon Woo, Heedo Kang, Seunghyeon Lee</sub> | <sub>Completed</sub> |
-| <sub>7</sub> | <sub>[Multi-layered Security Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2339_Security-Mode_ONOS_with_Host-level_Access_Control.pdf)</sub> | <sub>Sueyol Lee, Heedo Kang, Haney Kang</sub> | <sub>Completed</sub> |
+| <sub>7</sub> | <sub>[Security-Mode ONOS for Multi-layer Access Control](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2346_Security-Mode_ONOS_for_Multi-layer_Access_Control.pdf)</sub> | <sub>Sueyol Lee, Heedo Kang, Haney Kang</sub> | <sub>Completed</sub> |
 ***
 
 > ### International Paper
