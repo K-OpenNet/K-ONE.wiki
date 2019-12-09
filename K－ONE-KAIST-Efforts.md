@@ -7,8 +7,8 @@
 |  <sub>#</sub>  | <sub>Name</sub> | <sub>Affilation</sub> | <sub>Course</sub> | <sub>Contact (e-Mail)</sub> | <sub>Developed S/W</sub> | <sub>Period</sub> |
 |:---:|:----:|:----------:|:------:|:----------------:|:-------------:|:------:|
 | <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>kangheedo_at_kaist.ac.kr</sub>  | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>15.06 ~</sub> |
-| <sub>2</sub> | <sub>Seunghyeon Lee</sub> | <sub>KAIST</sub> | <sub>Ph.D.</sub> | <sub>coksm1963_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>15.06 ~</sub> 
-| <sub>3</sub> | <sub>Seungwon Woo</sub> | <sub>KAIST</sub> | <sub>M.S.</sub> | <sub>seungwonwoo_at_kaist.ac.kr</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-HAC)</sub> | <sub>18.04 ~</sub> |
+| <sub>2</sub> | <sub>Suyeol Lee</sub> | <sub>KAIST</sub> | <sub>M.S</sub> | <sub>95leesu_at_kaist.ac.kr</sub> | <sub>[ONOS-SMov](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>19.03 ~</sub> 
+| <sub>3</sub> | <sub>Haney Kang</sub> | <sub>KAIST</sub> | <sub>M.S.</sub> | <sub>haney1357_at_kaist.ac.kr</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-HAC)</sub> | <sub>19.03 ~</sub> |
 
 ***
 
