@@ -97,8 +97,7 @@
 
 |  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|:-------------------:|-------|:-------:|:------:|
-| <sub>1</sub> | <sub>한국통신학회 추계종합학술대회 2019</sub> | <sub>SDN 네트워크 환경에서 거짓 토폴로지를 통한 링크 중심성 완화
-</sub> | <sub>Suyeol Lee, Jinwoo Kim, Seungwon Shin</sub> | <sub>Published</sub> |
+| <sub>1</sub> | <sub>한국통신학회 추계종합학술대회 2019</sub> | <sub>SDN 네트워크 환경에서 거짓 토폴로지를 통한 링크 중심성 완화</sub> | <sub>Suyeol Lee, Jinwoo Kim, Seungwon Shin</sub> | <sub>Published</sub> |
 
 
 ***
