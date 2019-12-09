@@ -18,9 +18,9 @@
 
 |  <sub>#</sub>  | <sub>Developer</sub> | <sub>Software</sub> | <sub>Version</sub> | <sub>Target OSS Project</sub> |
 |:---:|:---------:|:--------:|:-------:|:------------------:|
-| <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>0.3</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>2</sub> | <sub>Seunghyeon Lee</sub> | <sub>[ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
-| <sub>3</sub> | <sub>Seungwon Woo</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>0.1</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>1</sub> | <sub>Heedo Kang</sub> | <sub>[ONOS-SSM](https://github.com/K-OpenNet/ONOS-SSM)</sub> | <sub>0.4</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>2</sub> | <sub>Suyeol Lee</sub> | <sub>[ONOS-SMoV](https://github.com/K-OpenNet/ONOS-SMoV)</sub> | <sub>0.2</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
+| <sub>3</sub> | <sub>Haney Kang</sub> | <sub>[ONOS-HAC](https://github.com/K-OpenNet/ONOS-ApSM)</sub> | <sub>0.2</sub> | <sub>[ONOS](http://onosproject.org/)</sub> |
 
 > ### Technical Report
 
@@ -32,7 +32,7 @@
 | <sub>4</sub> | <sub>[Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2321_ONOS-Security-Mode_ONOS.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>5</sub> | <sub>[가상 네트워크 접근제어 기능을 추가한 Security-Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2329_%EA%B0%80%EC%83%81_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4_%EA%B8%B0%EB%8A%A5%EC%9D%84_%EC%B6%94%EA%B0%80%ED%95%9C_Security-Mode_ONOS_KAIST_%EA%B0%95%ED%9D%AC%EB%8F%84_%EC%9D%B4%EC%B0%AC%ED%9D%AC_%EC%9D%B4%EC%8A%B9%ED%98%84.pdf)</sub> | <sub>Heedo Kang, Chanhee Lee, Seunghyeon Lee</sub> | <sub>Completed</sub> |
 | <sub>6</sub> | <sub>[Security-Mode ONOS with Host-level Access Control](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2339_Security-Mode_ONOS_with_Host-level_Access_Control.pdf)</sub> | <sub>Seungwon Woo, Heedo Kang, Seunghyeon Lee</sub> | <sub>Completed</sub> |
-
+| <sub>6</sub> | <sub>[Multi-layered Security Mode ONOS](https://github.com/K-OpenNet/K-ONE/blob/master/Technical_Documents/K-ONE_%2339_Security-Mode_ONOS_with_Host-level_Access_Control.pdf)</sub> | <sub>Sueyol Lee, Heedo Kang, Haney Kang</sub> | <sub>Completed</sub> |
 ***
 
 > ### International Paper
@@ -57,6 +57,17 @@
 |:---:|:-------------------:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>INFOCOM 2018</sub> | <sub>Barista: An Event-centric NOS Composition Framework for Software-Defined Networks</sub> | <sub>Jaehyun Nam, Hyeonseong Jo, Yeonkeun Kim, Phillip Porras, Vinod Yegneswaran, Seungwon Shin</sub> | <sub>Published</sub> |
 | <sub>2</sub> | <sub>PRDC 2018 (fast abstract)</sub> | <sub>Towards a security-enhanced cloud platform</sub> | <sub>Junsik Seo, Jaehyun Nam, Seungwon Shin</sub> | <sub>Published</sub> |
+
+ 5차년도
+
+|  <sub>#</sub>  | <sub>Journal Conference</sub> | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|:-------------------:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>IEEE IOT 2019</sub> | <sub>MC-SDN: Supporting Mixed-Criticality Real-Time Communication Using Software-Defined Networking
+</sub> | <sub>Kilho Lee, Minsu Kim, Taejune Park, Hoonsung Chwa, Jinkyub Lee, Seungwon Shin, Insik Shin</sub> | <sub>Published</sub> |
+| <sub>2</sub> | <sub>IEEE TIFS 2019</sub> | <sub>Automatic generation of permission models for controller-agnostic SDN permission system
+</sub> | <sub>Heedo Kang, Seungwon Shin
+, Vinod Yegneswaran, Shalini Goash Phillip Porras
+</sub> | <sub>Published</sub> |
 
 ***
 
