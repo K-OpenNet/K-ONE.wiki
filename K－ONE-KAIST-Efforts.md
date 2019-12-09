@@ -137,8 +137,7 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>소프트웨어 정의 네트워크에서 퍼미션 모델링 방법, 시스템 및 컴퓨터 프로그램</sub> | <sub>Seungwon Shin, Heedo Kang</sub> | <sub>등록</sub> | 
-| <sub>2</sub> | <sub> SYSTEM FOR SECURE SOFTWARE DEFINED NETWORKING(SDN) BASED ON BLOCK-CHAIN AND THE METHOD THEREOF
- </sub> | <sub>Seungwon Woo, Seungwon Shin</sub> | <sub>해외출원</sub> | 
+| <sub>2</sub> | <sub> SYSTEM FOR SECURE SOFTWARE DEFINED NETWORKING(SDN) BASED ON BLOCK-CHAIN AND THE METHOD THEREOF</sub> | <sub>Seungwon Woo, Seungwon Shin</sub> | <sub>해외출원</sub> | 
 
 ***
 
@@ -167,5 +166,11 @@
 |  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
 |:---:|-------|:-------:|:------:|
 | <sub>1</sub> | <sub>호스트 레벨 접근제어 기능을 추가한 보안모드 오노스</sub> | <sub>Seungwon Woo, Seungwon Shin</sub> | <sub>등록</sub> | 
+
+5차년도
+
+|  <sub>#</sub>  | <sub>Title</sub> | <sub>Authors</sub> | <sub>Status</sub> |
+|:---:|-------|:-------:|:------:|
+| <sub>1</sub> | <sub>여러 계층의 접근제어를 통합한 다층의 보안모드 오노스</sub> | <sub>Heedo Kang, Changhoon Yun, Seunghyun Lee, Sueyol Lee, Seungwon Shin</sub> | <sub>등록심사중</sub> |
 
 ***
